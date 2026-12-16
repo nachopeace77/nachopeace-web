@@ -1,10 +1,606 @@
 {
-  "updated": "",
-  "playlist": "https://open.spotify.com/playlist/1dBrJtTiDKm5ZXLec3M6um",
-  "tracks": [
-    {"id": "7l7lLySm7SIcPBLO8hHPFS"}, {"id": "0R2V5ian1BRSwOCJGh65yM"}, {"id": "1e1PAv8CdriugPS5h7ZHgg"},
-    {"id": "7r8Ixgi5fuaiaf3U2DVYGQ"}, {"id": "3KoGfJSuhd0ofcxiDI9TbB"}, {"id": "3EYUm2LVkruOgnVnmPCmVb"},
-    {"id": "12oxLmkuoWQP3yZPnh0KRy"}, {"id": "4KNT3MFyD1XtIVuzSfdmuT"}, {"id": "1gr4gidNExdlig7pWH3TOh"},
-    {"id": "2BytSdEMRg8VYv3dsiKMSz"}, {"id": "3I5c80n14GcgYuIMAeZ9Ec"}, {"id": "0yoAG1KCroxbxfYhWVDzMJ"}
-  ]
+ "updated": "2026-12-16 20:45 UTC",
+ "playlist": "https://open.spotify.com/playlist/1dBrJtTiDKm5ZXLec3M6um",
+ "tracks": [
+  {
+   "id": "7l7lLySm7SIcPBLO8hHPFS",
+   "title": "BABY GIRL",
+   "artists": "Merce, Azrael",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c257da7174db43797cc36ada"
+  },
+  {
+   "id": "0R2V5ian1BRSwOCJGh65yM",
+   "title": "DESTINADOS",
+   "artists": "Merce",
+   "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02e13a03ad09b7061c5a26395a"
+  },
+  {
+   "id": "1e1PAv8CdriugPS5h7ZHgg",
+   "title": "códigos",
+   "artists": "Jjay Flow, Osquel, Jay V, yankee 23, La Jota, TNT",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02b2ec8e9d0c9b5287aa6bdaef"
+  },
+  {
+   "id": "7r8Ixgi5fuaiaf3U2DVYGQ",
+   "title": "FREEDOM RITUAL - Afrohouse Debut",
+   "artists": "MATERIA PRIMA",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e027c499b703f3db20f4dc1bffe"
+  },
+  {
+   "id": "1gr4gidNExdlig7pWH3TOh",
+   "title": "La Serpiente 3",
+   "artists": "Lexington",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02040972bba2ad821161cfbc28"
+  },
+  {
+   "id": "7vLtGGN8WmaBxjkBlDsyWz",
+   "title": "YAHWEH",
+   "artists": "Vidanueva Musik, Ismael Tejada, Christian Ponce",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e021d8add66bfe94471a5a94616"
+  },
+  {
+   "id": "3eNFSqa2fTFr8AS3axfBiI",
+   "title": "Delete",
+   "artists": "DIMELO TONY",
+   "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e028640ee1604fe35ebc2e8bc65"
+  },
+  {
+   "id": "2B77HH65HhEZluq6uQI0yp",
+   "title": "New Generation",
+   "artists": "Nacho Peace, Sonyk On The Track",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028a7a08db67a99ef50dce8d76"
+  },
+  {
+   "id": "3EYUm2LVkruOgnVnmPCmVb",
+   "title": "Libre",
+   "artists": "Mestre, Christian Ponce",
+   "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e022f224269a80fbeebe17d9148"
+  },
+  {
+   "id": "7jnX6ryEAfWgnqz5g0JILX",
+   "title": "Contigo",
+   "artists": "Wolandia, Casero, Dualldo",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02bf85b3d58a0f4e5d559d1505"
+  },
+  {
+   "id": "0yoAG1KCroxbxfYhWVDzMJ",
+   "title": "Rap Femenino",
+   "artists": "Aposento Alto",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c51c184d3c15693758336c69"
+  },
+  {
+   "id": "7J7ny6vxHiaI5f0lr9RdzB",
+   "title": "He Decidido",
+   "artists": "Casero, Abner RVR, Jaydan, Kerix",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028ba97dffed74321d23760e2d"
+  },
+  {
+   "id": "40XD7e9yRKNAPLmxuReDHR",
+   "title": "Mochila de Amor",
+   "artists": "El Mathew, Miguelito, Alberio",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0219e70b009e3c75b84bd087cb"
+  },
+  {
+   "id": "762v8j4gDtxnjBIVb1XWlV",
+   "title": "Intro",
+   "artists": "Lexington",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02040972bba2ad821161cfbc28"
+  },
+  {
+   "id": "4NhrjZLLp7xzShyzklmvhi",
+   "title": "Salgan Por Mi",
+   "artists": "Lexington",
+   "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02040972bba2ad821161cfbc28"
+  },
+  {
+   "id": "4M4zyx7XT79Q8Wl0FRYE6u",
+   "title": "Nada Soy",
+   "artists": "Lexington",
+   "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02040972bba2ad821161cfbc28"
+  },
+  {
+   "id": "4mWyOHbLrEhcF5FF953n6I",
+   "title": "Asesino Confeso",
+   "artists": "Lexington",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02040972bba2ad821161cfbc28"
+  },
+  {
+   "id": "4KiYouTHNqYRXU7Unx0VV1",
+   "title": "Soldado",
+   "artists": "Mestre, Michael Pratts",
+   "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02e44b43f7a5a7b3d81cda54aa"
+  },
+  {
+   "id": "12oxLmkuoWQP3yZPnh0KRy",
+   "title": "El Cuento, Vol. 2",
+   "artists": "Ismael Tejada, Nick The Prodigy, CSHALOM, Elikemusic, Jay Changer, Daffy El Audio",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c2e15b9e4145f93dcd8e2fac"
+  },
+  {
+   "id": "0ESwyfN6NYDiNsnrunmSEJ",
+   "title": "Pesadilla",
+   "artists": "Mestre, John Jay",
+   "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e026e61e22a43d2a53e57a2584e"
+  },
+  {
+   "id": "4km4GQi3z0qgnlOjGsyXfv",
+   "title": "Me Sostuvo",
+   "artists": "Ismael Tejada",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e023019a591f1f2c2bda31c4a2b"
+  },
+  {
+   "id": "2BytSdEMRg8VYv3dsiKMSz",
+   "title": "Mas de lo que pensé",
+   "artists": "Mariana Cook, Manny Montes",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f6d4dfed3c7dda6b687b0e9d"
+  },
+  {
+   "id": "3kI61XJ7onaNOu3isBWEvK",
+   "title": "Con Dios",
+   "artists": "Lexington",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02465fe71c2228b0a2d644c546"
+  },
+  {
+   "id": "3KoGfJSuhd0ofcxiDI9TbB",
+   "title": "Fama",
+   "artists": "Merce, Azrael Sk, Gaviria",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e024dcf876e10d26e242c2ba813"
+  },
+  {
+   "id": "71t2dX60lyEItJcVF06vyO",
+   "title": "No La Dejamos Caer",
+   "artists": "Lexington, Ismael Tejada",
+   "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02465fe71c2228b0a2d644c546"
+  },
+  {
+   "id": "5LZaPKu9HaDQZvXFVgDTZf",
+   "title": "Mi Carne",
+   "artists": "Lexington, 3R",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02465fe71c2228b0a2d644c546"
+  },
+  {
+   "id": "37YwA7NpNacr13fGrJ61TK",
+   "title": "Llegaste a Tiempo",
+   "artists": "InfuZion, Binory",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02444e21b1003d118fc2a89336"
+  },
+  {
+   "id": "1QoaDO5be7L96F8ueyRrXZ",
+   "title": "GOTICA",
+   "artists": "Merce",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02840ff92ea6da268f6b06bde9"
+  },
+  {
+   "id": "1sTgzNXdt3xna1Yw0S5R7X",
+   "title": "Ahuuu",
+   "artists": "Lexington",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02465fe71c2228b0a2d644c546"
+  },
+  {
+   "id": "4KNT3MFyD1XtIVuzSfdmuT",
+   "title": "No Soy Perfecto",
+   "artists": "Mestre, Manny Montes",
+   "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e022888c6646f6f160e15e6347b"
+  },
+  {
+   "id": "1LH2rb4alk3bK13XfOMi9Z",
+   "title": "Shawarma",
+   "artists": "Merce",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ade6f34c92fc841744558c08"
+  },
+  {
+   "id": "4R3NdFNxMHCqdsItVShWXh",
+   "title": "LIBERTAD",
+   "artists": "Gabby Blanco, Guerrero De Cristo",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0280d4babffe12f3a8a5dc29a1"
+  },
+  {
+   "id": "2CDwpmBVaj6xvSy4J9Ie42",
+   "title": "Peligros 2",
+   "artists": "Lexington",
+   "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02465fe71c2228b0a2d644c546"
+  },
+  {
+   "id": "6U39TNZQFGzupm4bKPUOsU",
+   "title": "Bandidos",
+   "artists": "Wolandia, Casero, J-Con",
+   "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e026038791604fd347f8867c7c1"
+  },
+  {
+   "id": "2Ru7Morm80YabqqLoKJQUW",
+   "title": "Abayarde",
+   "artists": "Ismael Tejada",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0272b401014bee0e4aab039b39"
+  },
+  {
+   "id": "7E8yrWUeuxIgwEDa6Ftdu5",
+   "title": "A Dios Sea La Gloria",
+   "artists": "Lexington",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02465fe71c2228b0a2d644c546"
+  },
+  {
+   "id": "2ik9xS8BZiocy00z4fsigd",
+   "title": "Mi Reflejo",
+   "artists": "LYAM",
+   "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e029dc150ad4c803b4b43364f89"
+  },
+  {
+   "id": "6aO2wFHe0nLvxGXbWRDi1W",
+   "title": "Burning Away",
+   "artists": "LYAM",
+   "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0280cd5abb7c02e9cc73bb7730"
+  },
+  {
+   "id": "0FI9eBwhmCXiPNVZeMpGr3",
+   "title": "León de Judá",
+   "artists": "Mariam Jiménez",
+   "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02b2d7c096647a0bd52561a951"
+  },
+  {
+   "id": "79WD9veweZ1lslYU1NTPks",
+   "title": "¿Qué Haría?",
+   "artists": "Rebekah Grace, Eva Nova 316",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e025ec470fe93eac4cd4115ec0d"
+  },
+  {
+   "id": "4jlYpGk3ifRQfDIubQcIWT",
+   "title": "La Real",
+   "artists": "Mestre, Gastam",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a70ee1baa839134e41858d63"
+  },
+  {
+   "id": "3OW8TcPZBgI3oEYmFqqIFO",
+   "title": "Esto Pasará",
+   "artists": "Joannie",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e020e2bbe698d8bee1e1c40fff6"
+  },
+  {
+   "id": "4BMeMnz1M3yzh9a9uEmx3e",
+   "title": "Contrato",
+   "artists": "Bbcita Music, Benny Meléndez, Alcia Jose, Yeeddy",
+   "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0291bebc3fa8b064e4fbaeed79"
+  },
+  {
+   "id": "4M3u9t6vXth1DnW7dOpLlO",
+   "title": "Alumno",
+   "artists": "Casero, Vel Garcia",
+   "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02e8f84302f94116d32c8acb83"
+  },
+  {
+   "id": "5ybWa3CYdLvlXwF8MKY9Cf",
+   "title": "Ynmdpv",
+   "artists": "Lexington",
+   "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02040972bba2ad821161cfbc28"
+  },
+  {
+   "id": "5m66MAt7QUkYms68rDNqVp",
+   "title": "De Que Me Vale",
+   "artists": "Sanz",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a91734c3c5256144e80a2695"
+  },
+  {
+   "id": "0Egfzj9CEb6yuol4gnTSXz",
+   "title": "A La Orilla Del Mar",
+   "artists": "Joannie",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ff35f14b199e77bf9be2e0e9"
+  },
+  {
+   "id": "2MziRhF4oJiBs8lJfsto7y",
+   "title": "Presión - Remix",
+   "artists": "Casero, El Leo Pa´, Maso El Presidente, Michael Pratts",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02fc9c18ad785dbd155cc7e93b"
+  },
+  {
+   "id": "3I5c80n14GcgYuIMAeZ9Ec",
+   "title": "¿Donde Estas? (Remix)",
+   "artists": "Lyam, Yariel, Binory, Daniel The Real",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026cf91d66ddd1518e315236ed"
+  },
+  {
+   "id": "2uLMRMS2HzbdmW9CIGB4PD",
+   "title": "Mestre Tiempo",
+   "artists": "Mestre, Yanuri, Maso",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a1745eaa793297a1dd8e771e"
+  },
+  {
+   "id": "1McJ8En5gmCVJYmc0YCPAk",
+   "title": "Indestructibles",
+   "artists": "Lyam",
+   "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e026a2b096f7457ad3e028b417c"
+  },
+  {
+   "id": "18sgGSWoOzLYkHkwypNVYr",
+   "title": "Abrázame",
+   "artists": "Joannie",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0297746807cf120d8836833075"
+  },
+  {
+   "id": "3O9coMIQAWKpfSXRxnTyft",
+   "title": "Hoko",
+   "artists": "Merce",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02be2c1e251c3f295657d25661"
+  },
+  {
+   "id": "3i4wj10JgQMP1kMOi0amR1",
+   "title": "Powa",
+   "artists": "InfuZion",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c361a101e93ae08dbcf6d4c0"
+  },
+  {
+   "id": "4foRuipMyF9aGtRpzrMuIc",
+   "title": "De Viaje",
+   "artists": "Casero, Adryel Rey",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0229bf7cf178d4e630abcce1c2"
+  },
+  {
+   "id": "0b4U30Jz5Rvvsnc1bHTRsR",
+   "title": "Nació El Mesías",
+   "artists": "Rebekah Grace",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02fc002201338a638e0c4a9cbf"
+  },
+  {
+   "id": "5Zb6A2R92l0UhA6PO3Ekff",
+   "title": "Epoca",
+   "artists": "Elimary Colón",
+   "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02e43ffccfbd40e9d12e0c59ce"
+  },
+  {
+   "id": "3kL70QnzdZSQStKcFcyYtL",
+   "title": "Noche de Paz",
+   "artists": "Elimary Colón",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02e43ffccfbd40e9d12e0c59ce"
+  },
+  {
+   "id": "4dX7V3fpe0RfQzXL18Ndtb",
+   "title": "Do you hear",
+   "artists": "Elimary Colón",
+   "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02e43ffccfbd40e9d12e0c59ce"
+  },
+  {
+   "id": "5naeN9CccdYZYlK4swafVx",
+   "title": "Yo me Gozare",
+   "artists": "Elimary Colón",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02e43ffccfbd40e9d12e0c59ce"
+  },
+  {
+   "id": "5grR1am86QDDMYwbWUbSWn",
+   "title": "La Diferencia",
+   "artists": "Guerrero De Cristo, Vencedor, soy bigg daddie, Temperamento",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026a54b22da227a32c4a97960f"
+  },
+  {
+   "id": "6Kp7mQTZAwMs2LXzJIB9nG",
+   "title": "De Regreso A Casa",
+   "artists": "Chiiklo, Lyam",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02bf68ed68753341d60a4da85c"
+  },
+  {
+   "id": "5213LvEsg7p1WWI3AgTaV2",
+   "title": "No Ha Cambiado Na",
+   "artists": "Nacho Peace, Jay Kalyl, Mr Adam`s",
+   "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02020d80edae135bfa0fbe4e8f"
+  },
+  {
+   "id": "5nIicYCVTJlDJZapc3DLL5",
+   "title": "Soy Tu Hijo",
+   "artists": "Vencedor, Chiqui",
+   "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02537942acfdd3dd9259e81b60"
+  },
+  {
+   "id": "5fYptf9GhKhIWqSFahALX4",
+   "title": "Otra Noche Más",
+   "artists": "Lyam, Abner RVR",
+   "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0232ae52ebb1cf96a66c6b72a5"
+  },
+  {
+   "id": "6ET5tKX1zMBAZGJnTVzY5f",
+   "title": "Te Siento",
+   "artists": "Dreko El Prodigio, Chiqui",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e025f76d8df1747c5a801f7f1d5"
+  },
+  {
+   "id": "7fPQQ4H6PnA8x123LN0qQM",
+   "title": "Lo Quiero Todo",
+   "artists": "Jolodiel",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0230086b6f5e246738c497b2d2"
+  },
+  {
+   "id": "6w0rnxcZu1L3VCC7ODreZ2",
+   "title": "Hazme Nuevo",
+   "artists": "Kevin Sterling, Roselyn Fuentes",
+   "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e023354a2e41439e4cc7df2c16a"
+  },
+  {
+   "id": "6BzNX14YUfIpt9D4bJOfOt",
+   "title": "Se Me Nota",
+   "artists": "Casero, El Leo Pa´, Md Otero",
+   "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0283297175054ca04ba8b7b825"
+  },
+  {
+   "id": "2oFI8gwzg5qleb4YqW1wnC",
+   "title": "Jaque Mate",
+   "artists": "FRANCO, Liavo",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d581e7d6a41a70c4fa33252f"
+  },
+  {
+   "id": "4HCCGmVxWU4KGjJsbBlDYc",
+   "title": "Un Corazón - Remix",
+   "artists": "Rebekah Grace, Temperamento",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c9df56caf2291e8647a5ae71"
+  },
+  {
+   "id": "06mSm44r7PxPTKf8RfBz6W",
+   "title": "Presión (Remix)",
+   "artists": "Casero, El Leo Pa', Maso El Presidente, Michael Pratts",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028ba97dffed74321d23760e2d"
+  },
+  {
+   "id": "5IYrrjf6myDHbe2HU8Vv6N",
+   "title": "Alabanza",
+   "artists": "Dreko El Prodigio, Dixon Carreras",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02196dcbef58036c463933378e"
+  },
+  {
+   "id": "4QFiSdr1rsbqt6bzI8QRAM",
+   "title": "Entre Nosotros",
+   "artists": "Md Otero",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0221fddca1a8567a16c1fc8090"
+  },
+  {
+   "id": "55pbxQeLlLlR6jd7MPZ7zu",
+   "title": "A Lo Loco (Remix)",
+   "artists": "Casero, Adryel Rey, Don Misionero, El Leo Pa'",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a8d0dd49812d2bcf877103b4"
+  },
+  {
+   "id": "32J83cHd06HTt4dkVQlfS8",
+   "title": "De Nuevo",
+   "artists": "Jovan Aniel, JH Beats",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e024ad4fb0b8bac032079dd50e4"
+  },
+  {
+   "id": "1CgC8gQQzLhR8d3XMreqMx",
+   "title": "Todavía",
+   "artists": "LYAM",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02983561df763dcf0e13a900b3"
+  },
+  {
+   "id": "3xV0WevNu216dirETWbuRr",
+   "title": "Hardcore",
+   "artists": "J-Con, Gabriel EMC, Guerrero De Cristo",
+   "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e029607b0c7179434e4d439f6b1"
+  },
+  {
+   "id": "4A3kwaT6N9IBxS714gxNm2",
+   "title": "Alive",
+   "artists": "Casero, Fanny Plaza, Talina",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028ba97dffed74321d23760e2d"
+  },
+  {
+   "id": "1OMxR25DXqDGHmeUE1AiZR",
+   "title": "Impresionante",
+   "artists": "InfuZion, ECJR",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c361a101e93ae08dbcf6d4c0"
+  },
+  {
+   "id": "1mvJ4hetmdzuy2bWWLFYaj",
+   "title": "Defecto",
+   "artists": "Mestre, Yanuri",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0224f9143a393ef5c9a558eb49"
+  },
+  {
+   "id": "7rMb3f3gNkJ2PfciH1TjTf",
+   "title": "Como Tu",
+   "artists": "Md Otero",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02995f1f0b2d941a255a465f7c"
+  },
+  {
+   "id": "5iLEPpSmIiw1QWhlefwmWh",
+   "title": "Need You",
+   "artists": "Na!a",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ab6277aa53ee0b1c356e8e25"
+  },
+  {
+   "id": "4khrnreHrhDJMS85jXYuJW",
+   "title": "Guerra",
+   "artists": "Casero",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0212519a6038466138bed81b78"
+  },
+  {
+   "id": "2snizs2vRQ9NU2xzWCCbEs",
+   "title": "Corona",
+   "artists": "Rebekah Grace, Fanny Plaza",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c9df56caf2291e8647a5ae71"
+  },
+  {
+   "id": "0quVN4sAhfezFAhiwlYEFs",
+   "title": "I Meant It",
+   "artists": "Talina",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e022f20352441da9d81e0f27225"
+  },
+  {
+   "id": "6KdGgLlgsYbGku0wBj2WOv",
+   "title": "Salvacion",
+   "artists": "Jolodiel",
+   "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0274d7cb6ca880b451cfdf390b"
+  },
+  {
+   "id": "5xpooVrw5NciSZT4iTa5am",
+   "title": "No Ando Solo",
+   "artists": "Chiqui, Manny Montes",
+   "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e024cd030e1f8b3306941ba47d8"
+  },
+  {
+   "id": "3guej5uybf6mcPS7RydkZU",
+   "title": "Conmigo Vas",
+   "artists": "Talina, Casero",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d314fc2e3fe7b078e570f4b8"
+  },
+  {
+   "id": "3ZzYDI9IJt2jVAE3nTShQ3",
+   "title": "La Depre",
+   "artists": "InfuZion",
+   "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02c361a101e93ae08dbcf6d4c0"
+  },
+  {
+   "id": "3dYXMYvRJ4kR48i5p9H2fZ",
+   "title": "Te Falle",
+   "artists": "Md Otero, Bigg Daddie, Temperamento",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e027e1f8e8fd78382a5311c4625"
+  },
+  {
+   "id": "5BSiXA5DpsT4XFuENoewW3",
+   "title": "Es Casero Mannn!",
+   "artists": "Casero",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a8d0dd49812d2bcf877103b4"
+  },
+  {
+   "id": "0NAIeOb6IzAPOwjapY8VRM",
+   "title": "Come Back",
+   "artists": "Adryel Rey, Talina",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0240b005f669ec454526a947f9"
+  },
+  {
+   "id": "4I2G4NUReAlnjeaVfNL9yb",
+   "title": "Dime",
+   "artists": "Dreko El Prodigio",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0235e6346638793ddb84ebc89b"
+  },
+  {
+   "id": "7n1MjIWfYBlbdXNoEk7eQU",
+   "title": "Bulla",
+   "artists": "Casero",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02eafcba78091f0cca1968dcba"
+  },
+  {
+   "id": "0v3mZ2skuNIunsnER4mJ0N",
+   "title": "Respira",
+   "artists": "Casero",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02343128b4d83f7d80e09eeff1"
+  },
+  {
+   "id": "3raGPm5PUPCfTp1D4OBfFY",
+   "title": "Christian Rapper",
+   "artists": "Casero, Mister Chris",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02e8f84302f94116d32c8acb83"
+  },
+  {
+   "id": "0TAhqtlaJJlpbd6SRQHfXD",
+   "title": "Rap Femenino",
+   "artists": "B - On, Sarah La Profeta, La Noe Aposento Alto",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02e940dd10af66de94b25426c8"
+  },
+  {
+   "id": "5s1HyheHiRSlN70hpoo9gZ",
+   "title": "Dependo De Ti",
+   "artists": "InfuZion",
+   "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02c361a101e93ae08dbcf6d4c0"
+  },
+  {
+   "id": "4ZgZr6ZuzFkNwy5PDxFObR",
+   "title": "A Lo Loco",
+   "artists": "Casero, El Leo Pa'",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a8d0dd49812d2bcf877103b4"
+  }
+ ]
 }
