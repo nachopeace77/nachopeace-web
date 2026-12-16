@@ -387,3 +387,9 @@ h2 { font-size: clamp(1.7rem, 3.4vw, 2.6rem); line-height: 1.12; letter-spacing:
 
 .player-bar { margin-top: 8px; border-radius: 12px; overflow: hidden; height: 80px; }
 .player-bar iframe { width: 100%; height: 80px; border: 0; display: block; }
+
+.sp-hidden { position: fixed; right: 0; bottom: 0; width: 300px; height: 80px; opacity: 0; pointer-events: none; z-index: -1; overflow: hidden; }
+.pbar { position: absolute; left: 0; right: 0; bottom: 0; height: 4px; background: rgba(0, 0, 0, .35); opacity: 0; transition: opacity .2s; }
+.dtrack.is-playing .pbar { opacity: 1; }
+.pbar span { display: block; height: 100%; width: 0; background: linear-gradient(90deg, #f1d47a, #d9b04f); transition: width .4s linear; }
+.dtrack.is-playing .tplay { box-shadow: 0 0 0 4px rgba(232, 194, 95, .3), 0 6px 18px rgba(0, 0, 0, .4); }

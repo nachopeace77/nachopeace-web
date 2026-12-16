@@ -20,32 +20,47 @@
   }
   let current = null;
   const PAUSE = '<svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>';
+  function reset(c) {
+    c.card.classList.remove("is-playing");
+    c.btn.innerHTML = PLAY; c.btn.setAttribute("aria-label", "Reproducir");
+    if (c.bar) c.bar.style.width = "0";
+  }
   function closeCurrent() {
     if (!current) return;
-    const { card, slot, btn } = current;
-    slot.remove();
-    card.classList.remove("is-playing");
-    btn.innerHTML = PLAY; btn.setAttribute("aria-label", "Reproducir");
-    current = null;
+    const c = current; current = null;
+    try { c.ctrl && c.ctrl.pause(); c.ctrl && c.ctrl.destroy && c.ctrl.destroy(); } catch (e) {}
+    c.host.remove();
+    reset(c);
   }
-  // Suena en la misma tarjeta: solo aparece una barrita pequeña de Spotify debajo de la carátula.
+  // Al tocar el botón dorado la canción suena de inmediato: el reproductor de Spotify queda oculto
+  // y la tarjeta solo muestra el botón en pausa y una barrita de progreso.
   function openPlayer(card, t) {
     const btn = card.querySelector(".tplay");
     if (current && current.card === card) { closeCurrent(); return; }
     closeCurrent();
-    const slot = document.createElement("div");
-    slot.className = "player-bar";
-    card.appendChild(slot);
+    const host = document.createElement("div");
+    host.className = "sp-hidden";
+    document.body.appendChild(host);
+    const bar = card.querySelector(".pbar span");
     card.classList.add("is-playing");
-    btn.innerHTML = PAUSE; btn.setAttribute("aria-label", "Detener");
-    current = { card, slot, btn };
+    btn.innerHTML = PAUSE; btn.setAttribute("aria-label", "Pausar");
+    const c = current = { card, btn, host, bar, ctrl: null };
     const fallback = () => {
-      slot.innerHTML = `<iframe title="Reproductor de Spotify" src="https://open.spotify.com/embed/track/${t.id}?theme=0" width="100%" height="80" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>`;
+      // Si la API de Spotify no carga, se muestra la barrita normal para que igual se pueda escuchar.
+      host.className = "player-bar"; card.appendChild(host);
+      host.innerHTML = `<iframe title="Reproductor de Spotify" src="https://open.spotify.com/embed/track/${t.id}?theme=0" width="100%" height="80" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>`;
     };
     loadApi().then((api) => {
-      const holder = document.createElement("div"); slot.appendChild(holder);
-      api.createController(holder, { uri: "spotify:track:" + t.id, width: "100%", height: 80, theme: 0 }, (ctrl) => {
-        ctrl.addListener("ready", () => ctrl.play());
+      if (current !== c) return;
+      const holder = document.createElement("div"); host.appendChild(holder);
+      api.createController(holder, { uri: "spotify:track:" + t.id, width: 300, height: 80, theme: 0 }, (ctrl) => {
+        c.ctrl = ctrl;
+        ctrl.addListener("ready", () => { if (current === c) ctrl.play(); });
+        ctrl.addListener("playback_update", (e) => {
+          const d = e.data || {};
+          if (c.bar && d.duration) c.bar.style.width = Math.min(100, (d.position / d.duration) * 100) + "%";
+          if (current === c && d.isPaused && d.duration && d.position >= d.duration - 500) closeCurrent();
+        });
       });
     }).catch(fallback);
   }
@@ -60,6 +75,7 @@
       <div class="cover" ${cover ? `style="background-image:url('${esc(cover)}')"` : 'data-state="loading"'}>
         <span class="sp">${SP}</span>
         <button class="tplay" type="button" aria-label="Reproducir ${esc(t.title)}">${PLAY}</button>
+        <div class="pbar"><span></span></div>
       </div>
       <div class="dinfo"><h3>${esc(t.title) || "Cargando…"}</h3><p>${esc(t.artists)}</p></div>`;
     c.querySelector(".tplay").addEventListener("click", () => openPlayer(c, t));
