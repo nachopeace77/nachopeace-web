@@ -60,8 +60,7 @@ def main():
     for t in tracks:
         prev = old.get(t["id"], {})
         t["cover"] = prev.get("cover") or cover_for(t["id"])
-    new = {"updated": time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime()), "playlist": f"https://open.spotify.com/playlist/{PLAYLIST}", "tracks": tracks}
-    # Solo reescribe si cambió la lista (evita commits vacíos)
+    # Solo reescribe si cambió la lista o el orden (evita commits y publicaciones vacías)
     try:
         cur = json.load(open(OUT, encoding="utf-8"))
         if cur.get("tracks") == tracks:
@@ -69,6 +68,7 @@ def main():
             return 0
     except Exception:
         pass
+    new = {"updated": time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime()), "playlist": f"https://open.spotify.com/playlist/{PLAYLIST}", "tracks": tracks}
     with open(OUT, "w", encoding="utf-8") as f:
         json.dump(new, f, ensure_ascii=False, indent=1)
     print(f"Actualizadas {len(tracks)} canciones.")

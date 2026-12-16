@@ -19,27 +19,32 @@
     return apiPromise;
   }
   let current = null;
+  const PAUSE = '<svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>';
   function closeCurrent() {
     if (!current) return;
-    const { card, cover, html } = current;
+    const { card, slot, btn } = current;
+    slot.remove();
     card.classList.remove("is-playing");
-    cover.innerHTML = html;
-    cover.classList.remove("playing");
+    btn.innerHTML = PLAY; btn.setAttribute("aria-label", "Reproducir");
     current = null;
   }
+  // Suena en la misma tarjeta: solo aparece una barrita pequeña de Spotify debajo de la carátula.
   function openPlayer(card, t) {
+    const btn = card.querySelector(".tplay");
+    if (current && current.card === card) { closeCurrent(); return; }
     closeCurrent();
-    const cover = card.querySelector(".cover");
-    current = { card, cover, html: cover.innerHTML };
-    card.classList.add("is-playing"); cover.classList.add("playing");
-    cover.innerHTML = '<div class="player-slot"></div><button class="close-player" type="button" aria-label="Cerrar reproductor">×</button>';
-    cover.querySelector(".close-player").addEventListener("click", closeCurrent);
-    const slot = cover.querySelector(".player-slot");
+    const slot = document.createElement("div");
+    slot.className = "player-bar";
+    card.appendChild(slot);
+    card.classList.add("is-playing");
+    btn.innerHTML = PAUSE; btn.setAttribute("aria-label", "Detener");
+    current = { card, slot, btn };
     const fallback = () => {
-      slot.innerHTML = `<iframe title="Reproductor de Spotify" src="https://open.spotify.com/embed/track/${t.id}?theme=0" width="100%" height="352" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>`;
+      slot.innerHTML = `<iframe title="Reproductor de Spotify" src="https://open.spotify.com/embed/track/${t.id}?theme=0" width="100%" height="80" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>`;
     };
     loadApi().then((api) => {
-      api.createController(slot, { uri: "spotify:track:" + t.id, width: "100%", height: 352, theme: 0 }, (ctrl) => {
+      const holder = document.createElement("div"); slot.appendChild(holder);
+      api.createController(holder, { uri: "spotify:track:" + t.id, width: "100%", height: 80, theme: 0 }, (ctrl) => {
         ctrl.addListener("ready", () => ctrl.play());
       });
     }).catch(fallback);
@@ -63,7 +68,7 @@
       fetch("https://open.spotify.com/oembed?url=" + encodeURIComponent("https://open.spotify.com/track/" + t.id))
         .then((r) => r.json()).then((d) => {
           t.title = t.title || d.title; t.cover = t.cover || d.thumbnail_url;
-          const cv = c.querySelector(".cover"); if (!current || current.cover !== cv) cv.style.backgroundImage = `url('${fix(t.cover)}')`;
+          const cv = c.querySelector(".cover"); cv.style.backgroundImage = `url('${fix(t.cover)}')`;
           c.querySelector("h3").textContent = t.title;
         }).catch(() => {});
     }

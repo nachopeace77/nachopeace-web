@@ -361,7 +361,7 @@ h2 { font-size: clamp(1.7rem, 3.4vw, 2.6rem); line-height: 1.12; letter-spacing:
 .dgrid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 18px; align-items: start; }
 .dtrack { background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 10px; transition: border-color .2s, transform .2s; }
 .dtrack:hover { border-color: rgba(232, 194, 95, .4); transform: translateY(-2px); }
-.dtrack.is-playing { grid-column: span 2; transform: none; border-color: rgba(232, 194, 95, .5); }
+.dtrack.is-playing { border-color: rgba(232, 194, 95, .6); box-shadow: 0 0 0 1px rgba(232, 194, 95, .25); }
 .dtrack .cover { position: relative; aspect-ratio: 1; border-radius: 14px; overflow: hidden; background: #1a1a1f center / cover no-repeat; }
 .dtrack .cover[data-state="loading"] { background-image: linear-gradient(135deg, #1b1b20, #101013); }
 .dtrack .cover.playing { aspect-ratio: auto; height: 352px; background: #121212; }
@@ -382,6 +382,8 @@ h2 { font-size: clamp(1.7rem, 3.4vw, 2.6rem); line-height: 1.12; letter-spacing:
 @media (max-width: 860px) { .dgrid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; } }
 @media (max-width: 640px) {
   .dgrid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
-  .dtrack.is-playing { grid-column: 1 / -1; }
   .dtrack .tplay { width: 48px; height: 48px; }
 }
+
+.player-bar { margin-top: 8px; border-radius: 12px; overflow: hidden; height: 80px; }
+.player-bar iframe { width: 100%; height: 80px; border: 0; display: block; }
