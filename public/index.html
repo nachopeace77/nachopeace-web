@@ -53,10 +53,10 @@
             <a href="#servicios" class="btn btn-secondary">Ver Servicios</a>
           </div>
           <ul class="stats" aria-label="Cifras">
-            <li><strong data-count="150" data-prefix="+">+0</strong><span>Artistas</span></li>
+            <li><strong data-count="180" data-prefix="+">+0</strong><span>Artistas</span></li>
             <li><strong data-count="700" data-prefix="+">+0</strong><span>Producciones</span></li>
-            <li><strong data-count="3" data-prefix="+" data-suffix="M">+0M</strong><span>Streams</span></li>
             <li><strong data-count="18" data-prefix="+" data-suffix="a">+0a</strong><span>Experiencia</span></li>
+            <li><strong data-count="100" data-suffix="%">0%</strong><span>Garantizado</span></li>
           </ul>
         </div>
 
@@ -133,6 +133,24 @@
       </div>
     </section>
 
+
+    <div class="wave" aria-hidden="true"></div>
+
+    <!-- CÓMO TRABAJAMOS -->
+    <section id="proceso" class="section">
+      <div class="container">
+        <div class="section-heading center-text">
+          <p class="eyebrow">Cómo trabajamos</p>
+          <h2>Tres pasos, <span class="gold">sin complicaciones</span></h2>
+        </div>
+        <div class="steps">
+          <article class="step"><span class="step-n">01</span><h3>Envías tu canción</h3><p>Nos escribes por WhatsApp o correo con tu proyecto, el servicio que necesitas y tus referencias.</p></article>
+          <article class="step"><span class="step-n">02</span><h3>Recibes la cotización</h3><p>Te respondemos con el precio y el tiempo de entrega. Usualmente en 12 horas, o antes.</p></article>
+          <article class="step"><span class="step-n">03</span><h3>Entrega y ajustes</h3><p>Recibes tu proyecto en 2 a 5 días, según el servicio, y hacemos los ajustes necesarios hasta que quedes 100% satisfecho.</p></article>
+        </div>
+      </div>
+    </section>
+
     <!-- 4 · DISCOGRAFÍA -->
     <section id="discografia" class="section section-line">
       <div class="container">
@@ -141,11 +159,22 @@
           <h2>Discografía <span class="gold">Seleccionada</span></h2>
           <p>Dale Play en cualquier tarjeta para escuchar el previo oficial de Spotify o ábrela directamente en tu app.</p>
         </div>
-        <div class="disco" id="disco" aria-live="polite"></div>
+        <div class="feature" id="feature" aria-live="polite"></div>
+        <div class="rail-wrap">
+          <button class="rail-btn rail-prev" type="button" aria-label="Anterior">‹</button>
+          <div class="disco" id="disco" aria-live="polite"></div>
+          <button class="rail-btn rail-next" type="button" aria-label="Siguiente">›</button>
+        </div>
         <div class="center">
-          <button class="btn btn-outline" id="disco-more" type="button">Ver más <span aria-hidden="true">→</span></button>
+          <a class="btn btn-outline" href="https://open.spotify.com/playlist/1dBrJtTiDKm5ZXLec3M6um" target="_blank" rel="noopener">Ver playlist completa en Spotify <span aria-hidden="true">→</span></a>
         </div>
       </div>
+    </section>
+
+    <!-- ARTISTAS -->
+    <section class="strip" aria-label="Artistas con los que he trabajado">
+      <p class="eyebrow center-text">Han confiado en OD Records Studios</p>
+      <div class="marquee"><div class="marquee-track" id="marquee"></div></div>
     </section>
 
     <!-- 5 · PRENSA -->
@@ -179,6 +208,8 @@
       </div>
     </section>
 
+    <div class="wave" aria-hidden="true"></div>
+
     <!-- 6 · TESTIMONIOS -->
     <section id="testimonios" class="section section-line">
       <div class="container">
@@ -186,20 +217,44 @@
           <p class="eyebrow">Opiniones reales</p>
           <h2>Lo que dicen los <span class="gold">Artistas y Productores</span></h2>
         </div>
-        <div class="grid-3" id="testimonials"></div>
+        <div class="tslider" id="tslider" role="region" aria-roledescription="carrusel" aria-label="Testimonios">
+          <div class="tstage" id="tstage"></div>
+          <div class="tnav">
+            <button class="rail-btn" id="tprev" type="button" aria-label="Testimonio anterior">‹</button>
+            <div class="dots" id="tdots" role="tablist" aria-label="Elegir testimonio"></div>
+            <button class="rail-btn" id="tnext" type="button" aria-label="Testimonio siguiente">›</button>
+          </div>
+        </div>
       </div>
     </section>
 
     <!-- BIO -->
     <section id="bio" class="section section-line">
-      <div class="container bio">
-        <div>
-          <p class="eyebrow">Bio</p>
-          <h2>Luis Ignacio Peralta, <span class="gold">Nacho Peace</span></h2>
-        </div>
-        <div class="bio-text">
-          <p>Estudió Ingeniería de Sonido en Miami, Florida, y en su Venezuela natal, donde se certificó como productor e ingeniero en mezcla y masterización. En 2008 fundó OD Récords Studios y se dedicó de tiempo completo al audio.</p>
-          <p>Ofrece grabación, diseño de sonido, acústica, calibración, mezcla y masterización. Ha colaborado con más de 150 artistas y producido más de 700 canciones, con especialidad en música urbana.</p>
+      <div class="container">
+        <div class="bio2">
+          <article class="bio-main">
+            <header class="bio-head">
+              <span class="bio-ico" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 8v8M8 5v14M12 9v6M16 4v16M20 8v8"/></svg></span>
+              <div><h2>Historia &amp; <span class="gold">Trayectoria Sonora</span></h2><p>Ingeniería Analógica + Precisión Digital</p></div>
+            </header>
+            <p><strong>Luis Ignacio Peralta</strong>, conocido artísticamente como <b class="gold">Nacho Peace</b>, es un destacado productor musical, ingeniero de mezcla y masterización cuya pasión por el audio profesional lo llevó a formarse académicamente en <strong>Miami y Venezuela</strong>, obteniendo certificaciones especializadas que sentaron las bases técnicas de su carrera en la industria discográfica.</p>
+            <p>En el año <b class="gold">2008</b> fundó <strong>OD Récords Studios</strong>, consolidando un centro de producción integral dedicado a la grabación, diseño sonoro, tratamiento acústico, calibración de sistemas, mezcla híbrida y masterización de alto impacto comercial.</p>
+            <p>A lo largo de sus 18 años de trayectoria ha colaborado con <b class="gold">más de 180 artistas</b> y participado en la creación, mezcla y mastering de <b class="gold">más de 700 canciones</b>, acumulando millones de reproducciones en plataformas digitales y posicionando producciones tanto de talentos emergentes como de figuras consolidadas.</p>
+            <p>Su enfoque artístico y técnico se ha especializado principalmente en la <strong>música urbana</strong> —abarcando reggaetón, rap, hip-hop, trap, R&amp;B, afrohouse, dancehall y fusiones tropicales modernas—, logrando un balance distintivo entre la calidez y pegada del equipamiento analógico y la definición quirúrgica de las herramientas digitales más avanzadas.</p>
+            <p>Más allá de la técnica, Nacho Peace entiende cada canción como una obra única con identidad propia: su compromiso es acompañar de cerca la visión creativa de cada artista para entregar un sonido competitivo, emotivo y listo para destacar en cualquier escenario o plataforma global.</p>
+          </article>
+          <aside class="bio-side">
+            <div class="bcard"><span class="bio-ico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V8l7-5 7 5v13M9 21v-6h6v6"/></svg></span><div><h3>2008 · OD Récords Studios</h3><p>Estudio profesional dedicado a grabación, acústica, calibración, mezcla y masterización comercial.</p></div></div>
+            <div class="bcard"><span class="bio-ico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5zM6 12v5c3 2 9 2 12 0v-5"/></svg></span><div><h3>Miami &amp; Venezuela</h3><p>Certificación profesional en ingeniería de sonido, mezcla y masterización comercial.</p></div></div>
+            <div class="bcard"><span class="bio-ico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/></svg></span><div><h3>+180 Artistas / +700 Canciones</h3><p>Amplio catálogo de producciones discográficas con millones de streams verificados.</p></div></div>
+            <div class="bcard"><span class="bio-ico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 8v8M8 5v14M12 9v6M16 4v16M20 8v8"/></svg></span><div><h3>Especialización Urbana</h3><p>Sonido sólido, limpio y con pegada en reggaetón, rap, trap, afrohouse y pop urbano.</p></div></div>
+            <div class="bio-cta">
+              <div class="bio-who"><img src="img/nacho-peace.jpg" alt="Nacho Peace" width="48" height="48" loading="lazy"><div><small>OD RÉCORDS STUDIOS</small><strong>Luis Ignacio Peralta (Nacho Peace)</strong></div></div>
+              <h3>¿Preparado para hacer <span class="gold">Historia</span>?</h3>
+              <p>Desde las instalaciones de <b class="gold">OD Récords Studios</b>, vivimos y respiramos música las 24 horas del día. Contamos con la experiencia, la acústica y el equipamiento analógico y digital necesario para posicionar tu álbum, EP o single en la competitiva industria musical.</p>
+              <div class="bio-btns"><a class="btn btn-primary" href="#contacto">Trabajamos tu proyecto <span aria-hidden="true">→</span></a><a class="btn btn-secondary" href="https://credits.muso.ai/profile/bfb73389-350a-4cc3-b164-c3de4fb26b3e" target="_blank" rel="noopener">Muso.ai</a></div>
+            </div>
+          </aside>
         </div>
       </div>
     </section>
@@ -211,6 +266,9 @@
           <p class="eyebrow">Contacto</p>
           <h2>¡Escríbeme tu <span class="gold">pregunta!</span></h2>
           <p class="muted">Háganos saber si tiene alguna solicitud en términos de nuestros servicios. Usualmente respondemos en 12 horas, pero podemos ser más rápidos.</p>
+          <div class="contact-links">
+            <a class="contact-mail" href="mailto:odrecords.ve@gmail.com">odrecords.ve@gmail.com</a>
+          </div>
         </div>
         <form class="form" id="contact-form">
           <label>Nombre<input name="nombre" required autocomplete="name" /></label>
@@ -231,14 +289,22 @@
     <div class="container footer-inner">
       <p>© <span id="year"></span> Nacho Peace · OD Records Studios · Peace Audio Labs</p>
       <nav class="socials" aria-label="Redes">
-        <a href="https://instagram.com/nachopeace" target="_blank" rel="noopener">Instagram</a>
-        <a href="https://www.youtube.com/playlist?list=PLViKTSJ6d-KLVKhN4YcBQDSCnx8VbOP0z" target="_blank" rel="noopener">YouTube</a>
-        <a href="https://open.spotify.com/playlist/1dBrJtTiDKm5ZXLec3M6um" target="_blank" rel="noopener">Spotify</a>
+        <a class="ico" href="https://instagram.com/nachopeace" target="_blank" rel="noopener" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg></a>
+        <a class="ico" href="https://www.youtube.com/playlist?list=PLViKTSJ6d-KLVKhN4YcBQDSCnx8VbOP0z" target="_blank" rel="noopener" aria-label="YouTube"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2C2 8.8 2 12 2 12s0 3.2.4 4.8a2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8c.4-1.6.4-4.8.4-4.8s0-3.2-.4-4.8zM10 15V9l5.2 3z"/></svg></a>
+        <a class="ico" href="https://open.spotify.com/playlist/1dBrJtTiDKm5ZXLec3M6um" target="_blank" rel="noopener" aria-label="Spotify"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0a12 12 0 1 0 0 24 12 12 0 0 0 0-24zm5.5 17.3a.75.75 0 0 1-1 .25c-2.8-1.7-6.3-2.1-10.4-1.1a.75.75 0 1 1-.35-1.45c4.5-1 8.4-.6 11.5 1.3.35.2.5.7.25 1zm1.5-3.3a.94.94 0 0 1-1.3.3c-3.2-2-8.1-2.5-11.9-1.4a.94.94 0 1 1-.55-1.8c4.3-1.3 9.7-.7 13.4 1.6.45.3.55.9.35 1.3zm.13-3.4C15.3 8.3 9 8.1 5.4 9.2a1.12 1.12 0 1 1-.65-2.15c4.2-1.3 11.1-1 15.5 1.6a1.12 1.12 0 0 1-1.1 1.95z"/></svg></a>
+        <a class="ico" href="https://wa.me/584146335812?text=Hola%20Nacho%2C%20quiero%20cotizar%20un%20proyecto" target="_blank" rel="noopener" aria-label="WhatsApp"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#i-wa"/></svg></a>
         <a href="https://music.apple.com/pa/playlist/nacho-peace-discography/pl.u-leyl0Y6tjlNWAEZ" target="_blank" rel="noopener">Apple Music</a>
         <a href="https://credits.muso.ai/profile/bfb73389-350a-4cc3-b164-c3de4fb26b3e" target="_blank" rel="noopener">Muso.ai</a>
       </nav>
     </div>
   </footer>
+
+  <!-- Botón flotante de WhatsApp -->
+  <a class="wa-float" href="https://wa.me/584146335812?text=Hola%20Nacho%2C%20quiero%20cotizar%20un%20proyecto" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#i-wa"/></svg>
+  </a>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="i-wa" viewBox="0 0 24 24"><path d="M12.04 2a9.9 9.9 0 0 0-8.5 14.9L2 22l5.25-1.5A9.95 9.95 0 1 0 12.04 2zm5.8 14.1c-.25.7-1.45 1.35-2 1.4-.5.05-1.1.2-3.7-.8-3.1-1.2-5.1-4.4-5.25-4.6-.15-.2-1.25-1.65-1.25-3.15s.8-2.25 1.05-2.55c.25-.3.55-.35.75-.35h.55c.2 0 .45-.05.65.5.25.6.85 2.1.9 2.25.05.15.1.35 0 .55-.1.2-.15.3-.3.5-.15.15-.3.35-.45.5-.15.15-.3.3-.15.6.15.3.7 1.2 1.5 1.9 1.05.95 1.9 1.25 2.2 1.4.3.15.45.1.65-.1.2-.2.75-.85.95-1.15.2-.3.4-.25.65-.15.25.1 1.65.8 1.95.95.3.15.5.2.55.3.1.1.1.6-.15 1.3z"/></symbol></defs></svg>
 
   <script src="script.js"></script>
 </body>
