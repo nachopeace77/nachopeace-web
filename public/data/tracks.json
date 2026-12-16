@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 21:22 UTC",
+ "updated": "2026-12-16 21:29 UTC",
  "playlist": "https://open.spotify.com/playlist/1dBrJtTiDKm5ZXLec3M6um",
  "tracks": [
   {
@@ -45,16 +45,34 @@
    "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e028640ee1604fe35ebc2e8bc65"
   },
   {
-   "id": "2B77HH65HhEZluq6uQI0yp",
-   "title": "New Generation",
-   "artists": "Nacho Peace, Sonyk On The Track",
-   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028a7a08db67a99ef50dce8d76"
+   "id": "4KNT3MFyD1XtIVuzSfdmuT",
+   "title": "No Soy Perfecto",
+   "artists": "Mestre, Manny Montes",
+   "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e022888c6646f6f160e15e6347b"
+  },
+  {
+   "id": "12oxLmkuoWQP3yZPnh0KRy",
+   "title": "El Cuento, Vol. 2",
+   "artists": "Ismael Tejada, Nick The Prodigy, CSHALOM, Elikemusic, Jay Changer, Daffy El Audio",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c2e15b9e4145f93dcd8e2fac"
   },
   {
    "id": "3EYUm2LVkruOgnVnmPCmVb",
    "title": "Libre",
    "artists": "Mestre, Christian Ponce",
    "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e022f224269a80fbeebe17d9148"
+  },
+  {
+   "id": "3KoGfJSuhd0ofcxiDI9TbB",
+   "title": "Fama",
+   "artists": "Merce, Azrael Sk, Gaviria",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e024dcf876e10d26e242c2ba813"
+  },
+  {
+   "id": "40XD7e9yRKNAPLmxuReDHR",
+   "title": "Mochila de Amor",
+   "artists": "El Mathew, Miguelito, Alberio",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0219e70b009e3c75b84bd087cb"
   },
   {
    "id": "7jnX6ryEAfWgnqz5g0JILX",
@@ -69,22 +87,34 @@
    "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c51c184d3c15693758336c69"
   },
   {
-   "id": "7J7ny6vxHiaI5f0lr9RdzB",
-   "title": "He Decidido",
-   "artists": "Casero, Abner RVR, Jaydan, Kerix",
-   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028ba97dffed74321d23760e2d"
+   "id": "37YwA7NpNacr13fGrJ61TK",
+   "title": "Llegaste a Tiempo",
+   "artists": "InfuZion, Binory",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02444e21b1003d118fc2a89336"
   },
   {
-   "id": "40XD7e9yRKNAPLmxuReDHR",
-   "title": "Mochila de Amor",
-   "artists": "El Mathew, Miguelito, Alberio",
-   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0219e70b009e3c75b84bd087cb"
+   "id": "2B77HH65HhEZluq6uQI0yp",
+   "title": "New Generation",
+   "artists": "Nacho Peace, Sonyk On The Track",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028a7a08db67a99ef50dce8d76"
+  },
+  {
+   "id": "2BytSdEMRg8VYv3dsiKMSz",
+   "title": "Mas de lo que pensé",
+   "artists": "Mariana Cook, Manny Montes",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f6d4dfed3c7dda6b687b0e9d"
   },
   {
    "id": "762v8j4gDtxnjBIVb1XWlV",
    "title": "Intro",
    "artists": "Lexington",
    "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02040972bba2ad821161cfbc28"
+  },
+  {
+   "id": "4km4GQi3z0qgnlOjGsyXfv",
+   "title": "Me Sostuvo",
+   "artists": "Ismael Tejada",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e023019a591f1f2c2bda31c4a2b"
   },
   {
    "id": "4NhrjZLLp7xzShyzklmvhi",
@@ -111,40 +141,22 @@
    "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02e44b43f7a5a7b3d81cda54aa"
   },
   {
-   "id": "12oxLmkuoWQP3yZPnh0KRy",
-   "title": "El Cuento, Vol. 2",
-   "artists": "Ismael Tejada, Nick The Prodigy, CSHALOM, Elikemusic, Jay Changer, Daffy El Audio",
-   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c2e15b9e4145f93dcd8e2fac"
-  },
-  {
    "id": "0ESwyfN6NYDiNsnrunmSEJ",
    "title": "Pesadilla",
    "artists": "Mestre, John Jay",
    "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e026e61e22a43d2a53e57a2584e"
   },
   {
-   "id": "4km4GQi3z0qgnlOjGsyXfv",
-   "title": "Me Sostuvo",
-   "artists": "Ismael Tejada",
-   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e023019a591f1f2c2bda31c4a2b"
-  },
-  {
-   "id": "2BytSdEMRg8VYv3dsiKMSz",
-   "title": "Mas de lo que pensé",
-   "artists": "Mariana Cook, Manny Montes",
-   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f6d4dfed3c7dda6b687b0e9d"
+   "id": "7J7ny6vxHiaI5f0lr9RdzB",
+   "title": "He Decidido",
+   "artists": "Casero, Abner RVR, Jaydan, Kerix",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028ba97dffed74321d23760e2d"
   },
   {
    "id": "3kI61XJ7onaNOu3isBWEvK",
    "title": "Con Dios",
    "artists": "Lexington",
    "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02465fe71c2228b0a2d644c546"
-  },
-  {
-   "id": "3KoGfJSuhd0ofcxiDI9TbB",
-   "title": "Fama",
-   "artists": "Merce, Azrael Sk, Gaviria",
-   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e024dcf876e10d26e242c2ba813"
   },
   {
    "id": "71t2dX60lyEItJcVF06vyO",
@@ -159,12 +171,6 @@
    "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02465fe71c2228b0a2d644c546"
   },
   {
-   "id": "37YwA7NpNacr13fGrJ61TK",
-   "title": "Llegaste a Tiempo",
-   "artists": "InfuZion, Binory",
-   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02444e21b1003d118fc2a89336"
-  },
-  {
    "id": "1QoaDO5be7L96F8ueyRrXZ",
    "title": "GOTICA",
    "artists": "Merce",
@@ -175,12 +181,6 @@
    "title": "Ahuuu",
    "artists": "Lexington",
    "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02465fe71c2228b0a2d644c546"
-  },
-  {
-   "id": "4KNT3MFyD1XtIVuzSfdmuT",
-   "title": "No Soy Perfecto",
-   "artists": "Mestre, Manny Montes",
-   "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e022888c6646f6f160e15e6347b"
   },
   {
    "id": "1LH2rb4alk3bK13XfOMi9Z",
