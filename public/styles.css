@@ -358,7 +358,7 @@ h2 { font-size: clamp(1.7rem, 3.4vw, 2.6rem); line-height: 1.12; letter-spacing:
 .wa-float svg { width: 32px; height: 32px; }
 
 /* ===== Discografía v4: carátulas grandes + reproductor integrado ===== */
-.dgrid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 18px; align-items: start; }
+.dgrid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 26px; align-items: start; }
 .dtrack { background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 10px; transition: border-color .2s, transform .2s; }
 .dtrack:hover { border-color: rgba(232, 194, 95, .4); transform: translateY(-2px); }
 .dtrack.is-playing { border-color: rgba(232, 194, 95, .6); box-shadow: 0 0 0 1px rgba(232, 194, 95, .25); }
@@ -378,8 +378,7 @@ h2 { font-size: clamp(1.7rem, 3.4vw, 2.6rem); line-height: 1.12; letter-spacing:
 .page-hero { padding: 64px 0 32px; text-align: center; }
 .page-hero h1 { font-size: clamp(2rem, 4.5vw, 3.2rem); letter-spacing: -.03em; line-height: 1.1; }
 .page-hero p { color: var(--muted); max-width: 640px; margin: 14px auto 0; }
-@media (max-width: 1100px) { .dgrid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
-@media (max-width: 860px) { .dgrid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; } }
+@media (max-width: 860px) { .dgrid { gap: 16px; } }
 @media (max-width: 640px) {
   .dgrid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
   .dtrack .tplay { width: 48px; height: 48px; }
@@ -393,3 +392,11 @@ h2 { font-size: clamp(1.7rem, 3.4vw, 2.6rem); line-height: 1.12; letter-spacing:
 .dtrack.is-playing .pbar { opacity: 1; }
 .pbar span { display: block; height: 100%; width: 0; background: linear-gradient(90deg, #f1d47a, #d9b04f); transition: width .4s linear; }
 .dtrack.is-playing .tplay { box-shadow: 0 0 0 4px rgba(232, 194, 95, .3), 0 6px 18px rgba(0, 0, 0, .4); }
+
+.dtrack { padding: 14px; border-radius: 24px; }
+.dtrack .cover { border-radius: 18px; }
+.dinfo { padding: 16px 8px 8px; }
+.dinfo h3 { font-size: 1.2rem; }
+.dinfo p { font-size: .95rem; }
+.dtrack .tplay { width: 64px; height: 64px; right: 14px; bottom: 14px; }
+@media (max-width: 640px) { .dgrid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; } .dtrack { padding: 10px; border-radius: 18px; } .dinfo h3 { font-size: 1rem; } .dinfo p { font-size: .82rem; } .dtrack .tplay { width: 48px; height: 48px; right: 10px; bottom: 10px; } }
