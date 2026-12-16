@@ -14,7 +14,7 @@
       s.src = "https://open.spotify.com/embed/iframe-api/v1";
       s.async = true; s.onerror = reject;
       document.head.appendChild(s);
-      setTimeout(() => reject(new Error("timeout")), 5000);
+      setTimeout(() => reject(new Error("timeout")), 12000);
     });
     return apiPromise;
   }
