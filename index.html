@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nacho Peace — Mezcla, Mastering y Producción | OD Records Studios</title>
+  <meta name="description" content="Nacho Peace: ingeniero de mezcla y mastering en OD Records Studios (Venezuela). Sonido analógico y precisión digital para tu música." />
+  <meta name="theme-color" content="#0b0b0d" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand" aria-label="Nacho Peace, inicio">
+        <span class="brand-mark" aria-hidden="true">NP</span>
+        <span class="brand-text"><strong>Nacho Peace</strong><small>OD RECORDS STUDIOS</small></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="main-nav">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="main-nav" class="main-nav" aria-label="Principal">
+        <a href="#inicio" class="is-active">Inicio</a>
+        <a href="#bio">Bio</a>
+        <a href="#discografia">Discografía</a>
+        <a href="#prensa">Actualidad y Prensa</a>
+        <a href="#contacto">Contacto</a>
+        <a href="#contacto" class="nav-cta">Cotizar Proyecto <span aria-hidden="true">→</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1 · HERO -->
+    <section id="inicio" class="hero">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="pill"><span class="dot"></span> Mezcla · Mastering · Producción musical</p>
+          <h1>Sonido analógico y precisión digital para <span class="gold">tu música.</span></h1>
+          <p class="hero-subtitle">
+            Poseo la experiencia, las habilidades y el equipamiento analógico, fusionado con las últimas
+            innovaciones en complementos digitales, para llevar a cabo tus producciones discográficas,
+            garantizando los más altos estándares de calidad en el mercado.
+          </p>
+          <div class="hero-actions">
+            <a href="#antes-despues" class="btn btn-primary">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 14v-2a9 9 0 0 1 18 0v2"/><path d="M21 15a2 2 0 0 1-2 2h-1v-5h1a2 2 0 0 1 2 2zM3 15a2 2 0 0 0 2 2h1v-5H5a2 2 0 0 0-2 2z"/></svg>
+              Escuchar Antes / Después
+            </a>
+            <a href="#servicios" class="btn btn-secondary">Ver Servicios</a>
+          </div>
+          <ul class="stats" aria-label="Cifras">
+            <li><strong data-count="150" data-prefix="+">+0</strong><span>Artistas</span></li>
+            <li><strong data-count="700" data-prefix="+">+0</strong><span>Producciones</span></li>
+            <li><strong data-count="3" data-prefix="+" data-suffix="M">+0M</strong><span>Streams</span></li>
+            <li><strong data-count="18" data-prefix="+" data-suffix="a">+0a</strong><span>Experiencia</span></li>
+          </ul>
+        </div>
+
+        <div class="hero-photo">
+          <div class="photo-outer">
+            <div class="photo-frame">
+              <!-- Tu foto: img/nacho-peace.jpg -->
+              <img src="img/nacho-peace.jpg" alt="Nacho Peace en OD Records Studios" onerror="this.remove()" />
+              <span class="photo-fallback" aria-hidden="true">Nacho Peace · OD Records</span>
+              <span class="photo-badge">OD Records Studios</span>
+              <div class="photo-caption">
+                <div>
+                  <h2>Nacho Peace</h2>
+                  <p>Ingeniero de Mezcla &amp; Mastering</p>
+                </div>
+                <a class="muso" href="https://credits.muso.ai/profile/bfb73389-350a-4cc3-b164-c3de4fb26b3e" target="_blank" rel="noopener">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm-1.2 14.2-3.5-3.5 1.4-1.4 2.1 2.1 4.9-4.9 1.4 1.4z"/></svg>
+                  Muso.ai
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6"/></svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2 · ANTES / DESPUÉS -->
+    <section id="antes-despues" class="section">
+      <div class="container">
+        <div class="section-heading center-text">
+          <p class="eyebrow">Comparación sonora</p>
+          <h2>Escucha la diferencia <span class="gold">Antes y Después</span></h2>
+          <p>Selecciona el género musical y alterna entre el antes y el después en Mezcla y Masterización.</p>
+        </div>
+        <div class="tabs" id="genre-tabs" role="tablist" aria-label="Género musical"></div>
+        <div class="ab-list" id="ab-list"></div>
+      </div>
+    </section>
+
+    <!-- 3 · SERVICIOS -->
+    <section id="servicios" class="section section-line">
+      <div class="container">
+        <div class="section-heading center-text">
+          <p class="eyebrow">Servicios de estudio</p>
+          <h2>Elevamos tu producción al <span class="gold">estándar internacional</span></h2>
+        </div>
+        <div class="grid-4">
+          <article class="svc">
+            <span class="tag">Tiempo de entrega 3–5 días</span>
+            <h3>Mezcla</h3>
+            <p>Exclusividad y calidad garantizada. Colaboramos contigo de manera cercana para alcanzar un resultado premium, fusionando tu visión con nuestra experiencia. Nos encargaremos de mezclar tu instrumental y voces, elevando al máximo el potencial de tu canción y cuidando cada detalle, porque mereces nada menos que la perfección.</p>
+            <a class="btn btn-ghost" href="#contacto" data-service="Mezcla">Solicitar Mezcla</a>
+          </article>
+          <article class="svc svc-hot">
+            <span class="tag">Tiempo de entrega 2–3 días</span>
+            <h3>Mastering por Stems</h3>
+            <p>El mastering por stems se ha convertido en el servicio más demandado actualmente. Este proceso nos brinda un control absoluto sobre la mezcla final, permitiendo añadir mayor profundidad, dimensión y una optimización precisa del rango dinámico.</p>
+            <a class="btn btn-primary" href="#contacto" data-service="Mastering por Stems">Solicitar Mastering por Stems</a>
+          </article>
+          <article class="svc">
+            <span class="tag">Tiempo de entrega 2–3 días</span>
+            <h3>Mastering Estándar</h3>
+            <p>Contamos con el equipo ideal para añadir a tus mezclas ese toque mágico final, realzando la riqueza armónica y manteniendo intacta la calidez y dinámica del sonido. No solo ganarás potencia, sino que alcanzarás un nivel superior de calidad. Elevamos tu canción al estándar sonoro de la industria estadounidense.</p>
+            <a class="btn btn-ghost" href="#contacto" data-service="Mastering Estándar">Solicitar Mastering Estándar</a>
+          </article>
+          <article class="svc">
+            <span class="tag">Tiempo de entrega 2–4 días</span>
+            <h3>Beat / Instrumental</h3>
+            <p>Gracias a nuestra amplia experiencia, somos capaces de llevar tus melodías y conceptos creativos a un nivel superior. Contamos con un sólido historial de producción que abarca cientos de instrumentales en géneros como pop, reggaetón, rap, R&amp;B, hip-hop, rock, dancehall, afrobeat y muchas más.</p>
+            <a class="btn btn-ghost" href="#contacto" data-service="Beat / Instrumental">Solicitar Beat / Instrumental</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4 · DISCOGRAFÍA -->
+    <section id="discografia" class="section section-line">
+      <div class="container">
+        <div class="section-heading center-text">
+          <p class="eyebrow">Trabajos destacados</p>
+          <h2>Discografía <span class="gold">Seleccionada</span></h2>
+          <p>Dale Play en cualquier tarjeta para escuchar el previo oficial de Spotify o ábrela directamente en tu app.</p>
+        </div>
+        <div class="disco" id="disco" aria-live="polite"></div>
+        <div class="center">
+          <button class="btn btn-outline" id="disco-more" type="button">Ver más <span aria-hidden="true">→</span></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5 · PRENSA -->
+    <section id="prensa" class="section section-line">
+      <div class="container">
+        <div class="section-heading center-text">
+          <p class="eyebrow">Lanzamientos &amp; reseñas</p>
+          <h2>Actualidad y <span class="gold">Prensa</span></h2>
+        </div>
+        <div class="news">
+          <article class="news-card">
+            <div class="news-img"><span>Guerrero – Mexicano 777 Ft Mestre</span></div>
+            <div class="news-body">
+              <p class="tag-line">Mezcla y mastering por Nacho Peace en OD Récords Studios</p>
+              <h3>Guerrero – Mexicano 777 Ft Mestre</h3>
+              <p>Nacho Peace trabajó en la mezcla y masterización de “Guerrero”, una colaboración entre Mexicano 777 y Mestre.</p>
+              <a class="more" href="https://nachopeace.com/guerrero-mexicano-777-ft-mestre/" target="_blank" rel="noopener">Leer más ›</a>
+            </div>
+          </article>
+          <article class="news-card">
+            <div class="news-img"><span>Mochila de Amor – El Mathew</span></div>
+            <div class="news-body">
+              <p class="tag-line">Masterización por Nacho Peace</p>
+              <h3>Mochila de Amor – El Mathew Ft Miguelito, Alberio</h3>
+              <p>Nacho Peace hizo la masterización de “Mochila de Amor”, un éxito de bachata urbana.</p>
+              <a class="more" href="https://nachopeace.com/mochila-de-amor-miguelito-ft-el-mathew-alberio/" target="_blank" rel="noopener">Leer más ›</a>
+            </div>
+          </article>
+        </div>
+        <div class="center"><a class="btn btn-outline" href="https://nachopeace.com/news/" target="_blank" rel="noopener">Ver más <span aria-hidden="true">→</span></a></div>
+      </div>
+    </section>
+
+    <!-- 6 · TESTIMONIOS -->
+    <section id="testimonios" class="section section-line">
+      <div class="container">
+        <div class="section-heading center-text">
+          <p class="eyebrow">Opiniones reales</p>
+          <h2>Lo que dicen los <span class="gold">Artistas y Productores</span></h2>
+        </div>
+        <div class="grid-3" id="testimonials"></div>
+      </div>
+    </section>
+
+    <!-- BIO -->
+    <section id="bio" class="section section-line">
+      <div class="container bio">
+        <div>
+          <p class="eyebrow">Bio</p>
+          <h2>Luis Ignacio Peralta, <span class="gold">Nacho Peace</span></h2>
+        </div>
+        <div class="bio-text">
+          <p>Estudió Ingeniería de Sonido en Miami, Florida, y en su Venezuela natal, donde se certificó como productor e ingeniero en mezcla y masterización. En 2008 fundó OD Récords Studios y se dedicó de tiempo completo al audio.</p>
+          <p>Ofrece grabación, diseño de sonido, acústica, calibración, mezcla y masterización. Ha colaborado con más de 150 artistas y producido más de 700 canciones, con especialidad en música urbana.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="section section-line">
+      <div class="container contact">
+        <div>
+          <p class="eyebrow">Contacto</p>
+          <h2>¡Escríbeme tu <span class="gold">pregunta!</span></h2>
+          <p class="muted">Háganos saber si tiene alguna solicitud en términos de nuestros servicios. Usualmente respondemos en 12 horas, pero podemos ser más rápidos.</p>
+        </div>
+        <form class="form" id="contact-form">
+          <label>Nombre<input name="nombre" required autocomplete="name" /></label>
+          <label>Correo<input name="correo" type="email" required autocomplete="email" /></label>
+          <label>Servicio
+            <select name="servicio" id="f-servicio">
+              <option>Mezcla</option><option>Mastering por Stems</option><option>Mastering Estándar</option><option>Beat / Instrumental</option><option>Otro</option>
+            </select>
+          </label>
+          <label>Mensaje<textarea name="mensaje" rows="4" required></textarea></label>
+          <button class="btn btn-primary" type="submit">Enviar</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Nacho Peace · OD Records Studios · Peace Audio Labs</p>
+      <nav class="socials" aria-label="Redes">
+        <a href="https://instagram.com/nachopeace" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.youtube.com/playlist?list=PLViKTSJ6d-KLVKhN4YcBQDSCnx8VbOP0z" target="_blank" rel="noopener">YouTube</a>
+        <a href="https://open.spotify.com/playlist/1dBrJtTiDKm5ZXLec3M6um" target="_blank" rel="noopener">Spotify</a>
+        <a href="https://music.apple.com/pa/playlist/nacho-peace-discography/pl.u-leyl0Y6tjlNWAEZ" target="_blank" rel="noopener">Apple Music</a>
+        <a href="https://credits.muso.ai/profile/bfb73389-350a-4cc3-b164-c3de4fb26b3e" target="_blank" rel="noopener">Muso.ai</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
