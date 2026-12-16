@@ -202,7 +202,7 @@ document.addEventListener("DOMContentLoaded", () => {
   });
 
   /* ===== Discografía (automática desde data/tracks.json) ===== */
-  if (window.NPDisco) NPDisco.init({ grid: "#disco", limit: 15, src: "data/tracks.json" });
+  if (window.NPDisco) NPDisco.init({ grid: "#disco", limit: 16, src: "data/tracks.json" });
 
   /* ===== Servicios → formulario ===== */
   function bindService(a) { a.addEventListener("click", () => { $("#f-servicio").value = a.dataset.service; }); }

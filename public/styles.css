@@ -400,3 +400,12 @@ h2 { font-size: clamp(1.7rem, 3.4vw, 2.6rem); line-height: 1.12; letter-spacing:
 .dinfo p { font-size: .95rem; }
 .dtrack .tplay { width: 64px; height: 64px; right: 14px; bottom: 14px; }
 @media (max-width: 640px) { .dgrid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; } .dtrack { padding: 10px; border-radius: 18px; } .dinfo h3 { font-size: 1rem; } .dinfo p { font-size: .82rem; } .dtrack .tplay { width: 48px; height: 48px; right: 10px; bottom: 10px; } }
+
+/* Inicio: 4 por fila */
+.dgrid.cols4 { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; }
+.dgrid.cols4 .dtrack { padding: 12px; border-radius: 22px; }
+.dgrid.cols4 .dinfo h3 { font-size: 1.05rem; }
+.dgrid.cols4 .dinfo p { font-size: .88rem; }
+.dgrid.cols4 .tplay { width: 56px; height: 56px; right: 12px; bottom: 12px; }
+@media (max-width: 1000px) { .dgrid.cols4 { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 640px) { .dgrid.cols4 { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; } .dgrid.cols4 .tplay { width: 48px; height: 48px; } }
