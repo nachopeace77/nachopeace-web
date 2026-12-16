@@ -1,28 +1,5 @@
 /* ========= DATOS (editar aquí) ========= */
 
-// IDs de Spotify tomados de nachopeace.com. Título y carátula se leen de Spotify (oEmbed).
-const TRACK_IDS = [
-  "7l7lLySm7SIcPBLO8hHPFS", "0R2V5ian1BRSwOCJGh65yM", "1e1PAv8CdriugPS5h7ZHgg",
-  "7r8Ixgi5fuaiaf3U2DVYGQ", "3KoGfJSuhd0ofcxiDI9TbB", "3EYUm2LVkruOgnVnmPCmVb",
-  "12oxLmkuoWQP3yZPnh0KRy", "4KNT3MFyD1XtIVuzSfdmuT", "1gr4gidNExdlig7pWH3TOh",
-  "2BytSdEMRg8VYv3dsiKMSz", "3I5c80n14GcgYuIMAeZ9Ec", "0yoAG1KCroxbxfYhWVDzMJ",
-];
-
-// Artista y trabajo realizado, verificados en la sección News de nachopeace.com.
-// keys = título normalizado (sin tildes ni símbolos) tal como lo devuelve Spotify.
-const TRACK_INFO = [
-  { keys: ["guerrero"], a: "Mexicano 777 ft. Mestre", r: "Mezcla + Master" },
-  { keys: ["mochila de amor"], a: "El Mathew ft. Miguelito, Alberio", r: "Master" },
-  { keys: ["libre"], a: "Mestre ft. Christian Ponce (El Sica)", r: "Mezcla + Master" },
-  { keys: ["destinados"], a: "Merce", r: "Mezcla + Master" },
-  { keys: ["el cuento rmx", "el cuento"], a: "Ismael Tejada y otros", r: "Mezcla + Master" },
-  { keys: ["no soy perfecto"], a: "Manny Montes ft. Mestre", r: "Mezcla + Master" },
-  { keys: ["restaurame"], a: "Don Beza ft. Bengie", r: "Mezcla" },
-  { keys: ["mas de lo que pense"], a: "Manny Montes ft. Mariana Cook", r: "Mezcla + Master" },
-  { keys: ["rap femenino"], a: "B-ON ft. Lizzy Parra, La Noe, Sarah La Profeta", r: "Master" },
-  { keys: ["me enamoro"], a: "Alex Márquez ft. Néstor NHV", r: "Mezcla + Master" },
-];
-
 // Artistas de la sección de créditos de nachopeace.com.
 const CREDITS = [
   "Santiago", "Alberio", "Mickey Angelo", "Lutherking", "Emma y Mánuel", "Aromci", "Elikemusic", "CsShalom",
@@ -224,54 +201,8 @@ document.addEventListener("DOMContentLoaded", () => {
     tabs.appendChild(b);
   });
 
-  /* ===== Discografía: destacada + carrusel ===== */
-  const disco = $("#disco"), feature = $("#feature");
-  function buildTrack(id, big) {
-    const c = document.createElement("article");
-    c.className = "track" + (big ? " feat" : "");
-    c.innerHTML = `
-      <div class="cover" data-state="loading">
-        <span class="sp">${SPOTIFY_ICON}</span>
-        <button class="tplay" type="button" aria-label="Reproducir">${PLAY_ICON}</button>
-      </div>
-      <div class="tinfo">
-        ${big ? '<p class="eyebrow">Canción destacada</p>' : ""}
-        <h3>Cargando…</h3><p class="tartist"></p><span class="role" hidden></span>
-        ${big ? `<div class="fbtns"><button class="btn btn-primary" type="button" data-act="play">${PLAY_ICON} Escuchar</button><a class="btn btn-outline" href="https://open.spotify.com/track/${id}" target="_blank" rel="noopener">Abrir en Spotify</a></div>` : ""}
-      </div>`;
-    const openEmbed = () => {
-      document.querySelectorAll(".track .embed").forEach((e) => e.remove());
-      const f = document.createElement("iframe");
-      f.className = "embed"; f.title = "Reproductor de Spotify";
-      f.src = `https://open.spotify.com/embed/track/${id}?theme=0`;
-      f.allow = "autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture";
-      $(".cover", c).appendChild(f);
-    };
-    $(".tplay", c).addEventListener("click", openEmbed);
-    const pb = $("[data-act='play']", c); if (pb) pb.addEventListener("click", openEmbed);
-    fetch(`https://open.spotify.com/oembed?url=${encodeURIComponent("https://open.spotify.com/track/" + id)}`)
-      .then((r) => r.json()).then((d) => {
-        const cover = $(".cover", c);
-        cover.style.backgroundImage = `url("${d.thumbnail_url}")`; cover.dataset.state = "ok";
-        $("h3", c).textContent = d.title;
-        const key = norm(d.title);
-        const info = TRACK_INFO.find((t) => t.keys.some((k) => key === k || key.startsWith(k + " ")));
-        if (info) {
-          $(".tartist", c).textContent = info.a;
-          const role = $(".role", c); role.textContent = info.r; role.hidden = false;
-        }
-      }).catch(() => {
-        $(".cover", c).dataset.state = "fail";
-        $("h3", c).textContent = "Escuchar en Spotify";
-        $(".tartist", c).innerHTML = `<a href="https://open.spotify.com/track/${id}" target="_blank" rel="noopener">Abrir canción</a>`;
-      });
-    return c;
-  }
-  feature.appendChild(buildTrack(TRACK_IDS[0], true));
-  TRACK_IDS.slice(1).forEach((id) => disco.appendChild(buildTrack(id, false)));
-  const step = () => Math.max(220, disco.clientWidth * 0.8);
-  $(".rail-prev").addEventListener("click", () => disco.scrollBy({ left: -step(), behavior: reduce ? "auto" : "smooth" }));
-  $(".rail-next").addEventListener("click", () => disco.scrollBy({ left: step(), behavior: reduce ? "auto" : "smooth" }));
+  /* ===== Discografía (automática desde data/tracks.json) ===== */
+  if (window.NPDisco) NPDisco.init({ grid: "#disco", limit: 15, src: "data/tracks.json" });
 
   /* ===== Servicios → formulario ===== */
   function bindService(a) { a.addEventListener("click", () => { $("#f-servicio").value = a.dataset.service; }); }
