@@ -424,7 +424,7 @@ h2 { font-size: clamp(1.7rem, 3.4vw, 2.6rem); line-height: 1.12; letter-spacing:
 .avatar.has-img { border: 2px solid var(--gold); padding: 0; background: #111; }
 .avatar img { width: 100%; height: 100%; object-fit: cover; display: block; }
 /* Logo del pie: centrado óptico con las letras */
-.f-logo { width: min(210px, 56vw); transform: translateX(2%); }
+.f-logo { width: min(210px, 56vw); transform: translateX(5%); }
 
 /* Ondas en movimiento */
 .wave i { transform-origin: center; animation: onda 1.6s ease-in-out infinite; will-change: transform; }
