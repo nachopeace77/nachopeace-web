@@ -28,6 +28,7 @@
   function closeCurrent() {
     if (!current) return;
     const c = current; current = null;
+    if (c.fb) { c.fb.remove(); c.fb = null; }
     try { ctrl && ctrl.pause(); } catch (e) {}
     pending = null;
     reset(c);
@@ -37,17 +38,27 @@
      Al abrir la página se carga una sola vez la API y el reproductor (oculto). Al tocar una canción
      solo se cambia la pista (loadUri) y se da play, sin volver a cargar nada. */
   let ctrl = null, ctrlReady = false, apiFailed = false, warmStarted = false, pending = null;
+  const DEBUG = /[?&]debug\b/.test(location.search);
+  let dbgEl = null, dbgLines = [];
+  function dbg(m) {
+    if (!DEBUG) return;
+    if (!dbgEl) { dbgEl = document.createElement("pre"); dbgEl.style.cssText = "position:fixed;left:8px;bottom:8px;z-index:99999;margin:0;padding:8px 10px;background:#000c;color:#7CFC90;font:12px/1.4 monospace;max-width:92vw;white-space:pre-wrap;border-radius:8px"; document.body.appendChild(dbgEl); }
+    dbgLines.push(m); dbgLines = dbgLines.slice(-7); dbgEl.textContent = dbgLines.join("\n");
+  }
   function onUpdate(e) {
     const c = current, d = (e && e.data) || {};
+    if (DEBUG) dbg("pos " + Math.round((d.position || 0) / 1000) + "s / dur " + Math.round((d.duration || 0) / 1000) + "s · pausa: " + d.isPaused + " · buffering: " + d.isBuffering);
     if (!c) return;
     if (!d.isPaused) c.started = true;
-    if (!c.seeked && !d.isPaused && d.duration > 0) {
-      c.seeked = true;
-      // Arranca en el coro / la parte más intensa: la marca "start" (segundos) de la canción, o una estimación.
+    if (!c.seekDone && !d.isPaused && d.duration > 0) {
+      // Arranca en el coro / la parte más intensa: marca "start" (segundos) de la canción, o una estimación.
       const dur = d.duration / 1000;
-      let s = c.start != null ? Number(c.start) : Math.min(Math.max(dur * 0.25, 25), 60);
-      if (s > dur - 35) s = Math.max(0, dur - 35);
-      if (s > 5 && d.position < (s - 3) * 1000) { try { ctrl.seek(s); } catch (err) {} }
+      let s0 = c.start != null ? Number(c.start) : Math.min(Math.max(dur * 0.25, 25), 60);
+      if (s0 > dur - 35) s0 = Math.max(0, dur - 35);
+      if (s0 <= 5 || d.position >= (s0 - 3) * 1000) c.seekDone = true;        // ya está ahí (o no se puede)
+      else if (Date.now() - (c.lastSeek || 0) > 900 && (c.tries = (c.tries || 0) + 1) <= 4) {
+        c.lastSeek = Date.now(); dbg("seek → " + s0 + "s"); try { ctrl.seek(s0); } catch (err) { dbg("seek error: " + err); }
+      }
     }
     if (c.bar && d.duration) c.bar.style.width = Math.min(100, (d.position / d.duration) * 100) + "%";
     if (c.started && d.isPaused && d.duration && d.position >= d.duration - 500) closeCurrent();
@@ -81,6 +92,7 @@
     host.innerHTML = `<iframe title="Reproductor de Spotify" src="https://open.spotify.com/embed/track/${c.id}?theme=0" width="100%" height="80" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>`;
     c.fb = host;
   }
+  const COARSE = !!(window.matchMedia && matchMedia("(pointer: coarse)").matches);
   function openPlayer(card, t) {
     const btn = card.querySelector(".tplay");
     if (current && current.card === card) { closeCurrent(); return; }
@@ -89,8 +101,11 @@
     const bar = card.querySelector(".pbar span");
     card.classList.add("is-playing");
     btn.innerHTML = PAUSE; btn.setAttribute("aria-label", "Pausar");
-    const c = current = { card, btn, bar, id: t.id, start: t.start, started: false, fb: null, seeked: false };
-    if (apiFailed) { fallback(c); return; }
+    const c = current = { card, btn, bar, id: t.id, start: t.start, started: false, fb: null, seekDone: false };
+    // En teléfonos y tabletas el navegador no deja iniciar el audio de un reproductor oculto:
+    // se muestra la barra de Spotify para tocar su play. En computadora, si en 4 s no suena, también.
+    if (apiFailed || COARSE) { fallback(c); return; }
+    setTimeout(() => { if (current === c && !c.started && !c.fb) { try { ctrl && ctrl.pause(); } catch (e) {} fallback(c); } }, 4000);
     pending = { id: t.id };
     warm(t.id);
     if (ctrlReady) startPending();   // ya está precargado: suena de inmediato

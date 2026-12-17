@@ -10,13 +10,13 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="../styles.css?v=40" />
+  <link rel="stylesheet" href="../styles.css?v=46" />
 </head>
 <body>
   <header class="site-header">
     <div class="container header-inner">
       <a href="../" class="brand" aria-label="Nacho Peace, inicio">
-        <span class="brand-mark" aria-hidden="true">NP</span>
+        <img class="brand-logo" src="../img/np-logo.png" alt="" width="63" height="45" decoding="async">
         <span class="brand-text"><strong>Nacho Peace</strong><small>OD RECORDS STUDIOS</small></span>
       </a>
       <button class="nav-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="main-nav">
@@ -74,14 +74,15 @@
     </div>
   </footer>
 
-  <script src="../disco.js?v=40"></script>
+  <script src="../disco.js?v=46"></script>
   <script>
     document.getElementById("year").textContent = new Date().getFullYear();
     const t = document.querySelector(".nav-toggle"), n = document.getElementById("main-nav");
     t.addEventListener("click", () => { const o = n.classList.toggle("is-open"); t.setAttribute("aria-expanded", String(o)); });
     NPDisco.init({ grid: "#disco", src: "../data/tracks.json", search: "#dq", more: "#dmore", count: "#dcount", cap: 48 });
   </script>
-  <script src="../i18n.js?v=40"></script>
-  <script src="../mail.js?v=40"></script>
+  <script src="../cotizar.js?v=46"></script>
+  <script src="../i18n.js?v=46"></script>
+  <script src="../mail.js?v=46"></script>
 </body>
 </html>

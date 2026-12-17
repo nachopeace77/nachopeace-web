@@ -112,6 +112,12 @@ document.addEventListener("DOMContentLoaded", () => {
     const items = CREDITS.map((n) => `<span>${esc(n)}</span>`).join("");
     mq.innerHTML = items + items;
     mq.style.animationDuration = Math.round(CREDITS.length * 1.8) + "s";
+    // La franja empieza a moverse (desde los más conocidos) cuando el visitante ya está llegando a ella.
+    const box = mq.parentElement;
+    if ("IntersectionObserver" in window) {
+      const io = new IntersectionObserver((es) => { if (es.some((e) => e.isIntersecting)) { box.classList.add("run"); io.disconnect(); } }, { rootMargin: "0px 0px -18% 0px", threshold: 0.2 });
+      io.observe(box);
+    } else box.classList.add("run");
   }
 
   /* ===== Testimonios: carrusel que pasa solo ===== */
