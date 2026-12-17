@@ -29,7 +29,6 @@
     if (!current) return;
     const c = current; current = null;
     try { ctrl && ctrl.pause(); } catch (e) {}
-    try { aud.pause(); } catch (e) {}
     pending = null;
     reset(c);
   }
@@ -74,18 +73,6 @@
     host.innerHTML = `<iframe title="Reproductor de Spotify" src="https://open.spotify.com/embed/track/${c.id}?theme=0" width="100%" height="80" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>`;
     c.fb = host;
   }
-  /* Vista previa de 30 s con audio directo: suena en el mismo instante del clic. */
-  const aud = new Audio(); aud.preload = "none";
-  aud.addEventListener("timeupdate", () => {
-    const c = current; if (!c || !c.audio || !aud.duration) return;
-    if (c.bar) c.bar.style.width = Math.min(100, (aud.currentTime / aud.duration) * 100) + "%";
-  });
-  aud.addEventListener("ended", () => { if (current && current.audio) closeCurrent(); });
-  aud.addEventListener("error", () => {
-    const c = current; if (!c || !c.audio) return;
-    c.audio = false; aud.removeAttribute("src");       // si el audio falla, usa el reproductor de Spotify
-    pending = { id: c.id }; warm(c.id); if (ctrlReady) startPending(); else if (apiFailed) fallback(c);
-  });
   function openPlayer(card, t) {
     const btn = card.querySelector(".tplay");
     if (current && current.card === card) { closeCurrent(); return; }
@@ -94,12 +81,7 @@
     const bar = card.querySelector(".pbar span");
     card.classList.add("is-playing");
     btn.innerHTML = PAUSE; btn.setAttribute("aria-label", "Pausar");
-    const c = current = { card, btn, bar, id: t.id, started: false, fb: null, audio: false };
-    if (t.preview) {
-      c.audio = true; aud.src = t.preview;
-      const pr = aud.play(); if (pr && pr.catch) pr.catch(() => {});
-      return;
-    }
+    const c = current = { card, btn, bar, id: t.id, started: false, fb: null };
     if (apiFailed) { fallback(c); return; }
     pending = { id: t.id };
     warm(t.id);
