@@ -107,10 +107,10 @@
       const step = opts.step || 20;
       const draw = (reset) => {
         if (reset) { closeCurrent(); grid.innerHTML = ""; shown = 0; }
-        const limit = opts.limit || (shown + step);
+        const limit = opts.limit || opts.cap || (shown + step);
         list.slice(shown, limit).forEach((t) => grid.appendChild(card(t)));
         shown = Math.min(limit, list.length);
-        if (more) more.hidden = opts.limit ? true : shown >= list.length;
+        if (more) more.hidden = (opts.limit || opts.cap) ? true : shown >= list.length;
         if (count) count.textContent = list.length + " canciones";
       };
       draw(true);

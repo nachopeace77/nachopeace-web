@@ -1,16 +1,17 @@
 /* ========= DATOS (editar aquí) ========= */
 
 // Artistas de la sección de créditos de nachopeace.com.
-const CREDITS = ["Manny Montes", "Christian Ponce", "Ariel Kelly", "Sr. Perez (Aposento Alto)", "El Leo Pa", "Alex Márquez", "Nk Profeta", "TNT El César", "DJ Blaster", "Dj Pablo", "Gastam", "Wolandia", "Temperamento", "Mestre", "Michael Pratts", "Gabriel Rodríguez EMC", "Sarah la Profeta", "Lizzy Parra", "B-On", "La Noe (Aposento Alto)", "Maso el Presidente", "Yanuri", "Memo El afueguember", "Michael Rodriguez", "Yariel", "Baby Nory", "Jay Kalyl", "Miguelito", "Bengíe", "Goyo", "Onell Díaz", "Taylor Emisario", "Don Beza", "Valette", "Big trueno", "Mister Chris", "Ismael Tejada", "Niko Eme", "Borrero", "Jaydan", "Mr. Yeizon", "Pauneto", "Lara Street Prophet", "Jennifer hurtado", "Talina", "Rebekah Grace", "Guerrero de Cristo", "J-Con", "Mariana Cook", "Gabby Blanco", "Mexicano 777", "MD Otero", "Merce", "DJ Materia Prima", "Lyam", "Infuzion", "Richy el bendecido", "MJ", "Lexington", "Sanz", "Yorvit Mc", "Alcia", "Dualldo", "Darwin Cruz", "Dímelo Tony", "Mariam Jiménez", "Joannie", "Eva nova 316", "Gaviria", "Azrael SK", "Vel García", "David elévate", "Yulai", "Adryel", "Jolodiel", "Chiqui", "JTX", "Danny D Leon", "Bigg Daddie", "Dreko el Prodigio", "Danelis", "Fathima", "Mr. Warrior", "3R", "Abner RVR", "El sabio", "Neshi AV", "El Mathew", "El Prezz", "Nash", "Dixon Carreras", "Mickey Angelo", "Mesiánico", "Davinchi", "Vianca the Grace", "Ferrer el tanque", "El Capellán", "J Meléndez", "Rubian", "Angelouz", "Victory", "Yorsy Frederik", "Sergio el Realista", "Fito Herrera", "Mr. R", "Amézquita", "Mr. Fredd", "Stydel", "J Melly", "Araik", "Hiram Díaz", "EFKTO", "Daffy el audio", "John Jey", "Rupert el dinámico", "Miguel Adrián", "Jun LP", "Jefry", "Indriago", "Emisario el apóstol", "Ak66", "Explícito boom", "Darknuc", "Kruzzy Co", "Over Driver", "Peter Black", "Portadores de Gloria", "Big Willie", "Los agentes", "Frando D", "Papo V", "Josué la Promesa", "Imer Xavier", "Kerix", "José Pr", "Daniel Chávez", "El Chal", "Shinny girl", "Lyriko", "Donki Rap", "Ángel Doze", "Jd musik", "Fanny Plaza", "Pintos", "Duvan", "Marcos cool", "Garvey", "Jay changer", "Practiko", "Nick the prodigy", "Joeky Santana", "Lpk", "Wilianny MC", "Wenzen", "Diana amesti", "Gilberth Bermúdez", "Rafael Chirinos", "The Maestro", "Néstor NHV", "Oma Arroyo", "Vencedor", "Oxiel", "Melissa herrera", "Yanel", "CsShalom", "Elikemusic", "Aromci", "Emma y Mánuel", "Lutherking", "Alberio", "Santiago"];
+const CREDITS = ["Jolodiel", "Chiqui", "JTX", "3R", "Manny Montes", "Christian Ponce", "Ariel Kelly", "Sr. Perez (Aposento Alto)", "El Leo Pa", "Alex Márquez", "Nk Profeta", "TNT El César", "DJ Blaster", "Dj Pablo", "Gastam", "Wolandia", "Temperamento", "Mestre", "Michael Pratts", "Gabriel Rodríguez EMC", "Sarah la Profeta", "Lizzy Parra", "B-On", "La Noe (Aposento Alto)", "Maso el Presidente", "Yanuri", "Memo El afueguember", "Michael Rodriguez", "Yariel", "Baby Nory", "Jay Kalyl", "Miguelito", "Bengíe", "Goyo", "Onell Díaz", "Taylor Emisario", "Don Beza", "Valette", "Big trueno", "Mister Chris", "Ismael Tejada", "Niko Eme", "Borrero", "Jaydan", "Mr. Yeizon", "Pauneto", "Lara Street Prophet", "Jennifer hurtado", "Talina", "Rebekah Grace", "Guerrero de Cristo", "J-Con", "Mariana Cook", "Gabby Blanco", "Mexicano 777", "MD Otero", "Merce", "DJ Materia Prima", "Lyam", "Infuzion", "Richy el bendecido", "MJ", "Lexington", "Sanz", "Yorvit Mc", "Alcia", "Dualldo", "Darwin Cruz", "Dímelo Tony", "Mariam Jiménez", "Joannie", "Eva nova 316", "Gaviria", "Azrael SK", "Vel García", "David elévate", "Yulai", "Adryel", "Danny D Leon", "Bigg Daddie", "Dreko el Prodigio", "Danelis", "Fathima", "Mr. Warrior", "Abner RVR", "El sabio", "Neshi AV", "El Mathew", "El Prezz", "Nash", "Dixon Carreras", "Mickey Angelo", "Mesiánico", "Davinchi", "Vianca the Grace", "Ferrer el tanque", "El Capellán", "J Meléndez", "Rubian", "Angelouz", "Victory", "Yorsy Frederik", "Sergio el Realista", "Fito Herrera", "Mr. R", "Amézquita", "Mr. Fredd", "Stydel", "J Melly", "Araik", "Hiram Díaz", "EFKTO", "Daffy el audio", "John Jey", "Rupert el dinámico", "Miguel Adrián", "Jun LP", "Jefry", "Indriago", "Emisario el apóstol", "Ak66", "Explícito boom", "Darknuc", "Kruzzy Co", "Over Driver", "Peter Black", "Portadores de Gloria", "Big Willie", "Los agentes", "Frando D", "Papo V", "Josué la Promesa", "Imer Xavier", "Kerix", "José Pr", "Daniel Chávez", "El Chal", "Shinny girl", "Lyriko", "Donki Rap", "Ángel Doze", "Jd musik", "Fanny Plaza", "Pintos", "Duvan", "Marcos cool", "Garvey", "Jay changer", "Practiko", "Nick the prodigy", "Joeky Santana", "Lpk", "Wilianny MC", "Wenzen", "Diana amesti", "Gilberth Bermúdez", "Rafael Chirinos", "The Maestro", "Néstor NHV", "Oma Arroyo", "Vencedor", "Oxiel", "Melissa herrera", "Yanel", "CsShalom", "Elikemusic", "Aromci", "Emma y Mánuel", "Lutherking", "Alberio", "Santiago"];
 
 // Antes / Después: coloca los audios en /audio con estos nombres (mp3).
 const GENRES = [
   { id: "reggaeton", name: "Reggaetón / Urbano", demo: "Demo Reggaetón Urbano" },
-  { id: "trap", name: "Trap / Hip-Hop", demo: "Demo Trap Hip-Hop" },
-  { id: "afrohouse", name: "Afrohouse", demo: "Demo Afrohouse" },
+  { id: "hiphop", name: "Hip Hop", demo: "Demo Hip Hop" },
+  { id: "trap", name: "Trap", demo: "Demo Trap" },
   { id: "merengue", name: "Merengue Urbano", demo: "Demo Merengue Urbano" },
-  { id: "bachata", name: "Bachata Urbana", demo: "Demo Bachata Urbana" },
   { id: "pop", name: "Pop Latino Urbano", demo: "Demo Pop Latino Urbano" },
+  { id: "afrohouse", name: "Afrohouse", demo: "Demo Afrohouse" },
+  { id: "live", name: "Sesión en Vivo", demo: "Demo Sesión en Vivo" },
 ];
 // Archivos esperados: audio/<id>-mezcla-antes.mp3, -mezcla-despues.mp3, -master-antes.mp3, -master-despues.mp3
 
@@ -210,13 +211,33 @@ document.addEventListener("DOMContentLoaded", () => {
   document.querySelectorAll("[data-service]").forEach(bindService);
   renderGenre(GENRES[0]);
 
-  /* ===== Formulario → correo ===== */
-  $("#contact-form").addEventListener("submit", (e) => {
+  /* ===== Formulario → llega al correo de OD Records (FormSubmit) ===== */
+  $("#contact-form").addEventListener("submit", async (e) => {
     e.preventDefault();
-    const f = new FormData(e.target);
-    const en = document.documentElement.lang === "en";
-    const body = en ? `Name: ${f.get("nombre")}\nEmail: ${f.get("correo")}\nService: ${f.get("servicio")}\n\n${f.get("mensaje")}` : `Nombre: ${f.get("nombre")}\nCorreo: ${f.get("correo")}\nServicio: ${f.get("servicio")}\n\n${f.get("mensaje")}`;
-    location.href = `mailto:odrecords.ve@gmail.com?subject=${encodeURIComponent((en ? "Inquiry: " : "Consulta: ") + f.get("servicio"))}&body=${encodeURIComponent(body)}`;
+    const form = e.target, f = new FormData(form), en = document.documentElement.lang === "en";
+    if (f.get("_honey")) return; // anti-spam
+    const st = $("#form-status"), btn = form.querySelector("button[type=submit]");
+    const say = (t, ok) => { st.textContent = t; st.className = "form-status " + (ok ? "ok" : "err"); };
+    btn.disabled = true; say(en ? "Sending…" : "Enviando…", true);
+    try {
+      const r = await fetch("https://formsubmit.co/ajax/odrecords.ve@gmail.com", {
+        method: "POST",
+        headers: { "Content-Type": "application/json", Accept: "application/json" },
+        body: JSON.stringify({
+          Nombre: f.get("nombre"), Correo: f.get("correo"), Servicio: f.get("servicio"), Mensaje: f.get("mensaje"),
+          _subject: (en ? "Website inquiry: " : "Consulta desde la web: ") + f.get("servicio"),
+          _replyto: f.get("correo"), _template: "table", _captcha: "false",
+        }),
+      });
+      const j = await r.json().catch(() => ({}));
+      if (!r.ok || j.success === "false" || j.success === false) throw new Error("fail");
+      form.reset();
+      say(en ? "Message sent! We will reply as soon as possible." : "¡Mensaje enviado! Te responderemos lo antes posible.", true);
+    } catch (err) {
+      say(en ? "We couldn't send it. Opening your email app instead…" : "No se pudo enviar. Abriendo tu correo para enviarlo desde allí…", false);
+      const body = en ? `Name: ${f.get("nombre")}\nEmail: ${f.get("correo")}\nService: ${f.get("servicio")}\n\n${f.get("mensaje")}` : `Nombre: ${f.get("nombre")}\nCorreo: ${f.get("correo")}\nServicio: ${f.get("servicio")}\n\n${f.get("mensaje")}`;
+      location.href = `mailto:odrecords.ve@gmail.com?subject=${encodeURIComponent((en ? "Inquiry: " : "Consulta: ") + f.get("servicio"))}&body=${encodeURIComponent(body)}`;
+    } finally { btn.disabled = false; }
   });
 
   /* ===== Aparición suave al bajar ===== */

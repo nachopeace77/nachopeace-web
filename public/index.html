@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=13" />
+  <link rel="stylesheet" href="styles.css?v=15" />
 </head>
 <body>
   <header class="site-header">
@@ -169,7 +169,7 @@
 
     <!-- ARTISTAS -->
     <section class="strip" aria-label="Artistas con los que he trabajado">
-      <p class="eyebrow center-text">Han confiado en OD Records Studios</p>
+      <p class="eyebrow center-text">Más de 180 artistas han confiado en Nacho Peace / OD Records</p>
       <div class="marquee"><div class="marquee-track" id="marquee"></div></div>
     </section>
 
@@ -254,9 +254,6 @@
           <p class="eyebrow">Contacto</p>
           <h2>¡Escríbeme tu <span class="gold">pregunta!</span></h2>
           <p class="muted">Háganos saber si tiene alguna solicitud en términos de nuestros servicios. Usualmente respondemos en 12 horas, pero podemos ser más rápidos.</p>
-          <div class="contact-links">
-            <a class="contact-mail" href="mailto:odrecords.ve@gmail.com">odrecords.ve@gmail.com</a>
-          </div>
         </div>
         <form class="form" id="contact-form">
           <label>Nombre<input name="nombre" required autocomplete="name" /></label>
@@ -267,7 +264,9 @@
             </select>
           </label>
           <label>Mensaje<textarea name="mensaje" rows="4" required></textarea></label>
+          <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;opacity:0;height:0;width:0">
           <button class="btn btn-primary" type="submit">Enviar</button>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
         </form>
       </div>
     </section>
@@ -278,7 +277,7 @@
       <img class="f-logo" src="img/logo-nacho-peace.png" alt="Nacho Peace" width="240" height="171" loading="lazy">
       <img class="f-letras" src="img/nacho-peace-letras.png" alt="Nacho Peace" width="300" height="47" loading="lazy">
       <nav class="socials" aria-label="Redes">
-        <a class="ico" href="mailto:odrecords.ve@gmail.com" target="_blank" rel="noopener" aria-label="Correo"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 8 8 6 8-6"/></svg></a>
+        <a href="mailto:odrecords.ve@gmail.com" class="ico js-mail" aria-label="Correo"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 8 8 6 8-6"/></svg></a>
         <a class="ico" href="https://www.instagram.com/nachopeace" target="_blank" rel="noopener" aria-label="Instagram"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg></a>
         <a class="ico" href="https://youtube.com/playlist?list=PLViKTSJ6d-KLVKhN4YcBQDSCnx8VbOP0z&si=sCk0w6zhSNhQQ3m7" target="_blank" rel="noopener" aria-label="YouTube"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2C2 8.8 2 12 2 12s0 3.2.4 4.8a2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8c.4-1.6.4-4.8.4-4.8s0-3.2-.4-4.8zM10 15V9l5.2 3z"/></svg></a>
         <a class="ico" href="https://music.apple.com/pa/playlist/nacho-peace-discography/pl.u-leyl0Y6tjlNWAEZ" target="_blank" rel="noopener" aria-label="Apple Music"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.4 12.6c0-2.3 1.9-3.4 2-3.5-1.1-1.600-2.800-1.800-3.400-1.800-1.400-.1-2.800.9-3.500.9-.7 0-1.900-.8-3.100-.8-1.600 0-3 .9-3.800 2.300-1.600 2.800-.4 7 1.200 9.300.8 1.100 1.700 2.400 2.900 2.300 1.200 0 1.600-.7 3-.7s1.800.7 3 .7c1.300 0 2.100-1.100 2.800-2.200.9-1.300 1.300-2.500 1.300-2.600-.1 0-2.400-.9-2.400-3.900zM14.200 5.800c.6-.8 1.100-1.900.9-3-.9 0-2.100.6-2.700 1.400-.6.700-1.100 1.800-1 2.900 1.100.1 2.200-.5 2.800-1.300z"/></svg></a>
@@ -296,8 +295,9 @@
 
   <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="i-wa" viewBox="0 0 24 24"><path d="M12.04 2a9.9 9.9 0 0 0-8.5 14.9L2 22l5.25-1.5A9.95 9.95 0 1 0 12.04 2zm5.8 14.1c-.25.7-1.45 1.35-2 1.4-.5.05-1.1.2-3.7-.8-3.1-1.2-5.1-4.4-5.25-4.6-.15-.2-1.25-1.65-1.25-3.15s.8-2.25 1.05-2.55c.25-.3.55-.35.75-.35h.55c.2 0 .45-.05.65.5.25.6.85 2.1.9 2.25.05.15.1.35 0 .55-.1.2-.15.3-.3.5-.15.15-.3.35-.45.5-.15.15-.3.3-.15.6.15.3.7 1.2 1.5 1.9 1.05.95 1.9 1.25 2.2 1.4.3.15.45.1.65-.1.2-.2.75-.85.95-1.15.2-.3.4-.25.65-.15.25.1 1.65.8 1.95.95.3.15.5.2.55.3.1.1.1.6-.15 1.3z"/></symbol></defs></svg>
 
-  <script src="disco.js?v=13"></script>
-  <script src="script.js?v=13"></script>
-  <script src="i18n.js?v=13"></script>
+  <script src="disco.js?v=15"></script>
+  <script src="script.js?v=15"></script>
+  <script src="i18n.js?v=15"></script>
+  <script src="mail.js?v=15"></script>
 </body>
 </html>
