@@ -43,6 +43,12 @@ const $ = (s, c = document) => c.querySelector(s);
 const norm = (s) => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9 ]/g, " ").replace(/\s+/g, " ").trim();
 const fmt = (t) => `${String(Math.floor(t / 60)).padStart(2, "0")}:${String(Math.floor(t % 60)).padStart(2, "0")}`;
 const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const PHOTOS = {
+  "TNT El César": "tnt-el-cesar", "Alejandro Avila": "alejandro-avila", "DJ Blaster": "dj-blaster", "Lexington": "lexington",
+  "Mestre": "mestre", "Daniel Chavez": "daniel-chavez", "Adryel Rey": "adryel-rey", "Ismael Tejada": "ismael-tejada",
+  "Materia Prima": "materia-prima", "Sanz": "sanz", "Mister Chris": "mister-chris",
+};
+const photo = (n) => (PHOTOS[n] ? `<img src="img/artistas/${PHOTOS[n]}.jpg" alt="${n}" loading="lazy" width="64" height="64">` : "");
 const initials = (n) => n.split(/\s+/).filter(Boolean).slice(0, 2).map((w) => w[0]).join("").toUpperCase();
 const SPOTIFY_ICON = '<svg viewBox="0 0 24 24" width="14" height="14" fill="#1ed760" aria-hidden="true"><path d="M12 0a12 12 0 1 0 0 24 12 12 0 0 0 0-24zm5.5 17.3a.75.75 0 0 1-1 .25c-2.8-1.7-6.3-2.1-10.4-1.1a.75.75 0 1 1-.35-1.45c4.5-1 8.4-.6 11.5 1.3.35.2.5.7.25 1zm1.5-3.3a.94.94 0 0 1-1.3.3c-3.2-2-8.1-2.5-11.9-1.4a.94.94 0 1 1-.55-1.8c4.3-1.3 9.7-.7 13.4 1.6.45.3.55.9.35 1.3zm.13-3.4C15.3 8.3 9 8.1 5.4 9.2a1.12 1.12 0 1 1-.65-2.15c4.2-1.3 11.1-1 15.5 1.6a1.12 1.12 0 0 1-1.1 1.95z"/></svg>';
 const PLAY_ICON = '<svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>';
@@ -94,7 +100,7 @@ document.addEventListener("DOMContentLoaded", () => {
     let html = "";
     for (let i = 0; i < 96; i++) {
       const h = 12 + Math.abs(Math.sin(i * 0.37) * 38 + Math.sin(i * 1.13) * 22 + Math.sin(i * 0.11) * 18);
-      html += `<i style="height:${Math.min(h, 100).toFixed(0)}%"></i>`;
+      html += `<i style="height:${Math.min(h, 100).toFixed(0)}%;animation-delay:${((i * 0.137) % 1.6).toFixed(2)}s;animation-duration:${(1.1 + ((i * 37) % 9) / 10).toFixed(1)}s"></i>`;
     }
     w.innerHTML = html;
   });
@@ -116,7 +122,7 @@ document.addEventListener("DOMContentLoaded", () => {
       <div class="stars" aria-label="5 estrellas">★★★★★</div>
       <blockquote>${esc(t.q)}</blockquote>
       <figcaption>
-        <span class="avatar" aria-hidden="true">${esc(initials(t.n))}</span>
+        <span class="avatar${PHOTOS[t.n] ? " has-img" : ""}" ${PHOTOS[t.n] ? "" : 'aria-hidden="true"'}>${PHOTOS[t.n] ? photo(t.n) : esc(initials(t.n))}</span>
         <span class="who"><strong>${esc(t.n)}</strong><small>${esc(t.r)}</small>${t.badge ? `<em class="badge">${esc(t.badge)}</em>` : ""}</span>
       </figcaption>
     </figure>`).join("");
@@ -208,8 +214,9 @@ document.addEventListener("DOMContentLoaded", () => {
   $("#contact-form").addEventListener("submit", (e) => {
     e.preventDefault();
     const f = new FormData(e.target);
-    const body = `Nombre: ${f.get("nombre")}\nCorreo: ${f.get("correo")}\nServicio: ${f.get("servicio")}\n\n${f.get("mensaje")}`;
-    location.href = `mailto:odrecords.ve@gmail.com?subject=${encodeURIComponent("Consulta: " + f.get("servicio"))}&body=${encodeURIComponent(body)}`;
+    const en = document.documentElement.lang === "en";
+    const body = en ? `Name: ${f.get("nombre")}\nEmail: ${f.get("correo")}\nService: ${f.get("servicio")}\n\n${f.get("mensaje")}` : `Nombre: ${f.get("nombre")}\nCorreo: ${f.get("correo")}\nServicio: ${f.get("servicio")}\n\n${f.get("mensaje")}`;
+    location.href = `mailto:odrecords.ve@gmail.com?subject=${encodeURIComponent((en ? "Inquiry: " : "Consulta: ") + f.get("servicio"))}&body=${encodeURIComponent(body)}`;
   });
 
   /* ===== Aparición suave al bajar ===== */
