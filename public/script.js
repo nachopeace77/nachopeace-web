@@ -1,13 +1,7 @@
 /* ========= DATOS (editar aquí) ========= */
 
 // Artistas de la sección de créditos de nachopeace.com.
-const CREDITS = [
-  "Santiago", "Alberio", "Mickey Angelo", "Lutherking", "Emma y Mánuel", "Aromci", "Elikemusic", "CsShalom",
-  "Yanel", "Melissa Herrera", "Oxiel", "Vencedor", "Oma Arroyo", "Néstor NHV", "The Maestro", "Rafael Chirinos",
-  "Gilberth Bermúdez", "Diana Amesti", "Wenzen", "Wilianny MC", "Lpk", "Joeky Santana", "Nick the Prodigy",
-  "Practiko", "Jay Changer", "Garvey", "Marcos Cool", "Duvan", "Pintos", "Fanny Plaza", "JD Musik", "Ángel Doze",
-  "Donki Rap", "Lyriko", "Shinny Girl", "El Chal", "Daniel Chávez", "José Pr", "Kerix", "Imer Xavier",
-];
+const CREDITS = ["Manny Montes", "Christian Ponce", "Ariel Kelly", "Sr. Perez (Aposento Alto)", "El Leo Pa", "Alex Márquez", "Nk Profeta", "TNT El César", "DJ Blaster", "Dj Pablo", "Gastam", "Wolandia", "Temperamento", "Mestre", "Michael Pratts", "Gabriel Rodríguez EMC", "Sarah la Profeta", "Lizzy Parra", "B-On", "La Noe (Aposento Alto)", "Maso el Presidente", "Yanuri", "Memo El afueguember", "Michael Rodriguez", "Yariel", "Baby Nory", "Jay Kalyl", "Miguelito", "Bengíe", "Goyo", "Onell Díaz", "Taylor Emisario", "Don Beza", "Valette", "Big trueno", "Mister Chris", "Ismael Tejada", "Niko Eme", "Borrero", "Jaydan", "Mr. Yeizon", "Pauneto", "Lara Street Prophet", "Jennifer hurtado", "Talina", "Rebekah Grace", "Guerrero de Cristo", "J-Con", "Mariana Cook", "Gabby Blanco", "Mexicano 777", "MD Otero", "Merce", "DJ Materia Prima", "Lyam", "Infuzion", "Richy el bendecido", "MJ", "Lexington", "Sanz", "Yorvit Mc", "Alcia", "Dualldo", "Darwin Cruz", "Dímelo Tony", "Mariam Jiménez", "Joannie", "Eva nova 316", "Gaviria", "Azrael SK", "Vel García", "David elévate", "Yulai", "Adryel", "Jolodiel", "Chiqui", "JTX", "Danny D Leon", "Bigg Daddie", "Dreko el Prodigio", "Danelis", "Fathima", "Mr. Warrior", "3R", "Abner RVR", "El sabio", "Neshi AV", "El Mathew", "El Prezz", "Nash", "Dixon Carreras", "Mickey Angelo", "Mesiánico", "Davinchi", "Vianca the Grace", "Ferrer el tanque", "El Capellán", "J Meléndez", "Rubian", "Angelouz", "Victory", "Yorsy Frederik", "Sergio el Realista", "Fito Herrera", "Mr. R", "Amézquita", "Mr. Fredd", "Stydel", "J Melly", "Araik", "Hiram Díaz", "EFKTO", "Daffy el audio", "John Jey", "Rupert el dinámico", "Miguel Adrián", "Jun LP", "Jefry", "Indriago", "Emisario el apóstol", "Ak66", "Explícito boom", "Darknuc", "Kruzzy Co", "Over Driver", "Peter Black", "Portadores de Gloria", "Big Willie", "Los agentes", "Frando D", "Papo V", "Josué la Promesa", "Imer Xavier", "Kerix", "José Pr", "Daniel Chávez", "El Chal", "Shinny girl", "Lyriko", "Donki Rap", "Ángel Doze", "Jd musik", "Fanny Plaza", "Pintos", "Duvan", "Marcos cool", "Garvey", "Jay changer", "Practiko", "Nick the prodigy", "Joeky Santana", "Lpk", "Wilianny MC", "Wenzen", "Diana amesti", "Gilberth Bermúdez", "Rafael Chirinos", "The Maestro", "Néstor NHV", "Oma Arroyo", "Vencedor", "Oxiel", "Melissa herrera", "Yanel", "CsShalom", "Elikemusic", "Aromci", "Emma y Mánuel", "Lutherking", "Alberio", "Santiago"];
 
 // Antes / Después: coloca los audios en /audio con estos nombres (mp3).
 const GENRES = [
@@ -110,6 +104,7 @@ document.addEventListener("DOMContentLoaded", () => {
   if (mq) {
     const items = CREDITS.map((n) => `<span>${esc(n)}</span>`).join("");
     mq.innerHTML = items + items;
+    mq.style.animationDuration = Math.round(CREDITS.length * 1.8) + "s";
   }
 
   /* ===== Testimonios: carrusel que pasa solo ===== */
@@ -202,7 +197,7 @@ document.addEventListener("DOMContentLoaded", () => {
   });
 
   /* ===== Discografía (automática desde data/tracks.json) ===== */
-  if (window.NPDisco) NPDisco.init({ grid: "#disco", limit: 16, src: "data/tracks.json" });
+  if (window.NPDisco) NPDisco.init({ grid: "#disco", limit: 12, src: "data/tracks.json" });
 
   /* ===== Servicios → formulario ===== */
   function bindService(a) { a.addEventListener("click", () => { $("#f-servicio").value = a.dataset.service; }); }

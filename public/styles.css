@@ -409,3 +409,12 @@ h2 { font-size: clamp(1.7rem, 3.4vw, 2.6rem); line-height: 1.12; letter-spacing:
 .dgrid.cols4 .tplay { width: 56px; height: 56px; right: 12px; bottom: 12px; }
 @media (max-width: 1000px) { .dgrid.cols4 { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 @media (max-width: 640px) { .dgrid.cols4 { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; } .dgrid.cols4 .tplay { width: 48px; height: 48px; } }
+
+/* Pie de página centrado */
+.site-footer { padding: 56px 0 34px; background: #050506; }
+.footer-center { display: flex; flex-direction: column; align-items: center; gap: 18px; text-align: center; }
+.f-logo { width: min(240px, 60vw); height: auto; }
+.f-letras { width: min(300px, 72vw); height: auto; }
+.footer-center .socials { justify-content: center; gap: 16px; margin-top: 6px; }
+.footer-center .socials .ico { width: 48px; height: 48px; color: #fff; }
+.f-copy { margin-top: 18px; font-size: .85rem; }
