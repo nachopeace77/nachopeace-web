@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="../styles.css?v=38" />
+  <link rel="stylesheet" href="../styles.css?v=39" />
 </head>
 <body>
   <header class="site-header">
@@ -38,8 +38,7 @@
     <section class="page-hero">
       <div class="container">
         <p class="eyebrow">Discografía completa</p>
-        <h1>Todas mis <span class="gold">producciones</span></h1>
-        <p>Dale Play a cualquier carátula y escucha la canción aquí mismo. Se actualiza sola cada vez que se agrega un tema nuevo.</p>
+        <h1>Cada canción, <span class="gold">una historia sonora</span></h1>
       </div>
     </section>
     <section class="section" style="padding-top:24px">
@@ -52,7 +51,7 @@
         <div class="center"><button class="btn btn-outline" id="dmore" type="button" hidden>Ver más canciones</button></div>
         <div class="spot-cta">
           <h2>¿Quieres ver <span class="gold">toda la discografía?</span></h2>
-          <p>Escucha las más de 700 canciones que he producido en mi playlist de Spotify.</p>
+          <p>Escucha más de 700 canciones que he trabajado en mi playlist de Spotify.</p>
           <a class="btn btn-primary" href="https://open.spotify.com/playlist/1dBrJtTiDKm5ZXLec3M6um" target="_blank" rel="noopener">Catálogo completo en Spotify <span aria-hidden="true">→</span></a>
         </div>
       </div>
@@ -75,14 +74,14 @@
     </div>
   </footer>
 
-  <script src="../disco.js?v=38"></script>
+  <script src="../disco.js?v=39"></script>
   <script>
     document.getElementById("year").textContent = new Date().getFullYear();
     const t = document.querySelector(".nav-toggle"), n = document.getElementById("main-nav");
     t.addEventListener("click", () => { const o = n.classList.toggle("is-open"); t.setAttribute("aria-expanded", String(o)); });
     NPDisco.init({ grid: "#disco", src: "../data/tracks.json", search: "#dq", more: "#dmore", count: "#dcount", cap: 48 });
   </script>
-  <script src="../i18n.js?v=38"></script>
-  <script src="../mail.js?v=38"></script>
+  <script src="../i18n.js?v=39"></script>
+  <script src="../mail.js?v=39"></script>
 </body>
 </html>

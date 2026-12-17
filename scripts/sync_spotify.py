@@ -36,7 +36,11 @@ def from_embed():
         mm = re.match(r"spotify:track:([A-Za-z0-9]{22})$", uri)
         if not mm:
             continue
-        out.append({"id": mm.group(1), "title": (it.get("title") or "").strip(), "artists": (it.get("subtitle") or "").replace("\xa0", " ").strip()})
+        t = {"id": mm.group(1), "title": (it.get("title") or "").strip(), "artists": (it.get("subtitle") or "").replace("\xa0", " ").strip()}
+        ap = it.get("audioPreview") or {}
+        if isinstance(ap, dict) and ap.get("url"):
+            t["preview"] = ap["url"]  # vista previa de 30 s: suena al instante
+        out.append(t)
     return out
 
 
@@ -60,6 +64,8 @@ def main():
     for t in tracks:
         prev = old.get(t["id"], {})
         t["cover"] = prev.get("cover") or cover_for(t["id"])
+        if not t.get("preview") and prev.get("preview"):
+            t["preview"] = prev["preview"]
     # Solo reescribe si cambió la lista o el orden (evita commits y publicaciones vacías)
     try:
         cur = json.load(open(OUT, encoding="utf-8"))
