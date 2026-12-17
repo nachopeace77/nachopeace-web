@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 21:29 UTC",
+ "updated": "2026-12-17 04:24 UTC",
  "playlist": "https://open.spotify.com/playlist/1dBrJtTiDKm5ZXLec3M6um",
  "tracks": [
   {
@@ -57,6 +57,12 @@
    "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c2e15b9e4145f93dcd8e2fac"
   },
   {
+   "id": "0yoAG1KCroxbxfYhWVDzMJ",
+   "title": "Rap Femenino",
+   "artists": "Aposento Alto",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c51c184d3c15693758336c69"
+  },
+  {
    "id": "3EYUm2LVkruOgnVnmPCmVb",
    "title": "Libre",
    "artists": "Mestre, Christian Ponce",
@@ -75,16 +81,16 @@
    "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0219e70b009e3c75b84bd087cb"
   },
   {
+   "id": "1BkpOf0fbdnvQMBd4wfg2A",
+   "title": "CACTUS",
+   "artists": "Merce",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0288c401d470bd5a3a94ed00e7"
+  },
+  {
    "id": "7jnX6ryEAfWgnqz5g0JILX",
    "title": "Contigo",
    "artists": "Wolandia, Casero, Dualldo",
    "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02bf85b3d58a0f4e5d559d1505"
-  },
-  {
-   "id": "0yoAG1KCroxbxfYhWVDzMJ",
-   "title": "Rap Femenino",
-   "artists": "Aposento Alto",
-   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c51c184d3c15693758336c69"
   },
   {
    "id": "37YwA7NpNacr13fGrJ61TK",
@@ -99,16 +105,16 @@
    "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028a7a08db67a99ef50dce8d76"
   },
   {
+   "id": "0quVN4sAhfezFAhiwlYEFs",
+   "title": "I Meant It",
+   "artists": "Talina",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e022f20352441da9d81e0f27225"
+  },
+  {
    "id": "2BytSdEMRg8VYv3dsiKMSz",
    "title": "Mas de lo que pensé",
    "artists": "Mariana Cook, Manny Montes",
    "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f6d4dfed3c7dda6b687b0e9d"
-  },
-  {
-   "id": "762v8j4gDtxnjBIVb1XWlV",
-   "title": "Intro",
-   "artists": "Lexington",
-   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02040972bba2ad821161cfbc28"
   },
   {
    "id": "4km4GQi3z0qgnlOjGsyXfv",
@@ -123,10 +129,22 @@
    "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02040972bba2ad821161cfbc28"
   },
   {
+   "id": "6U39TNZQFGzupm4bKPUOsU",
+   "title": "Bandidos",
+   "artists": "Wolandia, Casero, J-Con",
+   "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e026038791604fd347f8867c7c1"
+  },
+  {
    "id": "4M4zyx7XT79Q8Wl0FRYE6u",
    "title": "Nada Soy",
    "artists": "Lexington",
    "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02040972bba2ad821161cfbc28"
+  },
+  {
+   "id": "4xt3DwOK3sh1UABWIHGJCS",
+   "title": "Mar Rojo",
+   "artists": "Ismael Tejada",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0251411cb1254984a0670c19ca"
   },
   {
    "id": "4mWyOHbLrEhcF5FF953n6I",
@@ -141,12 +159,6 @@
    "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02e44b43f7a5a7b3d81cda54aa"
   },
   {
-   "id": "0ESwyfN6NYDiNsnrunmSEJ",
-   "title": "Pesadilla",
-   "artists": "Mestre, John Jay",
-   "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e026e61e22a43d2a53e57a2584e"
-  },
-  {
    "id": "7J7ny6vxHiaI5f0lr9RdzB",
    "title": "He Decidido",
    "artists": "Casero, Abner RVR, Jaydan, Kerix",
@@ -159,10 +171,28 @@
    "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02465fe71c2228b0a2d644c546"
   },
   {
+   "id": "6w0rnxcZu1L3VCC7ODreZ2",
+   "title": "Hazme Nuevo",
+   "artists": "Kevin Sterling, Roselyn Fuentes",
+   "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e023354a2e41439e4cc7df2c16a"
+  },
+  {
+   "id": "4QFiSdr1rsbqt6bzI8QRAM",
+   "title": "Entre Nosotros",
+   "artists": "Md Otero",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0221fddca1a8567a16c1fc8090"
+  },
+  {
    "id": "71t2dX60lyEItJcVF06vyO",
    "title": "No La Dejamos Caer",
    "artists": "Lexington, Ismael Tejada",
    "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02465fe71c2228b0a2d644c546"
+  },
+  {
+   "id": "6BzNX14YUfIpt9D4bJOfOt",
+   "title": "Se Me Nota",
+   "artists": "Casero, El Leo Pa´, Md Otero",
+   "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0283297175054ca04ba8b7b825"
   },
   {
    "id": "5LZaPKu9HaDQZvXFVgDTZf",
@@ -189,6 +219,12 @@
    "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ade6f34c92fc841744558c08"
   },
   {
+   "id": "0ESwyfN6NYDiNsnrunmSEJ",
+   "title": "Pesadilla",
+   "artists": "Mestre, John Jay",
+   "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e026e61e22a43d2a53e57a2584e"
+  },
+  {
    "id": "4R3NdFNxMHCqdsItVShWXh",
    "title": "LIBERTAD",
    "artists": "Gabby Blanco, Guerrero De Cristo",
@@ -199,12 +235,6 @@
    "title": "Peligros 2",
    "artists": "Lexington",
    "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02465fe71c2228b0a2d644c546"
-  },
-  {
-   "id": "6U39TNZQFGzupm4bKPUOsU",
-   "title": "Bandidos",
-   "artists": "Wolandia, Casero, J-Con",
-   "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e026038791604fd347f8867c7c1"
   },
   {
    "id": "2Ru7Morm80YabqqLoKJQUW",
@@ -225,18 +255,6 @@
    "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e029dc150ad4c803b4b43364f89"
   },
   {
-   "id": "6aO2wFHe0nLvxGXbWRDi1W",
-   "title": "Burning Away",
-   "artists": "LYAM",
-   "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0280cd5abb7c02e9cc73bb7730"
-  },
-  {
-   "id": "0FI9eBwhmCXiPNVZeMpGr3",
-   "title": "León de Judá",
-   "artists": "Mariam Jiménez",
-   "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02b2d7c096647a0bd52561a951"
-  },
-  {
    "id": "79WD9veweZ1lslYU1NTPks",
    "title": "¿Qué Haría?",
    "artists": "Rebekah Grace, Eva Nova 316",
@@ -249,40 +267,34 @@
    "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a70ee1baa839134e41858d63"
   },
   {
+   "id": "0Egfzj9CEb6yuol4gnTSXz",
+   "title": "A La Orilla Del Mar",
+   "artists": "Joannie",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ff35f14b199e77bf9be2e0e9"
+  },
+  {
    "id": "3OW8TcPZBgI3oEYmFqqIFO",
    "title": "Esto Pasará",
    "artists": "Joannie",
    "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e020e2bbe698d8bee1e1c40fff6"
   },
   {
-   "id": "4BMeMnz1M3yzh9a9uEmx3e",
-   "title": "Contrato",
-   "artists": "Bbcita Music, Benny Meléndez, Alcia Jose, Yeeddy",
-   "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0291bebc3fa8b064e4fbaeed79"
+   "id": "3I5c80n14GcgYuIMAeZ9Ec",
+   "title": "¿Donde Estas? (Remix)",
+   "artists": "Lyam, Yariel, Binory, Daniel The Real",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026cf91d66ddd1518e315236ed"
   },
   {
-   "id": "4M3u9t6vXth1DnW7dOpLlO",
-   "title": "Alumno",
-   "artists": "Casero, Vel Garcia",
-   "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02e8f84302f94116d32c8acb83"
+   "id": "3O9coMIQAWKpfSXRxnTyft",
+   "title": "Hoko",
+   "artists": "Merce",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02be2c1e251c3f295657d25661"
   },
   {
-   "id": "5ybWa3CYdLvlXwF8MKY9Cf",
-   "title": "Ynmdpv",
-   "artists": "Lexington",
-   "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02040972bba2ad821161cfbc28"
-  },
-  {
-   "id": "5m66MAt7QUkYms68rDNqVp",
-   "title": "De Que Me Vale",
-   "artists": "Sanz",
-   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a91734c3c5256144e80a2695"
-  },
-  {
-   "id": "0Egfzj9CEb6yuol4gnTSXz",
-   "title": "A La Orilla Del Mar",
+   "id": "18sgGSWoOzLYkHkwypNVYr",
+   "title": "Abrázame",
    "artists": "Joannie",
-   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ff35f14b199e77bf9be2e0e9"
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0297746807cf120d8836833075"
   },
   {
    "id": "2MziRhF4oJiBs8lJfsto7y",
@@ -291,10 +303,40 @@
    "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02fc9c18ad785dbd155cc7e93b"
   },
   {
-   "id": "3I5c80n14GcgYuIMAeZ9Ec",
-   "title": "¿Donde Estas? (Remix)",
-   "artists": "Lyam, Yariel, Binory, Daniel The Real",
-   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026cf91d66ddd1518e315236ed"
+   "id": "0FI9eBwhmCXiPNVZeMpGr3",
+   "title": "León de Judá",
+   "artists": "Mariam Jiménez",
+   "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02b2d7c096647a0bd52561a951"
+  },
+  {
+   "id": "4BMeMnz1M3yzh9a9uEmx3e",
+   "title": "Contrato",
+   "artists": "Bbcita Music, Benny Meléndez, Alcia Jose, Yeeddy",
+   "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0291bebc3fa8b064e4fbaeed79"
+  },
+  {
+   "id": "6aO2wFHe0nLvxGXbWRDi1W",
+   "title": "Burning Away",
+   "artists": "LYAM",
+   "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0280cd5abb7c02e9cc73bb7730"
+  },
+  {
+   "id": "5ybWa3CYdLvlXwF8MKY9Cf",
+   "title": "Ynmdpv",
+   "artists": "Lexington",
+   "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02040972bba2ad821161cfbc28"
+  },
+  {
+   "id": "4M3u9t6vXth1DnW7dOpLlO",
+   "title": "Alumno",
+   "artists": "Casero, Vel Garcia",
+   "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02e8f84302f94116d32c8acb83"
+  },
+  {
+   "id": "5m66MAt7QUkYms68rDNqVp",
+   "title": "De Que Me Vale",
+   "artists": "Sanz",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a91734c3c5256144e80a2695"
   },
   {
    "id": "2uLMRMS2HzbdmW9CIGB4PD",
@@ -307,18 +349,6 @@
    "title": "Indestructibles",
    "artists": "Lyam",
    "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e026a2b096f7457ad3e028b417c"
-  },
-  {
-   "id": "18sgGSWoOzLYkHkwypNVYr",
-   "title": "Abrázame",
-   "artists": "Joannie",
-   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0297746807cf120d8836833075"
-  },
-  {
-   "id": "3O9coMIQAWKpfSXRxnTyft",
-   "title": "Hoko",
-   "artists": "Merce",
-   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02be2c1e251c3f295657d25661"
   },
   {
    "id": "3i4wj10JgQMP1kMOi0amR1",
@@ -405,18 +435,6 @@
    "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0230086b6f5e246738c497b2d2"
   },
   {
-   "id": "6w0rnxcZu1L3VCC7ODreZ2",
-   "title": "Hazme Nuevo",
-   "artists": "Kevin Sterling, Roselyn Fuentes",
-   "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e023354a2e41439e4cc7df2c16a"
-  },
-  {
-   "id": "6BzNX14YUfIpt9D4bJOfOt",
-   "title": "Se Me Nota",
-   "artists": "Casero, El Leo Pa´, Md Otero",
-   "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0283297175054ca04ba8b7b825"
-  },
-  {
    "id": "2oFI8gwzg5qleb4YqW1wnC",
    "title": "Jaque Mate",
    "artists": "FRANCO, Liavo",
@@ -441,12 +459,6 @@
    "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02196dcbef58036c463933378e"
   },
   {
-   "id": "4QFiSdr1rsbqt6bzI8QRAM",
-   "title": "Entre Nosotros",
-   "artists": "Md Otero",
-   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0221fddca1a8567a16c1fc8090"
-  },
-  {
    "id": "55pbxQeLlLlR6jd7MPZ7zu",
    "title": "A Lo Loco (Remix)",
    "artists": "Casero, Adryel Rey, Don Misionero, El Leo Pa'",
@@ -457,6 +469,12 @@
    "title": "De Nuevo",
    "artists": "Jovan Aniel, JH Beats",
    "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e024ad4fb0b8bac032079dd50e4"
+  },
+  {
+   "id": "762v8j4gDtxnjBIVb1XWlV",
+   "title": "Intro",
+   "artists": "Lexington",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02040972bba2ad821161cfbc28"
   },
   {
    "id": "1CgC8gQQzLhR8d3XMreqMx",
@@ -511,12 +529,6 @@
    "title": "Corona",
    "artists": "Rebekah Grace, Fanny Plaza",
    "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c9df56caf2291e8647a5ae71"
-  },
-  {
-   "id": "0quVN4sAhfezFAhiwlYEFs",
-   "title": "I Meant It",
-   "artists": "Talina",
-   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e022f20352441da9d81e0f27225"
   },
   {
    "id": "6KdGgLlgsYbGku0wBj2WOv",
@@ -589,18 +601,6 @@
    "title": "Rap Femenino",
    "artists": "B - On, Sarah La Profeta, La Noe Aposento Alto",
    "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02e940dd10af66de94b25426c8"
-  },
-  {
-   "id": "5s1HyheHiRSlN70hpoo9gZ",
-   "title": "Dependo De Ti",
-   "artists": "InfuZion",
-   "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02c361a101e93ae08dbcf6d4c0"
-  },
-  {
-   "id": "4ZgZr6ZuzFkNwy5PDxFObR",
-   "title": "A Lo Loco",
-   "artists": "Casero, El Leo Pa'",
-   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a8d0dd49812d2bcf877103b4"
   }
  ]
 }
