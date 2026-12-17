@@ -1,3 +1,7 @@
+/* Al recargar, la página siempre empieza arriba (salvo que la dirección lleve un #ancla). */
+try { if ("scrollRestoration" in history) history.scrollRestoration = "manual"; } catch (e) {}
+if (!location.hash) window.scrollTo(0, 0);
+window.addEventListener("pageshow", (e) => { if (e.persisted && !location.hash) window.scrollTo(0, 0); });
 /* Ventana "Cotizar Proyecto": tarjeta con la foto de Nacho y accesos a Escríbenos (formulario) y WhatsApp. */
 (() => {
   "use strict";
