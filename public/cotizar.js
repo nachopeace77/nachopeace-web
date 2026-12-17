@@ -39,6 +39,8 @@
 
   // Los botones "Solicitar …" de los servicios abren esta misma tarjeta (y dejan el servicio elegido en el formulario).
   document.querySelectorAll(".svc [data-service]").forEach((a) => a.addEventListener("click", (e) => { e.preventDefault(); open(a.dataset.service); }));
+  // Cualquier botón con data-quote (p. ej. "Trabajamos tu proyecto" en Bio) abre la misma tarjeta.
+  document.querySelectorAll("[data-quote]").forEach((a) => a.addEventListener("click", (e) => { e.preventDefault(); open(); }));
   cta.addEventListener("click", (e) => { e.preventDefault(); const nav = document.getElementById("main-nav"); if (nav) { nav.classList.remove("is-open"); const tg = document.querySelector(".nav-toggle"); if (tg) tg.setAttribute("aria-expanded", "false"); } open(); });
   x.addEventListener("click", close);
   wrap.addEventListener("click", (e) => { if (e.target === wrap) close(); });

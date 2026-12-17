@@ -30,6 +30,7 @@
     const c = current; current = null;
     if (c.fb) { c.fb.remove(); c.fb = null; }
     try { ctrl && ctrl.pause(); } catch (e) {}
+    try { aud.pause(); } catch (e) {}
     pending = null;
     reset(c);
   }
@@ -50,16 +51,6 @@
     if (DEBUG) dbg("pos " + Math.round((d.position || 0) / 1000) + "s / dur " + Math.round((d.duration || 0) / 1000) + "s · pausa: " + d.isPaused + " · buffering: " + d.isBuffering);
     if (!c) return;
     if (!d.isPaused) c.started = true;
-    if (!c.seekDone && !d.isPaused && d.duration > 0) {
-      // Arranca en el coro / la parte más intensa: marca "start" (segundos) de la canción, o una estimación.
-      const dur = d.duration / 1000;
-      let s0 = c.start != null ? Number(c.start) : Math.min(Math.max(dur * 0.25, 25), 60);
-      if (s0 > dur - 35) s0 = Math.max(0, dur - 35);
-      if (s0 <= 5 || d.position >= (s0 - 3) * 1000) c.seekDone = true;        // ya está ahí (o no se puede)
-      else if (Date.now() - (c.lastSeek || 0) > 900 && (c.tries = (c.tries || 0) + 1) <= 4) {
-        c.lastSeek = Date.now(); dbg("seek → " + s0 + "s"); try { ctrl.seek(s0); } catch (err) { dbg("seek error: " + err); }
-      }
-    }
     if (c.bar && d.duration) c.bar.style.width = Math.min(100, (d.position / d.duration) * 100) + "%";
     if (c.started && d.isPaused && d.duration && d.position >= d.duration - 500) closeCurrent();
   }
@@ -92,6 +83,35 @@
     host.innerHTML = `<iframe title="Reproductor de Spotify" src="https://open.spotify.com/embed/track/${c.id}?theme=0" width="100%" height="80" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>`;
     c.fb = host;
   }
+  /* --- Muestra de Spotify con audio directo: suena al instante con un toque (también en teléfonos)
+         y a un volumen parejo (cada canción lleva su ganancia medida: t.gain en dB). --- */
+  const aud = new Audio(); aud.crossOrigin = "anonymous"; aud.preload = "auto"; aud.setAttribute("playsinline", "");
+  let actx = null, gainNode = null;
+  function graph() {
+    if (actx !== null) return;
+    try {
+      const AC = window.AudioContext || window.webkitAudioContext;
+      const cx = new AC(), src = cx.createMediaElementSource(aud), g = cx.createGain(), lim = cx.createDynamicsCompressor();
+      lim.threshold.value = -1.5; lim.knee.value = 0; lim.ratio.value = 20; lim.attack.value = 0.001; lim.release.value = 0.08;
+      src.connect(g); g.connect(lim); lim.connect(cx.destination);
+      actx = cx; gainNode = g;
+    } catch (e) { actx = false; }
+  }
+  aud.addEventListener("playing", () => { if (current && current.audio) current.started = true; dbg("audio sonando"); });
+  aud.addEventListener("timeupdate", () => {
+    const c = current; if (!c || !c.audio || !aud.duration) return;
+    if (c.bar) c.bar.style.width = Math.min(100, (aud.currentTime / aud.duration) * 100) + "%";
+  });
+  aud.addEventListener("ended", () => { if (current && current.audio) closeCurrent(); });
+  function previewFailed(c) {
+    if (current !== c || !c.audio) return;
+    c.audio = false; try { aud.pause(); } catch (e) {}
+    dbg("audio falló → reproductor de Spotify");
+    if (apiFailed || COARSE) { fallback(c); return; }
+    pending = { id: c.id }; warm(c.id); if (ctrlReady) startPending();
+    setTimeout(() => { if (current === c && !c.started && !c.fb) { try { ctrl && ctrl.pause(); } catch (e) {} fallback(c); } }, 4000);
+  }
+  aud.addEventListener("error", () => { if (current) previewFailed(current); });
   const COARSE = !!(window.matchMedia && matchMedia("(pointer: coarse)").matches);
   function openPlayer(card, t) {
     const btn = card.querySelector(".tplay");
@@ -101,8 +121,18 @@
     const bar = card.querySelector(".pbar span");
     card.classList.add("is-playing");
     btn.innerHTML = PAUSE; btn.setAttribute("aria-label", "Pausar");
-    const c = current = { card, btn, bar, id: t.id, start: t.start, started: false, fb: null, seekDone: false };
-    // En teléfonos y tabletas el navegador no deja iniciar el audio de un reproductor oculto:
+    const c = current = { card, btn, bar, id: t.id, started: false, fb: null, audio: false };
+    if (t.preview) {
+      c.audio = true;
+      graph();
+      if (actx && actx.state === "suspended") { try { actx.resume(); } catch (e) {} }
+      if (gainNode) gainNode.gain.value = Math.pow(10, (Number(t.gain) || 0) / 20);
+      aud.src = t.preview;
+      dbg("muestra " + t.title + " · ganancia " + (t.gain || 0) + " dB");
+      const pr = aud.play(); if (pr && pr.catch) pr.catch(() => previewFailed(c));
+      return;
+    }
+    // Sin muestra: reproductor de Spotify. En teléfonos y tabletas el navegador no deja iniciar el audio de un reproductor oculto:
     // se muestra la barra de Spotify para tocar su play. En computadora, si en 4 s no suena, también.
     if (apiFailed || COARSE) { fallback(c); return; }
     setTimeout(() => { if (current === c && !c.started && !c.fb) { try { ctrl && ctrl.pause(); } catch (e) {} fallback(c); } }, 4000);
@@ -161,7 +191,7 @@
       };
       draw(true);
       const idle = window.requestIdleCallback || ((f) => setTimeout(f, 300));
-      idle(() => warm((all[0] || {}).id));
+      idle(() => { const np = all.find((x) => !x.preview); if (np) warm(np.id); });  // el reproductor de Spotify solo se precarga si hay canciones sin muestra
       if (more) more.addEventListener("click", () => draw(false));
       if (search) search.addEventListener("input", () => {
         const q = search.value.trim().toLowerCase();

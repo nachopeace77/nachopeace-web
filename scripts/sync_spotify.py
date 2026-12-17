@@ -4,7 +4,7 @@
 Sin llaves ni contraseñas: lee la página pública del reproductor de la playlist y completa
 las carátulas con el servicio oEmbed de Spotify. Si algo falla, NO toca el archivo actual.
 """
-import json, os, re, sys, time, urllib.request, urllib.parse
+import json, os, re, subprocess, sys, tempfile, time, urllib.request, urllib.parse
 
 PLAYLIST = "1dBrJtTiDKm5ZXLec3M6um"
 OUT = os.path.join(os.path.dirname(__file__), "..", "public", "data", "tracks.json")
@@ -49,6 +49,27 @@ def cover_for(tid):
         return ""
 
 
+TARGET_RMS = -9.5  # volumen objetivo de las muestras (dB RMS): fuerte y parejo
+
+
+def gain_for(url):
+    """Ganancia (dB, -3 a 9) para igualar el volumen de una muestra con ffmpeg. None si no se pudo medir."""
+    try:
+        with tempfile.NamedTemporaryFile(suffix=".mp3") as f:
+            f.write(urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=30).read()); f.flush()
+            r = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-i", f.name, "-af", "volumedetect", "-f", "null", "-"],
+                               capture_output=True, text=True, timeout=60)
+        m = re.search(r"mean_volume:\s*(-?[\d.]+) dB", r.stderr)
+        pk = re.search(r"max_volume:\s*(-?[\d.]+) dB", r.stderr)
+        if not m:
+            return None
+        g = TARGET_RMS - float(m.group(1))
+        g = min(g, 9.0, (6.0 - float(pk.group(1))) if pk else 9.0)   # no pasarse de +6 dB sobre 0 en picos
+        return round(max(-3.0, g), 1)
+    except Exception:
+        return None
+
+
 def main():
     tracks = from_embed()
     if len(tracks) < 5:
@@ -61,6 +82,12 @@ def main():
     for t in tracks:
         prev = old.get(t["id"], {})
         t["cover"] = prev.get("cover") or cover_for(t["id"])
+        if t.get("preview"):
+            g = prev.get("gain")
+            if g is None:
+                g = gain_for(t["preview"])
+            if g is not None:
+                t["gain"] = g
     # Solo reescribe si cambió la lista o el orden (evita commits y publicaciones vacías)
     try:
         cur = json.load(open(OUT, encoding="utf-8"))
