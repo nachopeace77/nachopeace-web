@@ -219,9 +219,10 @@ document.addEventListener("DOMContentLoaded", () => {
     const st = $("#form-status"), btn = form.querySelector("button[type=submit]");
     const say = (t, ok) => { st.textContent = t; st.className = "form-status " + (ok ? "ok" : "err"); };
     btn.disabled = true; say(en ? "Sending…" : "Enviando…", true);
+    const ctl = new AbortController(), to = setTimeout(() => ctl.abort(), 15000);
     try {
       const r = await fetch("https://formsubmit.co/ajax/odrecords.ve@gmail.com", {
-        method: "POST",
+        method: "POST", signal: ctl.signal,
         headers: { "Content-Type": "application/json", Accept: "application/json" },
         body: JSON.stringify({
           Nombre: f.get("nombre"), Correo: f.get("correo"), Servicio: f.get("servicio"), Mensaje: f.get("mensaje"),
@@ -230,14 +231,15 @@ document.addEventListener("DOMContentLoaded", () => {
         }),
       });
       const j = await r.json().catch(() => ({}));
-      if (!r.ok || j.success === "false" || j.success === false) throw new Error("fail");
+      if (!r.ok || j.success === "false" || j.success === false) { console.warn("FormSubmit:", r.status, j); throw new Error(j.message || ("HTTP " + r.status)); }
       form.reset();
       say(en ? "Message sent! We will reply as soon as possible." : "¡Mensaje enviado! Te responderemos lo antes posible.", true);
     } catch (err) {
-      say(en ? "We couldn't send it. Opening your email app instead…" : "No se pudo enviar. Abriendo tu correo para enviarlo desde allí…", false);
+      const why = err && err.message && err.message !== "fail" ? " (" + String(err.message).slice(0, 140) + ")" : "";
+      say((en ? "We couldn't send it. Opening your email app instead…" : "No se pudo enviar. Abriendo tu correo para enviarlo desde allí…") + why, false);
       const body = en ? `Name: ${f.get("nombre")}\nEmail: ${f.get("correo")}\nService: ${f.get("servicio")}\n\n${f.get("mensaje")}` : `Nombre: ${f.get("nombre")}\nCorreo: ${f.get("correo")}\nServicio: ${f.get("servicio")}\n\n${f.get("mensaje")}`;
       location.href = `mailto:odrecords.ve@gmail.com?subject=${encodeURIComponent((en ? "Inquiry: " : "Consulta: ") + f.get("servicio"))}&body=${encodeURIComponent(body)}`;
-    } finally { btn.disabled = false; }
+    } finally { clearTimeout(to); btn.disabled = false; }
   });
 
   /* ===== Aparición suave al bajar ===== */

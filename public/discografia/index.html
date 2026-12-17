@@ -6,10 +6,11 @@
   <title>Discografía completa — Nacho Peace | OD Records Studios</title>
   <meta name="description" content="Toda la discografía mezclada y masterizada por Nacho Peace en OD Records Studios. Escucha cada canción aquí mismo." />
   <meta name="theme-color" content="#0b0b0d" />
+  <link rel="preconnect" href="https://open.spotify.com" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="../styles.css?v=15" />
+  <link rel="stylesheet" href="../styles.css?v=38" />
 </head>
 <body>
   <header class="site-header">
@@ -52,7 +53,7 @@
         <div class="spot-cta">
           <h2>¿Quieres ver <span class="gold">toda la discografía?</span></h2>
           <p>Escucha las más de 700 canciones que he producido en mi playlist de Spotify.</p>
-          <a class="btn btn-primary" href="https://open.spotify.com/playlist/1dBrJtTiDKm5ZXLec3M6um" target="_blank" rel="noopener">Ver toda la discografía en Spotify <span aria-hidden="true">→</span></a>
+          <a class="btn btn-primary" href="https://open.spotify.com/playlist/1dBrJtTiDKm5ZXLec3M6um" target="_blank" rel="noopener">Catálogo completo en Spotify <span aria-hidden="true">→</span></a>
         </div>
       </div>
     </section>
@@ -74,14 +75,14 @@
     </div>
   </footer>
 
-  <script src="../disco.js?v=15"></script>
+  <script src="../disco.js?v=38"></script>
   <script>
     document.getElementById("year").textContent = new Date().getFullYear();
     const t = document.querySelector(".nav-toggle"), n = document.getElementById("main-nav");
     t.addEventListener("click", () => { const o = n.classList.toggle("is-open"); t.setAttribute("aria-expanded", String(o)); });
     NPDisco.init({ grid: "#disco", src: "../data/tracks.json", search: "#dq", more: "#dmore", count: "#dcount", cap: 48 });
   </script>
-  <script src="../i18n.js?v=15"></script>
-  <script src="../mail.js?v=15"></script>
+  <script src="../i18n.js?v=38"></script>
+  <script src="../mail.js?v=38"></script>
 </body>
 </html>

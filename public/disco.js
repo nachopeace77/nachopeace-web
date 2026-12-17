@@ -28,41 +28,63 @@
   function closeCurrent() {
     if (!current) return;
     const c = current; current = null;
-    try { c.ctrl && c.ctrl.pause(); c.ctrl && c.ctrl.destroy && c.ctrl.destroy(); } catch (e) {}
-    c.host.remove();
+    try { ctrl && ctrl.pause(); } catch (e) {}
     reset(c);
   }
-  // Al tocar el botón dorado la canción suena de inmediato: el reproductor de Spotify queda oculto
-  // y la tarjeta solo muestra el botón en pausa y una barrita de progreso.
+
+  /* --- Reproductor único, precargado: así suena al instante al dar clic ---
+     Al abrir la página se carga una sola vez la API y el reproductor (oculto). Al tocar una canción
+     solo se cambia la pista (loadUri) y se da play, sin volver a cargar nada. */
+  let ctrl = null, ctrlReady = false, apiFailed = false, warmStarted = false, pending = null;
+  function onUpdate(e) {
+    const c = current, d = (e && e.data) || {};
+    if (!c) return;
+    if (!d.isPaused) c.started = true;
+    if (c.bar && d.duration) c.bar.style.width = Math.min(100, (d.position / d.duration) * 100) + "%";
+    if (c.started && d.isPaused && d.duration && d.position >= d.duration - 500) closeCurrent();
+  }
+  function startPending() {
+    if (!pending || !ctrl) return;
+    const p = pending; pending = null;
+    try { ctrl.loadUri("spotify:track:" + p.id); ctrl.play(); } catch (e) {}
+  }
+  function warm(firstId) {
+    if (warmStarted || !firstId) return;
+    warmStarted = true;
+    loadApi().then((api) => {
+      const host = document.createElement("div"); host.className = "sp-hidden";
+      const holder = document.createElement("div"); host.appendChild(holder);
+      document.body.appendChild(host);
+      api.createController(holder, { uri: "spotify:track:" + firstId, width: 300, height: 80, theme: 0 }, (c) => {
+        ctrl = c;
+        c.addListener("ready", () => {
+          if (!ctrlReady) { ctrlReady = true; startPending(); }
+          else if (current && !current.started) { try { c.play(); } catch (e) {} }
+        });
+        c.addListener("playback_update", onUpdate);
+      });
+    }).catch(() => { apiFailed = true; if (current && !current.ctrlUsed) fallback(current); });
+  }
+  function fallback(c) {
+    // Si la API de Spotify no carga, se muestra la barrita normal para que igual se pueda escuchar.
+    const host = document.createElement("div");
+    host.className = "player-bar"; c.card.appendChild(host);
+    host.innerHTML = `<iframe title="Reproductor de Spotify" src="https://open.spotify.com/embed/track/${c.id}?theme=0" width="100%" height="80" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>`;
+    c.fb = host;
+  }
   function openPlayer(card, t) {
     const btn = card.querySelector(".tplay");
     if (current && current.card === card) { closeCurrent(); return; }
+    if (current && current.fb) current.fb.remove();
     closeCurrent();
-    const host = document.createElement("div");
-    host.className = "sp-hidden";
-    document.body.appendChild(host);
     const bar = card.querySelector(".pbar span");
     card.classList.add("is-playing");
     btn.innerHTML = PAUSE; btn.setAttribute("aria-label", "Pausar");
-    const c = current = { card, btn, host, bar, ctrl: null };
-    const fallback = () => {
-      // Si la API de Spotify no carga, se muestra la barrita normal para que igual se pueda escuchar.
-      host.className = "player-bar"; card.appendChild(host);
-      host.innerHTML = `<iframe title="Reproductor de Spotify" src="https://open.spotify.com/embed/track/${t.id}?theme=0" width="100%" height="80" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>`;
-    };
-    loadApi().then((api) => {
-      if (current !== c) return;
-      const holder = document.createElement("div"); host.appendChild(holder);
-      api.createController(holder, { uri: "spotify:track:" + t.id, width: 300, height: 80, theme: 0 }, (ctrl) => {
-        c.ctrl = ctrl;
-        ctrl.addListener("ready", () => { if (current === c) ctrl.play(); });
-        ctrl.addListener("playback_update", (e) => {
-          const d = e.data || {};
-          if (c.bar && d.duration) c.bar.style.width = Math.min(100, (d.position / d.duration) * 100) + "%";
-          if (current === c && d.isPaused && d.duration && d.position >= d.duration - 500) closeCurrent();
-        });
-      });
-    }).catch(fallback);
+    const c = current = { card, btn, bar, id: t.id, started: false, fb: null };
+    if (apiFailed) { fallback(c); return; }
+    pending = { id: t.id };
+    warm(t.id);
+    if (ctrlReady) startPending();   // ya está precargado: suena de inmediato
   }
 
   /* --- Tarjetas --- */
@@ -114,6 +136,8 @@
         if (count) count.textContent = list.length + " canciones";
       };
       draw(true);
+      const idle = window.requestIdleCallback || ((f) => setTimeout(f, 300));
+      idle(() => warm((all[0] || {}).id));
       if (more) more.addEventListener("click", () => draw(false));
       if (search) search.addEventListener("input", () => {
         const q = search.value.trim().toLowerCase();
