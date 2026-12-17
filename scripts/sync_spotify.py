@@ -37,6 +37,9 @@ def from_embed():
         if not mm:
             continue
         t = {"id": mm.group(1), "title": (it.get("title") or "").strip(), "artists": (it.get("subtitle") or "").replace("\xa0", " ").strip()}
+        ap = it.get("audioPreview") or {}
+        if ap.get("url"):
+            t["preview"] = ap["url"]          # muestra de audio de Spotify (suena al instante con un toque)
         out.append(t)
     return out
 
