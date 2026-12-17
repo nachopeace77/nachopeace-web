@@ -91,9 +91,8 @@
     if (actx !== null) return;
     try {
       const AC = window.AudioContext || window.webkitAudioContext;
-      const cx = new AC(), src = cx.createMediaElementSource(aud), g = cx.createGain(), lim = cx.createDynamicsCompressor();
-      lim.threshold.value = -1.5; lim.knee.value = 0; lim.ratio.value = 20; lim.attack.value = 0.001; lim.release.value = 0.08;
-      src.connect(g); g.connect(lim); lim.connect(cx.destination);
+      const cx = new AC(), src = cx.createMediaElementSource(aud), g = cx.createGain();
+      src.connect(g); g.connect(cx.destination);   // solo volumen: sin compresor ni limitador, el sonido no se procesa
       actx = cx; gainNode = g;
     } catch (e) { actx = false; }
   }

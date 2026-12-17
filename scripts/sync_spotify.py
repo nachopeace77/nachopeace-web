@@ -52,7 +52,7 @@ def cover_for(tid):
         return ""
 
 
-TARGET_RMS = -9.5  # volumen objetivo de las muestras (dB RMS): fuerte y parejo
+TARGET_RMS = -12.0  # volumen objetivo de las muestras (dB RMS): parejo y sin procesar el sonido
 
 
 def gain_for(url):
@@ -67,8 +67,8 @@ def gain_for(url):
         if not m:
             return None
         g = TARGET_RMS - float(m.group(1))
-        g = min(g, 9.0, (6.0 - float(pk.group(1))) if pk else 9.0)   # no pasarse de +6 dB sobre 0 en picos
-        return round(max(-3.0, g), 1)
+        g = min(g, (-float(pk.group(1)) - 0.3) if pk else 0.0)   # ganancia pura: nunca pasa de 0 dB en picos (sin limitador, sin distorsión)
+        return round(max(-8.0, g), 1)
     except Exception:
         return None
 
