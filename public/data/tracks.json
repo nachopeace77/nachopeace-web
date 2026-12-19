@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18 09:57 UTC",
+ "updated": "2026-12-19 05:05 UTC",
  "playlist": "https://open.spotify.com/playlist/1dBrJtTiDKm5ZXLec3M6um",
  "tracks": [
   {
@@ -35,6 +35,13 @@
    "gain": 3.4
   },
   {
+   "id": "3ltEVnXqdKn2tJtvadI8ID",
+   "title": "Misión",
+   "artists": "Mestre, Getto, Gastam",
+   "preview": "https://p.scdn.co/mp3-preview/3f2e9f8847a22d9afc9eaeff329ce9e262adfe7d",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02befafcdbc5d869ac49318f97"
+  },
+  {
    "id": "1gr4gidNExdlig7pWH3TOh",
    "title": "La Serpiente 3",
    "artists": "Lexington",
@@ -49,6 +56,14 @@
    "preview": "https://p.scdn.co/mp3-preview/5e8d3e7b106328d484be6caf8643db2f4b7b1c43",
    "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e021d8add66bfe94471a5a94616",
    "gain": 4.5
+  },
+  {
+   "id": "3EYUm2LVkruOgnVnmPCmVb",
+   "title": "Libre",
+   "artists": "Mestre, Christian Ponce",
+   "preview": "https://p.scdn.co/mp3-preview/07185acc9b1f5a226e4f1db9b1c3311edd538ac4",
+   "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e022f224269a80fbeebe17d9148",
+   "gain": 4.3
   },
   {
    "id": "3eNFSqa2fTFr8AS3axfBiI",
@@ -83,12 +98,11 @@
    "gain": -0.5
   },
   {
-   "id": "3EYUm2LVkruOgnVnmPCmVb",
-   "title": "Libre",
-   "artists": "Mestre, Christian Ponce",
-   "preview": "https://p.scdn.co/mp3-preview/07185acc9b1f5a226e4f1db9b1c3311edd538ac4",
-   "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e022f224269a80fbeebe17d9148",
-   "gain": 4.3
+   "id": "1hUK0JV8WH94lFtj3nxujj",
+   "title": "Sliha",
+   "artists": "Ismael Tejada, Obedoyoque",
+   "preview": "https://p.scdn.co/mp3-preview/a6135daa3f49c03835f865297c70ba6ddcaa73fc",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d2edef9db8a7c1e65da4ef31"
   },
   {
    "id": "3KoGfJSuhd0ofcxiDI9TbB",
@@ -759,20 +773,6 @@
    "preview": "https://p.scdn.co/mp3-preview/6a7ce7f6b315530b6f228edad26ca5823c4077d7",
    "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02343128b4d83f7d80e09eeff1",
    "gain": 2.6
-  },
-  {
-   "id": "3raGPm5PUPCfTp1D4OBfFY",
-   "title": "Christian Rapper",
-   "artists": "Casero, Mister Chris",
-   "preview": "https://p.scdn.co/mp3-preview/10716a04a4a6223325215046d06b4682f1f22820",
-   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02e8f84302f94116d32c8acb83",
-   "gain": -1.8
-  },
-  {
-   "id": "0TAhqtlaJJlpbd6SRQHfXD",
-   "title": "Rap Femenino",
-   "artists": "B - On, Sarah La Profeta, La Noe Aposento Alto",
-   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02e940dd10af66de94b25426c8"
   }
  ]
 }
