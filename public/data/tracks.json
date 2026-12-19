@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 05:47 UTC",
+ "updated": "2026-12-19 06:12 UTC",
  "playlist": "https://open.spotify.com/playlist/1dBrJtTiDKm5ZXLec3M6um",
  "tracks": [
   {
@@ -27,20 +27,20 @@
    "gain": 3.4
   },
   {
+   "id": "3KoGfJSuhd0ofcxiDI9TbB",
+   "title": "Fama",
+   "artists": "Merce, Azrael Sk, Gaviria",
+   "preview": "https://p.scdn.co/mp3-preview/d225dd865d37d358fceeff3eee4f1656c348437a",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e024dcf876e10d26e242c2ba813",
+   "gain": -2.0
+  },
+  {
    "id": "3EYUm2LVkruOgnVnmPCmVb",
    "title": "Libre",
    "artists": "Mestre, Christian Ponce",
    "preview": "https://p.scdn.co/mp3-preview/07185acc9b1f5a226e4f1db9b1c3311edd538ac4",
    "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e022f224269a80fbeebe17d9148",
    "gain": 4.3
-  },
-  {
-   "id": "7l7lLySm7SIcPBLO8hHPFS",
-   "title": "BABY GIRL",
-   "artists": "Merce, Azrael",
-   "preview": "https://p.scdn.co/mp3-preview/642fa82e61dcc7472943059f778ad0c3ed302bbb",
-   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c257da7174db43797cc36ada",
-   "gain": 4.5
   },
   {
    "id": "7vLtGGN8WmaBxjkBlDsyWz",
@@ -59,12 +59,12 @@
    "gain": -1.9
   },
   {
-   "id": "3KoGfJSuhd0ofcxiDI9TbB",
-   "title": "Fama",
-   "artists": "Merce, Azrael Sk, Gaviria",
-   "preview": "https://p.scdn.co/mp3-preview/d225dd865d37d358fceeff3eee4f1656c348437a",
-   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e024dcf876e10d26e242c2ba813",
-   "gain": -2.0
+   "id": "1BkpOf0fbdnvQMBd4wfg2A",
+   "title": "CACTUS",
+   "artists": "Merce",
+   "preview": "https://p.scdn.co/mp3-preview/efd53d47a70ddafca0c47afd3846f9a6f2a50339",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0288c401d470bd5a3a94ed00e7",
+   "gain": 4.0
   },
   {
    "id": "12oxLmkuoWQP3yZPnh0KRy",
@@ -97,12 +97,12 @@
    "gain": 3.5
   },
   {
-   "id": "1BkpOf0fbdnvQMBd4wfg2A",
-   "title": "CACTUS",
-   "artists": "Merce",
-   "preview": "https://p.scdn.co/mp3-preview/efd53d47a70ddafca0c47afd3846f9a6f2a50339",
-   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0288c401d470bd5a3a94ed00e7",
-   "gain": 4.0
+   "id": "7l7lLySm7SIcPBLO8hHPFS",
+   "title": "BABY GIRL",
+   "artists": "Merce, Azrael",
+   "preview": "https://p.scdn.co/mp3-preview/642fa82e61dcc7472943059f778ad0c3ed302bbb",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c257da7174db43797cc36ada",
+   "gain": 4.5
   },
   {
    "id": "0yoAG1KCroxbxfYhWVDzMJ",
@@ -183,14 +183,6 @@
    "gain": -2.7
   },
   {
-   "id": "4mWyOHbLrEhcF5FF953n6I",
-   "title": "Asesino Confeso",
-   "artists": "Lexington",
-   "preview": "https://p.scdn.co/mp3-preview/a739e6f8c7b3a2cfab353a8dc22d4b8923b3bec7",
-   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02040972bba2ad821161cfbc28",
-   "gain": 4.5
-  },
-  {
    "id": "4xt3DwOK3sh1UABWIHGJCS",
    "title": "Mar Rojo",
    "artists": "Ismael Tejada",
@@ -231,12 +223,12 @@
    "gain": -1.6
   },
   {
-   "id": "3kI61XJ7onaNOu3isBWEvK",
-   "title": "Con Dios",
+   "id": "4mWyOHbLrEhcF5FF953n6I",
+   "title": "Asesino Confeso",
    "artists": "Lexington",
-   "preview": "https://p.scdn.co/mp3-preview/35e1e0ddc97622f95fcda7146edf986a22f072c9",
-   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02465fe71c2228b0a2d644c546",
-   "gain": 3.9
+   "preview": "https://p.scdn.co/mp3-preview/a739e6f8c7b3a2cfab353a8dc22d4b8923b3bec7",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02040972bba2ad821161cfbc28",
+   "gain": 4.5
   },
   {
    "id": "6BzNX14YUfIpt9D4bJOfOt",
@@ -343,20 +335,19 @@
    "gain": 2.2
   },
   {
-   "id": "2CDwpmBVaj6xvSy4J9Ie42",
-   "title": "Peligros 2",
-   "artists": "Lexington",
-   "preview": "https://p.scdn.co/mp3-preview/c5455c6cd30ea83216add6628264c20ed3d9e895",
-   "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02465fe71c2228b0a2d644c546",
-   "gain": 2.6
-  },
-  {
    "id": "18sgGSWoOzLYkHkwypNVYr",
    "title": "Abrázame",
    "artists": "Joannie",
    "preview": "https://p.scdn.co/mp3-preview/712dae3c539d83b9d0265d335839c1748f7153f2",
    "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0297746807cf120d8836833075",
    "gain": -1.2
+  },
+  {
+   "id": "4WBwbm0js18sLufVS7m3QN",
+   "title": "Consejo",
+   "artists": "Mestre, Hell Rell",
+   "preview": "https://p.scdn.co/mp3-preview/5d9657a24b039ccd973659fc10b2a70de90f611f",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0298ac6b1898790f29903b0ca4"
   },
   {
    "id": "7E8yrWUeuxIgwEDa6Ftdu5",
@@ -375,14 +366,6 @@
    "gain": -2.1
   },
   {
-   "id": "4jlYpGk3ifRQfDIubQcIWT",
-   "title": "La Real",
-   "artists": "Mestre, Gastam",
-   "preview": "https://p.scdn.co/mp3-preview/de10ecb62f858e13e0a68382535c1fab239c02b4",
-   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a70ee1baa839134e41858d63",
-   "gain": -1.8
-  },
-  {
    "id": "2MziRhF4oJiBs8lJfsto7y",
    "title": "Presión - Remix",
    "artists": "Casero, El Leo Pa´, Maso El Presidente, Michael Pratts",
@@ -391,12 +374,28 @@
    "gain": 3.9
   },
   {
+   "id": "4jlYpGk3ifRQfDIubQcIWT",
+   "title": "La Real",
+   "artists": "Mestre, Gastam",
+   "preview": "https://p.scdn.co/mp3-preview/de10ecb62f858e13e0a68382535c1fab239c02b4",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a70ee1baa839134e41858d63",
+   "gain": -1.8
+  },
+  {
    "id": "2ik9xS8BZiocy00z4fsigd",
    "title": "Mi Reflejo",
    "artists": "LYAM",
    "preview": "https://p.scdn.co/mp3-preview/f542ff141ba25b9d321e79e74ea7eb8ac2aec235",
    "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e029dc150ad4c803b4b43364f89",
    "gain": -2.0
+  },
+  {
+   "id": "3kI61XJ7onaNOu3isBWEvK",
+   "title": "Con Dios",
+   "artists": "Lexington",
+   "preview": "https://p.scdn.co/mp3-preview/35e1e0ddc97622f95fcda7146edf986a22f072c9",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02465fe71c2228b0a2d644c546",
+   "gain": 3.9
   },
   {
    "id": "3OW8TcPZBgI3oEYmFqqIFO",
@@ -453,6 +452,14 @@
    "gain": 3.5
   },
   {
+   "id": "2CDwpmBVaj6xvSy4J9Ie42",
+   "title": "Peligros 2",
+   "artists": "Lexington",
+   "preview": "https://p.scdn.co/mp3-preview/c5455c6cd30ea83216add6628264c20ed3d9e895",
+   "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02465fe71c2228b0a2d644c546",
+   "gain": 2.6
+  },
+  {
    "id": "4M3u9t6vXth1DnW7dOpLlO",
    "title": "Alumno",
    "artists": "Casero, Vel Garcia",
@@ -467,13 +474,6 @@
    "preview": "https://p.scdn.co/mp3-preview/9957a6a97c8bdace765ef3d07609959b6e09b364",
    "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a91734c3c5256144e80a2695",
    "gain": 3.7
-  },
-  {
-   "id": "4WBwbm0js18sLufVS7m3QN",
-   "title": "Consejo",
-   "artists": "Mestre, Hell Rell",
-   "preview": "https://p.scdn.co/mp3-preview/5d9657a24b039ccd973659fc10b2a70de90f611f",
-   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0298ac6b1898790f29903b0ca4"
   },
   {
    "id": "2uLMRMS2HzbdmW9CIGB4PD",
