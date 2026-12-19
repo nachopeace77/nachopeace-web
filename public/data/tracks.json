@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 05:39 UTC",
+ "updated": "2026-12-19 05:47 UTC",
  "playlist": "https://open.spotify.com/playlist/1dBrJtTiDKm5ZXLec3M6um",
  "tracks": [
   {
@@ -59,27 +59,12 @@
    "gain": -1.9
   },
   {
-   "id": "3ltEVnXqdKn2tJtvadI8ID",
-   "title": "Misión",
-   "artists": "Mestre, Getto, Gastam",
-   "preview": "https://p.scdn.co/mp3-preview/3f2e9f8847a22d9afc9eaeff329ce9e262adfe7d",
-   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02befafcdbc5d869ac49318f97"
-  },
-  {
-   "id": "1gr4gidNExdlig7pWH3TOh",
-   "title": "La Serpiente 3",
-   "artists": "Lexington",
-   "preview": "https://p.scdn.co/mp3-preview/fa5e62b0a948a051964a56e13854b2759042bac1",
-   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02040972bba2ad821161cfbc28",
-   "gain": 3.5
-  },
-  {
-   "id": "3eNFSqa2fTFr8AS3axfBiI",
-   "title": "Delete",
-   "artists": "DIMELO TONY",
-   "preview": "https://p.scdn.co/mp3-preview/3b4e368b486eb59610380009a52823335ec7a954",
-   "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e028640ee1604fe35ebc2e8bc65",
-   "gain": -2.5
+   "id": "3KoGfJSuhd0ofcxiDI9TbB",
+   "title": "Fama",
+   "artists": "Merce, Azrael Sk, Gaviria",
+   "preview": "https://p.scdn.co/mp3-preview/d225dd865d37d358fceeff3eee4f1656c348437a",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e024dcf876e10d26e242c2ba813",
+   "gain": -2.0
   },
   {
    "id": "12oxLmkuoWQP3yZPnh0KRy",
@@ -90,12 +75,34 @@
    "gain": 4.1
   },
   {
-   "id": "3KoGfJSuhd0ofcxiDI9TbB",
-   "title": "Fama",
-   "artists": "Merce, Azrael Sk, Gaviria",
-   "preview": "https://p.scdn.co/mp3-preview/d225dd865d37d358fceeff3eee4f1656c348437a",
-   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e024dcf876e10d26e242c2ba813",
-   "gain": -2.0
+   "id": "3ltEVnXqdKn2tJtvadI8ID",
+   "title": "Misión",
+   "artists": "Mestre, Getto, Gastam",
+   "preview": "https://p.scdn.co/mp3-preview/3f2e9f8847a22d9afc9eaeff329ce9e262adfe7d",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02befafcdbc5d869ac49318f97"
+  },
+  {
+   "id": "1hUK0JV8WH94lFtj3nxujj",
+   "title": "Sliha",
+   "artists": "Ismael Tejada, Obedoyoque",
+   "preview": "https://p.scdn.co/mp3-preview/a6135daa3f49c03835f865297c70ba6ddcaa73fc",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d2edef9db8a7c1e65da4ef31"
+  },
+  {
+   "id": "1gr4gidNExdlig7pWH3TOh",
+   "title": "La Serpiente 3",
+   "artists": "Lexington",
+   "preview": "https://p.scdn.co/mp3-preview/fa5e62b0a948a051964a56e13854b2759042bac1",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02040972bba2ad821161cfbc28",
+   "gain": 3.5
+  },
+  {
+   "id": "1BkpOf0fbdnvQMBd4wfg2A",
+   "title": "CACTUS",
+   "artists": "Merce",
+   "preview": "https://p.scdn.co/mp3-preview/efd53d47a70ddafca0c47afd3846f9a6f2a50339",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0288c401d470bd5a3a94ed00e7",
+   "gain": 4.0
   },
   {
    "id": "0yoAG1KCroxbxfYhWVDzMJ",
@@ -106,11 +113,12 @@
    "gain": -0.5
   },
   {
-   "id": "1hUK0JV8WH94lFtj3nxujj",
-   "title": "Sliha",
-   "artists": "Ismael Tejada, Obedoyoque",
-   "preview": "https://p.scdn.co/mp3-preview/a6135daa3f49c03835f865297c70ba6ddcaa73fc",
-   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d2edef9db8a7c1e65da4ef31"
+   "id": "3eNFSqa2fTFr8AS3axfBiI",
+   "title": "Delete",
+   "artists": "DIMELO TONY",
+   "preview": "https://p.scdn.co/mp3-preview/3b4e368b486eb59610380009a52823335ec7a954",
+   "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e028640ee1604fe35ebc2e8bc65",
+   "gain": -2.5
   },
   {
    "id": "40XD7e9yRKNAPLmxuReDHR",
@@ -118,14 +126,6 @@
    "artists": "El Mathew, Miguelito, Alberio",
    "preview": "https://p.scdn.co/mp3-preview/8eac698c96810d211e808b50f3419d0d4cc225b4",
    "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0219e70b009e3c75b84bd087cb",
-   "gain": 4.0
-  },
-  {
-   "id": "1BkpOf0fbdnvQMBd4wfg2A",
-   "title": "CACTUS",
-   "artists": "Merce",
-   "preview": "https://p.scdn.co/mp3-preview/efd53d47a70ddafca0c47afd3846f9a6f2a50339",
-   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0288c401d470bd5a3a94ed00e7",
    "gain": 4.0
   },
   {
@@ -145,14 +145,6 @@
    "gain": -2.4
   },
   {
-   "id": "2B77HH65HhEZluq6uQI0yp",
-   "title": "New Generation",
-   "artists": "Nacho Peace, Sonyk On The Track",
-   "preview": "https://p.scdn.co/mp3-preview/1bf8ef30d9fec462da062f8bde36150e76556cdb",
-   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028a7a08db67a99ef50dce8d76",
-   "gain": 4.9
-  },
-  {
    "id": "0quVN4sAhfezFAhiwlYEFs",
    "title": "I Meant It",
    "artists": "Talina",
@@ -161,18 +153,18 @@
    "gain": -1.4
   },
   {
-   "id": "2BytSdEMRg8VYv3dsiKMSz",
-   "title": "Mas de lo que pensé",
-   "artists": "Mariana Cook, Manny Montes",
-   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f6d4dfed3c7dda6b687b0e9d"
-  },
-  {
    "id": "4km4GQi3z0qgnlOjGsyXfv",
    "title": "Me Sostuvo",
    "artists": "Ismael Tejada",
    "preview": "https://p.scdn.co/mp3-preview/be0c0f6284f0068e18663138aaef4f35010edb4e",
    "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e023019a591f1f2c2bda31c4a2b",
    "gain": 2.8
+  },
+  {
+   "id": "2BytSdEMRg8VYv3dsiKMSz",
+   "title": "Mas de lo que pensé",
+   "artists": "Mariana Cook, Manny Montes",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f6d4dfed3c7dda6b687b0e9d"
   },
   {
    "id": "6w0rnxcZu1L3VCC7ODreZ2",
@@ -215,6 +207,14 @@
    "gain": 2.0
   },
   {
+   "id": "2B77HH65HhEZluq6uQI0yp",
+   "title": "New Generation",
+   "artists": "Nacho Peace, Sonyk On The Track",
+   "preview": "https://p.scdn.co/mp3-preview/1bf8ef30d9fec462da062f8bde36150e76556cdb",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028a7a08db67a99ef50dce8d76",
+   "gain": 4.9
+  },
+  {
    "id": "7J7ny6vxHiaI5f0lr9RdzB",
    "title": "He Decidido",
    "artists": "Casero, Abner RVR, Jaydan, Kerix",
@@ -247,20 +247,20 @@
    "gain": 3.0
   },
   {
-   "id": "5LZaPKu9HaDQZvXFVgDTZf",
-   "title": "Mi Carne",
-   "artists": "Lexington, 3R",
-   "preview": "https://p.scdn.co/mp3-preview/1c6325a65858bf3eedfca634997b3ffafe9b541f",
-   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02465fe71c2228b0a2d644c546",
-   "gain": 3.0
-  },
-  {
    "id": "1QoaDO5be7L96F8ueyRrXZ",
    "title": "GOTICA",
    "artists": "Merce",
    "preview": "https://p.scdn.co/mp3-preview/93ddb1f41a3f9fbe56dbf8a2073d8806f99da0f3",
    "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02840ff92ea6da268f6b06bde9",
    "gain": 3.9
+  },
+  {
+   "id": "3I5c80n14GcgYuIMAeZ9Ec",
+   "title": "¿Donde Estas? (Remix)",
+   "artists": "Lyam, Yariel, Binory, Daniel The Real",
+   "preview": "https://p.scdn.co/mp3-preview/de93722f96fb300f14c28362a1e969545ae73416",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026cf91d66ddd1518e315236ed",
+   "gain": -2.8
   },
   {
    "id": "1sTgzNXdt3xna1Yw0S5R7X",
@@ -277,6 +277,14 @@
    "preview": "https://p.scdn.co/mp3-preview/7b4fa036d97c99efe9c3f193eb61926c68a16df0",
    "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ade6f34c92fc841744558c08",
    "gain": 4.2
+  },
+  {
+   "id": "2Ru7Morm80YabqqLoKJQUW",
+   "title": "Abayarde",
+   "artists": "Ismael Tejada",
+   "preview": "https://p.scdn.co/mp3-preview/24fb9292eb897c29941ae8390aef27ea0cdf65e1",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0272b401014bee0e4aab039b39",
+   "gain": 2.2
   },
   {
    "id": "4M4zyx7XT79Q8Wl0FRYE6u",
@@ -303,6 +311,14 @@
    "gain": 2.2
   },
   {
+   "id": "5LZaPKu9HaDQZvXFVgDTZf",
+   "title": "Mi Carne",
+   "artists": "Lexington, 3R",
+   "preview": "https://p.scdn.co/mp3-preview/1c6325a65858bf3eedfca634997b3ffafe9b541f",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02465fe71c2228b0a2d644c546",
+   "gain": 3.0
+  },
+  {
    "id": "4NhrjZLLp7xzShyzklmvhi",
    "title": "Salgan Por Mi",
    "artists": "Lexington",
@@ -319,6 +335,14 @@
    "gain": 3.5
   },
   {
+   "id": "0b4U30Jz5Rvvsnc1bHTRsR",
+   "title": "Nació El Mesías",
+   "artists": "Rebekah Grace",
+   "preview": "https://p.scdn.co/mp3-preview/6e4dbc79d03a095bd3b70b26760c8ebfb312507d",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02fc002201338a638e0c4a9cbf",
+   "gain": 2.2
+  },
+  {
    "id": "2CDwpmBVaj6xvSy4J9Ie42",
    "title": "Peligros 2",
    "artists": "Lexington",
@@ -327,20 +351,12 @@
    "gain": 2.6
   },
   {
-   "id": "2Ru7Morm80YabqqLoKJQUW",
-   "title": "Abayarde",
-   "artists": "Ismael Tejada",
-   "preview": "https://p.scdn.co/mp3-preview/24fb9292eb897c29941ae8390aef27ea0cdf65e1",
-   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0272b401014bee0e4aab039b39",
-   "gain": 2.2
-  },
-  {
-   "id": "3I5c80n14GcgYuIMAeZ9Ec",
-   "title": "¿Donde Estas? (Remix)",
-   "artists": "Lyam, Yariel, Binory, Daniel The Real",
-   "preview": "https://p.scdn.co/mp3-preview/de93722f96fb300f14c28362a1e969545ae73416",
-   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026cf91d66ddd1518e315236ed",
-   "gain": -2.8
+   "id": "18sgGSWoOzLYkHkwypNVYr",
+   "title": "Abrázame",
+   "artists": "Joannie",
+   "preview": "https://p.scdn.co/mp3-preview/712dae3c539d83b9d0265d335839c1748f7153f2",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0297746807cf120d8836833075",
+   "gain": -1.2
   },
   {
    "id": "7E8yrWUeuxIgwEDa6Ftdu5",
@@ -365,14 +381,6 @@
    "preview": "https://p.scdn.co/mp3-preview/de10ecb62f858e13e0a68382535c1fab239c02b4",
    "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a70ee1baa839134e41858d63",
    "gain": -1.8
-  },
-  {
-   "id": "0b4U30Jz5Rvvsnc1bHTRsR",
-   "title": "Nació El Mesías",
-   "artists": "Rebekah Grace",
-   "preview": "https://p.scdn.co/mp3-preview/6e4dbc79d03a095bd3b70b26760c8ebfb312507d",
-   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02fc002201338a638e0c4a9cbf",
-   "gain": 2.2
   },
   {
    "id": "2MziRhF4oJiBs8lJfsto7y",
@@ -413,14 +421,6 @@
    "preview": "https://p.scdn.co/mp3-preview/9091783b70159072eae1ed337d4ae955877fb78d",
    "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02be2c1e251c3f295657d25661",
    "gain": -1.8
-  },
-  {
-   "id": "18sgGSWoOzLYkHkwypNVYr",
-   "title": "Abrázame",
-   "artists": "Joannie",
-   "preview": "https://p.scdn.co/mp3-preview/712dae3c539d83b9d0265d335839c1748f7153f2",
-   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0297746807cf120d8836833075",
-   "gain": -1.2
   },
   {
    "id": "0FI9eBwhmCXiPNVZeMpGr3",
