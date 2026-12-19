@@ -186,42 +186,51 @@ document.addEventListener("DOMContentLoaded", () => {
   let audios = [];
   const stopAll = () => audios.forEach((a) => a.pause());
 
-  function row(kind, label, g) {
+  /* Un solo reproductor por género: Sin mezclar · Mezclado · Masterizado (cada archivo con su volumen original). */
+  const STAGES = [
+    { k: "antes", label: "Sin mezclar", file: "mezcla-antes" },
+    { k: "mezcla", label: "Mezclado", file: "mezcla-despues" },
+    { k: "master", label: "Masterizado", file: "master-despues" },
+  ];
+  function player(g) {
     const el = document.createElement("div");
-    el.className = "ab-row";
+    el.className = "ab-row ab-one";
     el.innerHTML = `
       <button class="play" type="button" aria-label="Reproducir"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></button>
-      <div class="ab-title"><small>${label}</small><strong>${g.demo} · ${kind === "mezcla" ? "Mezcla" : "Master"}</strong></div>
-      <div class="switch" role="group" aria-label="Antes o después">
-        <button type="button" data-v="antes">${kind === "mezcla" ? "Antes de mezclar" : "Antes (Mezcla)"}</button>
-        <button type="button" data-v="despues" class="on">${kind === "mezcla" ? "Después de mezclar" : "Después (Master)"}</button>
+      <div class="ab-title"><small>Escucha el proceso completo</small><strong>${g.demo}</strong></div>
+      <div class="switch switch3" role="group" aria-label="Versión">
+        ${STAGES.map((x) => `<button type="button" data-v="${x.k}"${x.k === "antes" ? ' class="on"' : ""}>${x.label}</button>`).join("")}
       </div>
       <div class="timeline"><span class="cur">00:00</span><input type="range" min="0" max="1000" value="0" aria-label="Progreso" /><span class="dur">00:30</span></div>
-      <a class="btn btn-ghost small" href="#contacto" data-service="${kind === "mezcla" ? "Mezcla" : "Mastering Estándar"}">Quiero este sonido</a>`;
-    const mk = (v) => { const a = new Audio(`audio/${g.id}-${kind}-${v}.mp3?v=58`); a.preload = "none"; return a; };
-    const A = { antes: mk("antes"), despues: mk("despues") };
-    audios.push(A.antes, A.despues);
-    let v = "despues";
+      <a class="btn btn-ghost small" href="#contacto" data-service="Mezcla">Quiero este sonido</a>`;
+    const A = {};
+    STAGES.forEach((x) => { const a = new Audio(`audio/${g.id}-${x.file}.mp3?v=64`); a.preload = "metadata"; A[x.k] = a; audios.push(a); });
+    let v = "antes", warmed = false;
     const act = () => A[v], playBtn = $(".play", el), bar = $("input", el), cu = $(".cur", el), du = $(".dur", el);
+    const warm = () => { if (warmed) return; warmed = true; Object.values(A).forEach((a) => { a.preload = "auto"; try { a.load(); } catch (e) {} }); };
     const sync = () => { const a = act(); if (a.duration) { bar.value = (a.currentTime / a.duration) * 1000; cu.textContent = fmt(a.currentTime); du.textContent = fmt(a.duration); } };
-    A.antes.addEventListener("timeupdate", sync); A.despues.addEventListener("timeupdate", sync);
+    Object.values(A).forEach((a) => { a.addEventListener("timeupdate", sync); a.addEventListener("loadedmetadata", sync); a.addEventListener("ended", () => { playBtn.classList.remove("is-on"); a.currentTime = 0; }); });
     playBtn.addEventListener("click", () => {
       const a = act();
-      if (a.paused) { audios.forEach((x) => x !== a && x.pause()); document.querySelectorAll(".ab-row .play").forEach((b) => b.classList.remove("is-on")); a.play().then(() => playBtn.classList.add("is-on")).catch(() => el.classList.add("no-audio")); }
-      else { a.pause(); playBtn.classList.remove("is-on"); }
+      if (a.paused) {
+        warm();
+        audios.forEach((x) => x !== a && x.pause()); document.querySelectorAll(".ab-row .play").forEach((b) => b.classList.remove("is-on"));
+        a.play().then(() => playBtn.classList.add("is-on")).catch(() => el.classList.add("no-audio"));
+      } else { a.pause(); playBtn.classList.remove("is-on"); }
     });
-    [A.antes, A.despues].forEach((a) => a.addEventListener("ended", () => playBtn.classList.remove("is-on")));
     el.querySelectorAll(".switch button").forEach((b) => b.addEventListener("click", () => {
       const was = act(), t = was.currentTime, playing = !was.paused;
       v = b.dataset.v; el.querySelectorAll(".switch button").forEach((x) => x.classList.toggle("on", x === b));
-      was.pause(); const n = act(); n.currentTime = t; if (playing) n.play().catch(() => {});
+      warm(); was.pause(); const n = act();
+      const go = () => { try { n.currentTime = t; } catch (e) {} if (playing) n.play().catch(() => {}); sync(); };
+      if (n.readyState >= 1) go(); else n.addEventListener("loadedmetadata", go, { once: true });
     }));
     bar.addEventListener("input", () => { const a = act(); if (a.duration) a.currentTime = (bar.value / 1000) * a.duration; });
     return el;
   }
   function renderGenre(g) {
     stopAll(); audios = []; list.innerHTML = "";
-    list.append(row("mezcla", "Comparación de mezcla", g), row("master", "Comparación de masterización", g));
+    list.append(player(g));
     tabs.querySelectorAll("button").forEach((b) => { const on = b.dataset.id === g.id; b.classList.toggle("on", on); b.setAttribute("aria-selected", on); });
     list.querySelectorAll("[data-service]").forEach(bindService);
   }

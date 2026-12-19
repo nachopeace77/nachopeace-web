@@ -580,3 +580,9 @@ h2 { font-size: clamp(1.7rem, 3.4vw, 2.6rem); line-height: 1.12; letter-spacing:
 .bio-seal small { display: block; font-size: .6rem; letter-spacing: .22em; text-transform: uppercase; color: var(--muted); margin-bottom: 2px; }
 .bio-seal b { display: block; font-size: 1.35rem; line-height: 1; color: var(--gold); letter-spacing: -.01em; }
 .bio-head .bio-years { color: #d0cdc6; font-size: .85rem; letter-spacing: 0; margin-top: 4px; }
+
+/* Reproductor único Antes / Mezcla / Master */
+.ab-one { grid-template-columns: auto minmax(160px, 1fr) auto minmax(220px, 1.1fr) auto; }
+.switch3 button { padding: 10px 16px; }
+@media (max-width: 1100px) { .ab-one { grid-template-columns: auto 1fr; } .ab-one .switch3 { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(3, 1fr); } .ab-one .timeline { grid-column: 1 / -1; } .ab-one .btn.small { grid-column: 1 / -1; } }
+@media (max-width: 560px) { .switch3 button { padding: 10px 4px; font-size: .78rem; white-space: normal; } }
