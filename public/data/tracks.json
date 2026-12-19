@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 06:12 UTC",
+ "updated": "2026-12-19 07:43 UTC",
  "playlist": "https://open.spotify.com/playlist/1dBrJtTiDKm5ZXLec3M6um",
  "tracks": [
   {
@@ -279,12 +279,12 @@
    "gain": 2.2
   },
   {
-   "id": "4M4zyx7XT79Q8Wl0FRYE6u",
-   "title": "Nada Soy",
-   "artists": "Lexington",
-   "preview": "https://p.scdn.co/mp3-preview/e5a4f890dbf024ca0181b81f5c8dfd34e592660c",
-   "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02040972bba2ad821161cfbc28",
-   "gain": 2.6
+   "id": "4HCCGmVxWU4KGjJsbBlDYc",
+   "title": "Un Corazón - Remix",
+   "artists": "Rebekah Grace, Temperamento",
+   "preview": "https://p.scdn.co/mp3-preview/4d5e014459124537f16778def39332e8d9aa579f",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c9df56caf2291e8647a5ae71",
+   "gain": 3.4
   },
   {
    "id": "0ESwyfN6NYDiNsnrunmSEJ",
@@ -303,20 +303,20 @@
    "gain": 2.2
   },
   {
-   "id": "5LZaPKu9HaDQZvXFVgDTZf",
-   "title": "Mi Carne",
-   "artists": "Lexington, 3R",
-   "preview": "https://p.scdn.co/mp3-preview/1c6325a65858bf3eedfca634997b3ffafe9b541f",
-   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02465fe71c2228b0a2d644c546",
-   "gain": 3.0
-  },
-  {
    "id": "4NhrjZLLp7xzShyzklmvhi",
    "title": "Salgan Por Mi",
    "artists": "Lexington",
    "preview": "https://p.scdn.co/mp3-preview/ccecce3d5ea0afd8fb5af6e9df470b3b3c524645",
    "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02040972bba2ad821161cfbc28",
    "gain": 5.0
+  },
+  {
+   "id": "2uLMRMS2HzbdmW9CIGB4PD",
+   "title": "Mestre Tiempo",
+   "artists": "Mestre, Yanuri, Maso",
+   "preview": "https://p.scdn.co/mp3-preview/28a65ee2ecd80b9b63feacd04aac0689f5b69274",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a1745eaa793297a1dd8e771e",
+   "gain": -0.9
   },
   {
    "id": "4R3NdFNxMHCqdsItVShWXh",
@@ -343,6 +343,13 @@
    "gain": -1.2
   },
   {
+   "id": "2diNnayioduGpiovuZzl5A",
+   "title": "Me Llamaste",
+   "artists": "Ismael Tejada, Abner RVR",
+   "preview": "https://p.scdn.co/mp3-preview/26ee26e04d47d7b911c0a74fe94ee70643fe52ef",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e022021396cc6532c42ea125977"
+  },
+  {
    "id": "4WBwbm0js18sLufVS7m3QN",
    "title": "Consejo",
    "artists": "Mestre, Hell Rell",
@@ -350,12 +357,12 @@
    "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0298ac6b1898790f29903b0ca4"
   },
   {
-   "id": "7E8yrWUeuxIgwEDa6Ftdu5",
-   "title": "A Dios Sea La Gloria",
-   "artists": "Lexington",
-   "preview": "https://p.scdn.co/mp3-preview/286f3add0d06026e6096d550b8b9c694eb90d68a",
-   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02465fe71c2228b0a2d644c546",
-   "gain": 4.5
+   "id": "5xpooVrw5NciSZT4iTa5am",
+   "title": "No Ando Solo",
+   "artists": "Chiqui, Manny Montes",
+   "preview": "https://p.scdn.co/mp3-preview/c5cb60160de39cce5fc81de345c74a735c464425",
+   "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e024cd030e1f8b3306941ba47d8",
+   "gain": -1.5
   },
   {
    "id": "0Egfzj9CEb6yuol4gnTSXz",
@@ -366,20 +373,28 @@
    "gain": -2.1
   },
   {
-   "id": "2MziRhF4oJiBs8lJfsto7y",
-   "title": "Presión - Remix",
-   "artists": "Casero, El Leo Pa´, Maso El Presidente, Michael Pratts",
-   "preview": "https://p.scdn.co/mp3-preview/829572a0b5bbe7eb817c7fdacd7189ebcd0babf7",
-   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02fc9c18ad785dbd155cc7e93b",
-   "gain": 3.9
-  },
-  {
    "id": "4jlYpGk3ifRQfDIubQcIWT",
    "title": "La Real",
    "artists": "Mestre, Gastam",
    "preview": "https://p.scdn.co/mp3-preview/de10ecb62f858e13e0a68382535c1fab239c02b4",
    "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a70ee1baa839134e41858d63",
    "gain": -1.8
+  },
+  {
+   "id": "3OW8TcPZBgI3oEYmFqqIFO",
+   "title": "Esto Pasará",
+   "artists": "Joannie",
+   "preview": "https://p.scdn.co/mp3-preview/2cc375c1feb2c85cc45f125ca23613a53ca0922d",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e020e2bbe698d8bee1e1c40fff6",
+   "gain": 4.0
+  },
+  {
+   "id": "2MziRhF4oJiBs8lJfsto7y",
+   "title": "Presión - Remix",
+   "artists": "Casero, El Leo Pa´, Maso El Presidente, Michael Pratts",
+   "preview": "https://p.scdn.co/mp3-preview/829572a0b5bbe7eb817c7fdacd7189ebcd0babf7",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02fc9c18ad785dbd155cc7e93b",
+   "gain": 3.9
   },
   {
    "id": "2ik9xS8BZiocy00z4fsigd",
@@ -398,14 +413,6 @@
    "gain": 3.9
   },
   {
-   "id": "3OW8TcPZBgI3oEYmFqqIFO",
-   "title": "Esto Pasará",
-   "artists": "Joannie",
-   "preview": "https://p.scdn.co/mp3-preview/2cc375c1feb2c85cc45f125ca23613a53ca0922d",
-   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e020e2bbe698d8bee1e1c40fff6",
-   "gain": 4.0
-  },
-  {
    "id": "71t2dX60lyEItJcVF06vyO",
    "title": "No La Dejamos Caer",
    "artists": "Lexington, Ismael Tejada",
@@ -420,6 +427,14 @@
    "preview": "https://p.scdn.co/mp3-preview/9091783b70159072eae1ed337d4ae955877fb78d",
    "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02be2c1e251c3f295657d25661",
    "gain": -1.8
+  },
+  {
+   "id": "1McJ8En5gmCVJYmc0YCPAk",
+   "title": "Indestructibles",
+   "artists": "Lyam",
+   "preview": "https://p.scdn.co/mp3-preview/476ecbe8fe45754285c96e0c7b416789a662ee8c",
+   "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e026a2b096f7457ad3e028b417c",
+   "gain": -1.9
   },
   {
    "id": "0FI9eBwhmCXiPNVZeMpGr3",
@@ -452,6 +467,14 @@
    "gain": 3.5
   },
   {
+   "id": "1mvJ4hetmdzuy2bWWLFYaj",
+   "title": "Defecto",
+   "artists": "Mestre, Yanuri",
+   "preview": "https://p.scdn.co/mp3-preview/20c998b068d1dac824f4ddae51ebb4c4af64dfa9",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0224f9143a393ef5c9a558eb49",
+   "gain": -3.0
+  },
+  {
    "id": "2CDwpmBVaj6xvSy4J9Ie42",
    "title": "Peligros 2",
    "artists": "Lexington",
@@ -476,20 +499,20 @@
    "gain": 3.7
   },
   {
-   "id": "2uLMRMS2HzbdmW9CIGB4PD",
-   "title": "Mestre Tiempo",
-   "artists": "Mestre, Yanuri, Maso",
-   "preview": "https://p.scdn.co/mp3-preview/28a65ee2ecd80b9b63feacd04aac0689f5b69274",
-   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a1745eaa793297a1dd8e771e",
-   "gain": -0.9
+   "id": "4M4zyx7XT79Q8Wl0FRYE6u",
+   "title": "Nada Soy",
+   "artists": "Lexington",
+   "preview": "https://p.scdn.co/mp3-preview/e5a4f890dbf024ca0181b81f5c8dfd34e592660c",
+   "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02040972bba2ad821161cfbc28",
+   "gain": 2.6
   },
   {
-   "id": "1McJ8En5gmCVJYmc0YCPAk",
-   "title": "Indestructibles",
-   "artists": "Lyam",
-   "preview": "https://p.scdn.co/mp3-preview/476ecbe8fe45754285c96e0c7b416789a662ee8c",
-   "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e026a2b096f7457ad3e028b417c",
-   "gain": -1.9
+   "id": "5LZaPKu9HaDQZvXFVgDTZf",
+   "title": "Mi Carne",
+   "artists": "Lexington, 3R",
+   "preview": "https://p.scdn.co/mp3-preview/1c6325a65858bf3eedfca634997b3ffafe9b541f",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02465fe71c2228b0a2d644c546",
+   "gain": 3.0
   },
   {
    "id": "3i4wj10JgQMP1kMOi0amR1",
@@ -506,6 +529,14 @@
    "preview": "https://p.scdn.co/mp3-preview/f28e2bb02a448f6c835873d55d4139b1d1b568ed",
    "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0229bf7cf178d4e630abcce1c2",
    "gain": -2.3
+  },
+  {
+   "id": "7E8yrWUeuxIgwEDa6Ftdu5",
+   "title": "A Dios Sea La Gloria",
+   "artists": "Lexington",
+   "preview": "https://p.scdn.co/mp3-preview/286f3add0d06026e6096d550b8b9c694eb90d68a",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02465fe71c2228b0a2d644c546",
+   "gain": 4.5
   },
   {
    "id": "5Zb6A2R92l0UhA6PO3Ekff",
@@ -590,12 +621,12 @@
    "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d581e7d6a41a70c4fa33252f"
   },
   {
-   "id": "4HCCGmVxWU4KGjJsbBlDYc",
-   "title": "Un Corazón - Remix",
-   "artists": "Rebekah Grace, Temperamento",
-   "preview": "https://p.scdn.co/mp3-preview/4d5e014459124537f16778def39332e8d9aa579f",
-   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c9df56caf2291e8647a5ae71",
-   "gain": 3.4
+   "id": "0NAIeOb6IzAPOwjapY8VRM",
+   "title": "Come Back",
+   "artists": "Adryel Rey, Talina",
+   "preview": "https://p.scdn.co/mp3-preview/71c1f616783704e8f83d05bd269eedae75981e0e",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0240b005f669ec454526a947f9",
+   "gain": 3.0
   },
   {
    "id": "06mSm44r7PxPTKf8RfBz6W",
@@ -666,14 +697,6 @@
    "gain": 3.0
   },
   {
-   "id": "1mvJ4hetmdzuy2bWWLFYaj",
-   "title": "Defecto",
-   "artists": "Mestre, Yanuri",
-   "preview": "https://p.scdn.co/mp3-preview/20c998b068d1dac824f4ddae51ebb4c4af64dfa9",
-   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0224f9143a393ef5c9a558eb49",
-   "gain": -3.0
-  },
-  {
    "id": "7rMb3f3gNkJ2PfciH1TjTf",
    "title": "Como Tu",
    "artists": "Md Otero",
@@ -710,14 +733,6 @@
    "gain": -1.5
   },
   {
-   "id": "5xpooVrw5NciSZT4iTa5am",
-   "title": "No Ando Solo",
-   "artists": "Chiqui, Manny Montes",
-   "preview": "https://p.scdn.co/mp3-preview/c5cb60160de39cce5fc81de345c74a735c464425",
-   "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e024cd030e1f8b3306941ba47d8",
-   "gain": -1.5
-  },
-  {
    "id": "3guej5uybf6mcPS7RydkZU",
    "title": "Conmigo Vas",
    "artists": "Talina, Casero",
@@ -750,28 +765,12 @@
    "gain": 4.5
   },
   {
-   "id": "0NAIeOb6IzAPOwjapY8VRM",
-   "title": "Come Back",
-   "artists": "Adryel Rey, Talina",
-   "preview": "https://p.scdn.co/mp3-preview/71c1f616783704e8f83d05bd269eedae75981e0e",
-   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0240b005f669ec454526a947f9",
-   "gain": 3.0
-  },
-  {
    "id": "4I2G4NUReAlnjeaVfNL9yb",
    "title": "Dime",
    "artists": "Dreko El Prodigio",
    "preview": "https://p.scdn.co/mp3-preview/2e7a0e2b7ef2eb391868b94db0e138cdc5f93916",
    "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0235e6346638793ddb84ebc89b",
    "gain": -2.6
-  },
-  {
-   "id": "7n1MjIWfYBlbdXNoEk7eQU",
-   "title": "Bulla",
-   "artists": "Casero",
-   "preview": "https://p.scdn.co/mp3-preview/5a6864751c1138c7a8cc3160610a6c69a0f7c1b1",
-   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02eafcba78091f0cca1968dcba",
-   "gain": -2.3
   }
  ]
 }
