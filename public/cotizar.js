@@ -58,3 +58,16 @@ window.addEventListener("pageshow", (e) => { if (e.persisted && !location.hash) 
     }
   });
 })();
+
+/* Al llegar desde otra página a una sección (por ejemplo ../#contacto), mantener la sección en su lugar
+   mientras termina de cargar lo de arriba (canciones, testimonios, etc.). Se detiene si el visitante se mueve. */
+(() => {
+  const id = decodeURIComponent((location.hash || "").slice(1)); if (!id) return;
+  const el = document.getElementById(id); if (!el) return;
+  let stop = false; const end = () => { stop = true; };
+  ["wheel", "touchstart", "keydown", "mousedown"].forEach((ev) => addEventListener(ev, end, { once: true, passive: true }));
+  const off = () => parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop) || 84;
+  const fix = () => { if (stop) return; const y = el.getBoundingClientRect().top + scrollY - off(); if (Math.abs(scrollY - y) > 2) scrollTo({ top: y, behavior: "instant" }); };
+  const t0 = performance.now(); const loop = () => { fix(); if (!stop && performance.now() - t0 < 4000) requestAnimationFrame(loop); };
+  requestAnimationFrame(loop); addEventListener("load", () => setTimeout(fix, 50));
+})();

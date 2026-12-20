@@ -51,6 +51,15 @@
     const draw = () => {
       if (!heroLive) { requestAnimationFrame(draw); return; }
       x.clearRect(0, 0, w, h);
+      // Líneas verticales sutiles dentro de las ondas (como un espectro, igual que en Peace Audio Labs)
+      const cy = h * (lines.reduce((s, L) => s + L.y, 0) / lines.length), bs = inner ? .38 : .7, n = Math.floor(w / 18), sx = (w - n * 18) / 2;
+      for (let i = 0; i < n; i++) {
+        const nx = (i / n) * 2 - 1, env = Math.max(0, 1 - nx * nx), fv = Math.abs(Math.sin(i * .22 + t * 1.75) * Math.cos(i * .11 - t)), bh = (12 + fv * 68) * env * bs;
+        if (bh < 1) continue;
+        const bx = sx + i * 18, gr = x.createLinearGradient(0, cy - bh, 0, cy + bh);
+        gr.addColorStop(0, "rgba(212,175,55,0)"); gr.addColorStop(.5, `rgba(212,175,55,${.13 * env})`); gr.addColorStop(1, "rgba(212,175,55,0)");
+        x.fillStyle = gr; x.fillRect(bx, cy - bh, 3, bh * 2);
+      }
       lines.forEach((L) => {
         const g = x.createLinearGradient(0, 0, w, 0);
         g.addColorStop(0, "rgba(201,162,74,0)"); g.addColorStop(.3, `rgba(241,212,122,${L.o})`); g.addColorStop(.7, `rgba(232,194,95,${L.o})`); g.addColorStop(1, "rgba(201,162,74,0)");
