@@ -14,6 +14,29 @@
       if (k < 1) requestAnimationFrame(step); else { setTimeout(() => { d.classList.add("out"); window.dispatchEvent(new Event("np-intro-done")); }, 180); setTimeout(() => d.remove(), 900); } };
     requestAnimationFrame(step);
   }
+  /* Partículas doradas sutiles en todo el fondo (mismo estilo que peaceaudiolabspro.com) */
+  if (!reduce) {
+    const c = document.createElement("canvas"); c.className = "np-dust"; c.setAttribute("aria-hidden", "true"); document.body.prepend(c);
+    const x = c.getContext("2d"); let W = 0, H = 0, P = [], mx = 0, my = 0, tx = 0, ty = 0;
+    const mk = (init) => ({ x: Math.random() * W, y: init ? Math.random() * H : H + 10, s: Math.random() * 2 + .5, vy: Math.random() * .4 + .1, vx: (Math.random() - .5) * .22,
+      d: Math.random() * .8 + .2, a: Math.random() * .55 + .15, ts: Math.random() * .03 + .01, tp: Math.random() * 6.28, gold: Math.random() > .35 });
+    const size = () => { const r = Math.min(devicePixelRatio || 1, 2); W = innerWidth; H = innerHeight; c.width = W * r; c.height = H * r; x.setTransform(r, 0, 0, r, 0, 0);
+      const n = Math.min(70, Math.floor(W * H / 16000)); P = Array.from({ length: n }, () => mk(true)); };
+    size(); addEventListener("resize", size);
+    if (fine) addEventListener("mousemove", (e) => { tx = e.clientX / W - .5; ty = e.clientY / H - .5; }, { passive: true });
+    const tick = () => {
+      mx += (tx - mx) * .05; my += (ty - my) * .05; x.clearRect(0, 0, W, H);
+      for (let i = 0; i < P.length; i++) { const p = P[i];
+        p.y -= p.vy; p.x += p.vx; p.tp += p.ts; if (p.y < -10 || p.x < -10 || p.x > W + 10) P[i] = mk(false);
+        const al = p.a * (.65 + .35 * Math.sin(p.tp));
+        x.beginPath(); x.arc(p.x + mx * 35 * p.d, p.y + my * 25 * p.d, p.s, 0, 6.283);
+        if (p.gold) { x.fillStyle = `rgba(245,208,97,${al})`; x.shadowColor = "rgba(212,175,55,.8)"; x.shadowBlur = p.s * 5; }
+        else { x.fillStyle = `rgba(226,232,240,${al * .8})`; x.shadowColor = "rgba(255,255,255,.5)"; x.shadowBlur = p.s * 3; }
+        x.fill(); }
+      x.shadowBlur = 0; requestAnimationFrame(tick);
+    };
+    requestAnimationFrame(tick);
+  }
   /* 1 · Onda dorada en portada */
   /* Páginas internas: mismo fondo que Inicio (luz dorada + ondas) en la parte superior */
   let hero = document.querySelector(".hero"), inner = false;
