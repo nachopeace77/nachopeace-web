@@ -4,14 +4,14 @@
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
   /* 2 · Intro: logo + barra de carga 0 → 100 % */
   let seen = false; try { seen = sessionStorage.getItem("np-intro") === "1"; sessionStorage.setItem("np-intro", "1"); } catch (e) {}
-  if (!reduce && !seen) {
+  if (!reduce && !seen && document.body.hasAttribute("data-intro")) {
     const logo = document.querySelector(".brand-logo");
     const d = document.createElement("div"); d.className = "np-intro";
     d.innerHTML = `<div class="box"><img src="${logo ? logo.getAttribute("src") : "img/np-logo.png"}" alt=""><div class="load"><span></span></div><b class="pct">0%</b></div>`;
     document.body.appendChild(d);
     const bar = d.querySelector(".load span"), pct = d.querySelector(".pct"), T = 1000, t0 = performance.now();
     const step = (now) => { const k = Math.min(1, (now - t0) / T), e = 1 - Math.pow(1 - k, 2.2); bar.style.width = e * 100 + "%"; pct.textContent = Math.round(e * 100) + "%";
-      if (k < 1) requestAnimationFrame(step); else { setTimeout(() => d.classList.add("out"), 180); setTimeout(() => d.remove(), 900); } };
+      if (k < 1) requestAnimationFrame(step); else { setTimeout(() => { d.classList.add("out"); window.dispatchEvent(new Event("np-intro-done")); }, 180); setTimeout(() => d.remove(), 900); } };
     requestAnimationFrame(step);
   }
   /* 1 · Onda dorada en portada */
@@ -43,7 +43,8 @@
   }
   const io = (els, cls, opt) => { const o = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add(cls); o.unobserve(e.target); } }), opt || { threshold: .25 }); els.forEach((e) => o.observe(e)); };
   /* 3 · Cifras */
-  io($$(".stats"), "fill", { threshold: .4 });
+  const statsGo = () => io($$(".stats"), "fill", { threshold: .4 });
+  if (document.querySelector(".np-intro")) { window.addEventListener("np-intro-done", statsGo, { once: true }); } else statsGo();
   /* 4 · Títulos palabra por palabra (no toca reproductores) */
   $$(".section h2, .strip .eyebrow").forEach((h) => {
     if (h.closest("#ab-list, .dgrid, .tracks, .player-bar")) return;

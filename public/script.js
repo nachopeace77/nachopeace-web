@@ -122,10 +122,15 @@ document.addEventListener("DOMContentLoaded", () => {
     requestAnimationFrame(step);
   };
   const counters = document.querySelectorAll("[data-count]");
-  if ("IntersectionObserver" in window) {
+  // Si se va a mostrar la intro con el logo, las cifras esperan a que termine para que se vean subir
+  let introPending = false;
+  introPending = !reduce && !!document.querySelector(".np-intro:not(.out)");
+  const startCounters = () => { if ("IntersectionObserver" in window) {
     const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { run(e.target); io.unobserve(e.target); } }), { threshold: 0.5 });
     counters.forEach((c) => io.observe(c));
-  } else counters.forEach(run);
+  } else counters.forEach(run); };
+  if (introPending) { let done = false; const go = () => { if (done) return; done = true; window.removeEventListener("np-intro-done", go); startCounters(); }; window.addEventListener("np-intro-done", go); setTimeout(go, 3000); }
+  else startCounters();
 
   /* ===== Ondas decorativas ===== */
   document.querySelectorAll(".wave").forEach((w) => {
