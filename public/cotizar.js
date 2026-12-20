@@ -27,7 +27,7 @@ window.addEventListener("pageshow", (e) => { if (e.persisted && !location.hash) 
           <a class="btn btn-primary qm-write" href="${formHref}">Escríbenos</a>
           <a class="btn btn-outline qm-wa" href="https://wa.me/584146335812" target="_blank" rel="noopener">WhatsApp</a>
         </div>
-        <p class="qm-note"><span class="qm-dot" aria-hidden="true"></span>Entrega de 3 a 4 días hábiles según el servicio</p>
+        <p class="qm-note"><span class="qm-dot" aria-hidden="true"></span>Entrega de 2 a 5 días hábiles según el servicio solicitado</p>
         <p class="qm-express">*Entrega Express 24h–48h disponible bajo pedido.</p>
       </div>
     </div>`;

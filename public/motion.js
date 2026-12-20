@@ -55,6 +55,8 @@
   const ioT = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { const h = e.target; h.classList.add("on"); ioT.unobserve(h); setTimeout(() => unwrap(h), 600 + h.querySelectorAll(".w").length * 70 + 200); } }), { threshold: .5 });
   $$(".wsplit").forEach((h) => ioT.observe(h));
   document.addEventListener("click", (e) => { if (e.target.closest("button[data-l]")) $$(".wsplit").forEach((h) => { h.classList.add("on"); unwrap(h); }); }, true);
+  const unwrapAll = () => $$(".wsplit").forEach((h) => { h.classList.add("on"); unwrap(h); });
+  if (window.NPLang && NPLang.set) { const o = NPLang.set; NPLang.set = (...a) => { unwrapAll(); return o(...a); }; }
   $$(".grid-3, .news, .pgrid").forEach((g) => g.classList.add("stagger"));
   $$(".stagger").forEach((g) => [...g.children].forEach((k, i) => { k.classList.remove("reveal"); k.style.transitionDelay = i * 110 + "ms"; }));
   io($$(".stagger"), "on", { threshold: .15 });
