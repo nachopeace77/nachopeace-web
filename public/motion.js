@@ -15,13 +15,16 @@
     requestAnimationFrame(step);
   }
   /* 1 · Onda dorada en portada */
-  const hero = document.querySelector(".hero");
-  if (hero && !reduce) {
+  /* Páginas internas: mismo fondo que Inicio (luz dorada + ondas) en la parte superior */
+  let hero = document.querySelector(".hero"), inner = false;
+  if (!hero) { hero = document.querySelector("main > section"); inner = !!hero; if (hero) hero.classList.add("page-glow"); }
+  if (hero && !reduce && (!inner || hero.classList.contains("page-hero"))) {   // en las noticias solo la luz, sin ondas detrás del texto
     const c = document.createElement("canvas"); c.className = "hero-wave"; hero.prepend(c);
     const x = c.getContext("2d"); let w, h, t = 0;
-    const size = () => { const r = devicePixelRatio || 1; w = hero.clientWidth; h = hero.clientHeight; c.width = w * r; c.height = h * r; x.setTransform(r, 0, 0, r, 0, 0); };
+    const size = () => { const r = devicePixelRatio || 1; w = c.clientWidth; h = c.clientHeight; c.width = w * r; c.height = h * r; x.setTransform(r, 0, 0, r, 0, 0); };
     size(); addEventListener("resize", size);
     const lines = [{a:38,f:.010,s:.9,o:.55,y:.62},{a:26,f:.016,s:1.4,o:.35,y:.64},{a:52,f:.006,s:.6,o:.22,y:.60},{a:16,f:.024,s:2.0,o:.25,y:.66}];
+    if (inner) lines.forEach((L) => { L.y += .29; L.a *= .38; L.o *= .85; });   // en páginas internas, más abajo y más sutil para no cruzar el título
     const draw = () => {
       if (!heroLive) { requestAnimationFrame(draw); return; }
       x.clearRect(0, 0, w, h);
@@ -59,8 +62,10 @@
   const unwrapAll = () => $$(".wsplit").forEach((h) => { h.classList.add("on"); unwrap(h); });
   if (window.NPLang && NPLang.set) { const o = NPLang.set; NPLang.set = (...a) => { unwrapAll(); return o(...a); }; }
   $$(".grid-3, .news, .pgrid").forEach((g) => g.classList.add("stagger"));
-  $$(".stagger").forEach((g) => [...g.children].forEach((k, i) => { k.classList.remove("reveal"); k.style.transitionDelay = i * 110 + "ms"; }));
-  io($$(".stagger"), "on", { threshold: .15 });
+  // cada tarjeta aparece al llegar a ella (así funciona igual en listas largas en el teléfono)
+  const kids = [];
+  $$(".stagger").forEach((g) => [...g.children].forEach((k, i) => { k.classList.remove("reveal"); k.style.transitionDelay = (i % 4) * 110 + "ms"; kids.push(k); }));
+  io(kids, "in", { threshold: .12 });
   /* 5 · Divisores: A = línea dorada en movimiento con partículas · B = barras de música animadas */
   const MODE = (new URLSearchParams(location.search).get("div") || "a").toLowerCase();
   if (MODE === "a") {

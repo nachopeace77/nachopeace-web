@@ -20,7 +20,7 @@
 .wsplit .w{display:inline-block;opacity:0;transform:translateY(.6em);transition:opacity .55s ease,transform .55s cubic-bezier(.2,.8,.2,1)}
 .wsplit.on .w{opacity:1;transform:none}
 .stagger>*{opacity:0;transform:translateY(26px);transition:opacity .6s ease,transform .6s cubic-bezier(.2,.8,.2,1)}
-.stagger.on>*{opacity:1;transform:none}
+.stagger.on>*,.stagger>.in{opacity:1;transform:none}
 /* 5 · Divisores */
 .wave-line{display:block;width:min(1180px,96%);height:64px;margin:0 auto -32px;position:relative;z-index:1}
 body.div-a .wave{display:none}
@@ -74,3 +74,9 @@ body.glow-on .cursor-glow{opacity:1}
 .svc:hover,.svc.lit-card{border-color:rgba(232,194,95,.75);background:linear-gradient(180deg,rgba(232,194,95,.10),var(--card) 55%);box-shadow:0 0 0 1px rgba(232,194,95,.25),0 22px 50px -18px rgba(232,194,95,.45)}
 .svc:hover .btn-ghost,.svc.lit-card .btn-ghost{background:linear-gradient(90deg,#e0b955,#f1d47a);color:#14110a;border-color:transparent;box-shadow:0 10px 26px -10px rgba(232,194,95,.7)}
 .svc:hover .svc-list .ck,.svc.lit-card .svc-list .ck{background:rgba(232,194,95,.28)}
+
+/* Páginas internas con el mismo fondo de Inicio */
+.page-glow{position:relative;overflow:hidden}
+.page-glow::before{content:"";position:absolute;left:0;right:0;top:0;height:min(100%,560px);pointer-events:none;z-index:0;background:radial-gradient(60% 70% at 85% 20%,rgba(232,194,95,.14),transparent 70%),radial-gradient(40% 50% at 10% 0%,rgba(232,194,95,.06),transparent 70%)}
+.page-glow .hero-wave{height:min(100%,380px);bottom:auto}
+.page-glow>.container{position:relative;z-index:1}
