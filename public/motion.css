@@ -1,0 +1,76 @@
+/* ===== PRUEBA DE ANIMACIONES (solo demo) ===== */
+/* 2 · Intro con logo NP y barra de carga 0-100 */
+.np-intro{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;background:#08080a;transition:opacity .5s ease,visibility .5s ease}
+.np-intro.out{opacity:0;visibility:hidden}
+.np-intro .box{display:grid;justify-items:center;gap:16px}
+.np-intro img{width:120px;height:auto;opacity:0;transform:scale(.92);animation:npIn .45s ease forwards}
+.np-intro .load{width:220px;height:3px;border-radius:3px;background:rgba(232,194,95,.15);overflow:hidden}
+.np-intro .load span{display:block;height:100%;width:0;background:linear-gradient(90deg,#c9a24a,#f1d47a);box-shadow:0 0 12px rgba(232,194,95,.8)}
+.np-intro .pct{font:600 .8rem/1 inherit;letter-spacing:.18em;color:#e8c25f;font-variant-numeric:tabular-nums}
+@keyframes npIn{to{opacity:1;transform:none}}
+/* 1 · Onda dorada detrás de la portada */
+.hero-wave{position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;opacity:.55}
+.hero .container{position:relative;z-index:1}
+/* 3 · Barras tipo fader en las cifras */
+.stats li{position:relative}
+.stats li::after{content:"";position:absolute;left:0;bottom:0;height:3px;width:0;border-radius:3px;background:linear-gradient(90deg,#c9a24a,#f1d47a);box-shadow:0 0 10px rgba(232,194,95,.6);transition:width 1.6s cubic-bezier(.2,.8,.2,1)}
+.stats.fill li::after{width:100%}
+.stats.fill li:nth-child(2)::after{transition-delay:.15s}.stats.fill li:nth-child(3)::after{transition-delay:.3s}
+/* 4 · Títulos palabra por palabra */
+.wsplit .w{display:inline-block;opacity:0;transform:translateY(.6em);transition:opacity .55s ease,transform .55s cubic-bezier(.2,.8,.2,1)}
+.wsplit.on .w{opacity:1;transform:none}
+.stagger>*{opacity:0;transform:translateY(26px);transition:opacity .6s ease,transform .6s cubic-bezier(.2,.8,.2,1)}
+.stagger.on>*{opacity:1;transform:none}
+/* 5 · Divisores */
+.wave-line{display:block;width:min(1180px,96%);height:64px;margin:0 auto -32px;position:relative;z-index:1}
+body.div-a .wave{display:none}
+body.div-b .wave i{transform-origin:center;animation:bar 1s ease-in-out infinite alternate}
+@keyframes bar{from{transform:scaleY(.25)}to{transform:scaleY(1)}}
+/* (antiguo) */
+.wave-div{display:block;width:min(1080px,92%);height:40px;margin:0 auto -20px;position:relative;z-index:1}
+.wave-div path{fill:none;stroke:url(#wg);stroke-width:1.6;stroke-dasharray:1600;stroke-dashoffset:1600;transition:stroke-dashoffset 2.2s ease}
+.wave-div.on path{stroke-dashoffset:0}
+.section-line.has-wave{border-top:0}
+/* 6 · Proceso que se dibuja solo */
+.steps{position:relative}
+.steps-line{position:absolute;left:4%;right:4%;top:-18px;height:2px;background:rgba(232,194,95,.15);border-radius:2px}
+.steps-line span{display:block;height:100%;width:0;background:linear-gradient(90deg,#c9a24a,#f1d47a);box-shadow:0 0 12px rgba(232,194,95,.7);border-radius:2px}
+.step{transition:border-color .5s,box-shadow .5s,transform .2s}
+.step.lit{border-color:rgba(232,194,95,.55);box-shadow:0 0 0 1px rgba(232,194,95,.15),0 18px 40px -18px rgba(232,194,95,.35)}
+.step.lit .step-n{color:#f1d47a;text-shadow:0 0 18px rgba(232,194,95,.6)}
+@media (max-width:900px){.steps-line{left:-14px;right:auto;top:0;bottom:0;width:2px;height:auto}.steps-line span{width:100%;height:0}}
+/* 7 · Parallax en fotos */
+.photo-frame img{will-change:transform}
+/* 8 · Brillo que sigue al cursor */
+.cursor-glow{position:fixed;left:0;top:0;width:520px;height:520px;margin:-260px 0 0 -260px;border-radius:50%;pointer-events:none;z-index:0;background:radial-gradient(circle,rgba(232,194,95,.10),transparent 60%);transition:opacity .4s;opacity:0}
+body.glow-on .cursor-glow{opacity:1}
+/* 9 · Zoom en carátulas de Prensa */
+.news-img,.pimg{overflow:hidden}
+.news-img img,.pimg img{transition:transform .7s cubic-bezier(.2,.8,.2,1),filter .7s}
+@media (hover:hover){.news-card:hover .news-img img,.pcard:hover .pimg img{transform:scale(1.07);filter:brightness(1.08)}
+.news-card,.pcard{transition:box-shadow .4s,border-color .4s}.news-card:hover,.pcard:hover{border-color:rgba(232,194,95,.45);box-shadow:0 20px 50px -22px rgba(232,194,95,.35)}}
+/* 10 · Destello en Cotizar Proyecto */
+.nav-cta{position:relative;overflow:hidden}
+.nav-cta::after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);animation:shine 3.6s ease-in-out infinite}
+@keyframes shine{0%,62%{left:-60%}100%{left:130%}}
+@media (prefers-reduced-motion:reduce){.np-intro{display:none}.wsplit .w,.stagger>*{opacity:1;transform:none;transition:none}.nav-cta::after{animation:none}.wave-div path{stroke-dashoffset:0}.hero-wave{display:none}}
+
+/* Servicios: frase corta + viñetas */
+.svc p.svc-lead{color:#d6d2c8;font-size:.98rem;line-height:1.5;margin:0;flex:none;padding-bottom:0;border-bottom:0;min-height:4.5em}
+@media (max-width:640px){.svc p.svc-lead{min-height:0}}
+.svc-list{list-style:none;display:grid;gap:11px;margin:0 0 8px;padding:16px 0 0;flex:1;align-content:start;border-top:1px solid rgba(232,194,95,.14)}
+.svc-list li{display:flex;align-items:flex-start;gap:10px;color:#ece9e2;font-size:.93rem;line-height:1.4}
+.svc-list .ck{flex:none;display:grid;place-items:center;width:20px;height:20px;margin-top:1px;border-radius:50%;background:rgba(232,194,95,.14);color:#f1d47a;box-shadow:inset 0 0 0 1px rgba(232,194,95,.35)}
+.svc{display:flex;flex-direction:column}.svc .btn{margin-top:auto}
+
+.svc-tags{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.hot-badge{display:inline-flex;align-items:center;gap:5px;padding:5px 11px;border-radius:999px;font-size:.66rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#14110a;background:linear-gradient(90deg,#c9a24a,#f1d47a);box-shadow:0 0 18px rgba(232,194,95,.45)}
+.svc-hot{position:relative;overflow:visible}
+.svc-hot .hot-badge{position:absolute;top:0;left:50%;transform:translate(-50%,-50%);white-space:nowrap;z-index:2}
+
+/* Servicios: todas iguales; se iluminan al pasar el ratón (computadora) o al tocarlas / al quedar en el centro (teléfono) */
+.svc{transition:transform .3s ease,border-color .3s ease,box-shadow .3s ease,background .3s ease}
+.svc .btn-ghost{transition:background .3s,color .3s,border-color .3s,box-shadow .3s}
+.svc:hover,.svc.lit-card{border-color:rgba(232,194,95,.75);background:linear-gradient(180deg,rgba(232,194,95,.10),var(--card) 55%);box-shadow:0 0 0 1px rgba(232,194,95,.25),0 22px 50px -18px rgba(232,194,95,.45)}
+.svc:hover .btn-ghost,.svc.lit-card .btn-ghost{background:linear-gradient(90deg,#e0b955,#f1d47a);color:#14110a;border-color:transparent;box-shadow:0 10px 26px -10px rgba(232,194,95,.7)}
+.svc:hover .svc-list .ck,.svc.lit-card .svc-list .ck{background:rgba(232,194,95,.28)}
