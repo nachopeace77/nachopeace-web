@@ -110,61 +110,70 @@
     let mx = -9999, my = -9999; addEventListener("mousemove", (e) => { mx = e.clientX; my = e.clientY; }, { passive: true });
     const FREQ = [["20", 0], ["50", .13], ["100", .23], ["200", .33], ["500", .46], ["1k", .56], ["2k", .66], ["5k", .8], ["10k", .9], ["20k", 1]];
     $$(".wave-line").forEach((c) => {
-      if (has("eq")) c.style.height = "96px", c.style.marginBottom = "-48px";
-      const x = c.getContext("2d"); let w, h, t = Math.random() * 10, live = false;
-      const size = () => { const r = devicePixelRatio || 1; w = c.clientWidth; h = c.clientHeight; c.width = w * r; c.height = h * r; x.setTransform(r, 0, 0, r, 0, 0); };
+      // Analizador de espectro: cada banda sube y baja en su sitio (como un EQ real), con bombo y caja a 83 BPM
+      c.style.height = "96px"; c.style.marginBottom = "-48px";
+      const x = c.getContext("2d"); let w, h, live = false, last = performance.now();
+      const size = () => { const r = Math.min(devicePixelRatio || 1, 2); w = c.clientWidth; h = c.clientHeight; c.width = w * r; c.height = h * r; x.setTransform(r, 0, 0, r, 0, 0); };
       size(); addEventListener("resize", size);
-      const P = Array.from({ length: Math.round(Math.min(70, Math.max(26, innerWidth / 18))) }, () => ({ u: Math.random(), dy: (Math.random() - .5) * 24, v: .0006 + Math.random() * .0016, r: .6 + Math.random() * 1.8, ph: Math.random() * 6.28, up: .05 + Math.random() * .15, kx: 0, ky: 0 }));
-      let pulse = 0, kick = 0, snare = 0, lastBeat = -1, last16 = -1;
-      const yBase = () => has("eq") ? h * .55 : h / 2;
-      const yAt = (u, k) => {
-        const env = Math.sin(u * Math.PI);
-        let amp = 1 + kick * (1.9 - u * 1.5) + snare * (.2 + u * 1.1);   // bombo mueve graves, caja mueve agudos
-        if (has("eq")) amp *= 1.25 + (1 - u) * .9;                               // más energía en graves, como un analizador
-        let y = yBase() + (Math.sin(u * 18 + t * 1.6 * k) * 9 + Math.sin(u * 7 - t * 1.1) * 6) * env * amp;
-        if (has("cuerda")) { const r = c.getBoundingClientRect(), px = u * w, dx = px - (mx - r.left), dyv = (my - r.top) - yBase();
-          if (Math.abs(dyv) < 90) y += dyv * .8 * Math.exp(-(dx * dx) / (2 * 70 * 70)); }
-        return y;
-      };
-      const frame = () => {
+      const NB = 44, BPM = 83;
+      const B = Array.from({ length: NB }, (_, i) => { const u = i / (NB - 1);
+        return { u, base: .22 + .36 * Math.pow(1 - u, 1.3) + .1 * Math.exp(-Math.pow((u - .45) / .18, 2)), v: .3, pk: .3,
+          f1: .35 + Math.random() * .9, f2: 1.1 + Math.random() * 1.6, p1: Math.random() * 6.28, p2: Math.random() * 6.28 }; });
+      const P = Array.from({ length: Math.round(Math.min(60, Math.max(22, innerWidth / 22))) }, () => ({ u: Math.random(), dy: Math.random() * 20, v: .012 + Math.random() * .03, r: .6 + Math.random() * 1.7, ph: Math.random() * 6.28, rise: 4 + Math.random() * 10, ky: 0 }));
+      let kick = 0, snare = 0, hat = 0, last16 = -1;
+      const floorY = () => h - 18, ampY = () => h * .74;
+      const valAt = (u) => { const f = u * (NB - 1), i = Math.min(NB - 2, Math.floor(f)), k = f - i;
+        const a = B[Math.max(0, i - 1)].v, b = B[i].v, c2 = B[i + 1].v, d = B[Math.min(NB - 1, i + 2)].v;   // curva suave (Catmull-Rom)
+        return b + .5 * k * (c2 - a + k * (2 * a - 5 * b + 4 * c2 - d + k * (3 * (b - c2) + d - a))); };
+      const edge = (u) => .25 + .75 * Math.pow(Math.sin(u * Math.PI), .6);
+      const yAt = (u) => floorY() - Math.max(0, valAt(u)) * ampY() * edge(u);
+      const frame = (now) => {
         if (!reduce) requestAnimationFrame(frame); if (!live && !reduce) return;
+        const dt = Math.min(.05, ((now || performance.now()) - last) / 1000); last = now || performance.now(); const sec = last / 1000;
+        // ritmo: bombo en 1-2-3-4, caja en el patrón de dembow, hi-hat en corcheas
+        const pos = sec * BPM / 60 * 4, i16 = Math.floor(pos), k16 = ((i16 % 16) + 16) % 16;
+        if (i16 !== last16) { last16 = i16;
+          if (k16 % 4 === 0) { kick = 1; P.forEach((p) => { if (p.u < .45) p.ky = -(.6 + Math.random() * 1.4); }); }
+          if ([3, 6, 11, 14].includes(k16)) snare = .9;
+          if (k16 % 2 === 0) hat = .6; }
+        kick *= Math.exp(-dt / .17); snare *= Math.exp(-dt / .13); hat *= Math.exp(-dt / .07);
+        B.forEach((b) => {
+          const n = .13 * Math.sin(sec * b.f1 * 6.28 + b.p1) + .09 * Math.sin(sec * b.f2 * 6.28 + b.p2);
+          const tgt = b.base + n + kick * .72 * Math.exp(-Math.pow((b.u - .08) / .16, 2)) + snare * .5 * Math.exp(-Math.pow((b.u - .58) / .2, 2)) + hat * .26 * Math.exp(-Math.pow((b.u - .9) / .1, 2));
+          b.v += (tgt - b.v) * (1 - Math.exp(-dt * (tgt > b.v ? 28 : 7)));   // sube rápido, baja suave
+          b.pk = Math.max(b.pk - dt * .35, b.v);
+        });
         x.clearRect(0, 0, w, h);
-        if (has("latido")) {                                                     // ritmo dembow a 90 BPM (bombo y caja)
-          const BPM = 90, sec = performance.now() / 1000, pos = sec * BPM / 60 * 4, i16 = Math.floor(pos), ph = pos - i16, k16 = i16 % 16;
-          if (i16 !== last16) { last16 = i16;
-            if ([0, 4, 8, 12].includes(k16)) { kick = 1; P.forEach((p) => { p.ky = -(1 + Math.random() * 2.2); p.kx = (Math.random() - .5) * 1.6; }); }
-            if ([3, 6, 11, 14].includes(k16)) snare = .85; }
-          kick *= .86; snare *= .8; pulse = Math.max(kick, snare * .7);
-        } else pulse = 0;
-        if (has("eq")) {                                                         // rejilla y frecuencias, como un plugin de EQ
-          x.font = "600 9px DM Sans, system-ui, sans-serif"; x.textAlign = "center";
-          FREQ.forEach(([lab, u]) => { const px = 8 + u * (w - 16); x.strokeStyle = "rgba(232,194,95,.08)"; x.lineWidth = 1; x.beginPath(); x.moveTo(px, 6); x.lineTo(px, h - 16); x.stroke();
-            x.fillStyle = "rgba(232,194,95,.45)"; x.fillText(lab, px, h - 4); });
-          x.strokeStyle = "rgba(232,194,95,.06)"; [.3, .55, .8].forEach((f) => { x.beginPath(); x.moveTo(0, h * f - 8); x.lineTo(w, h * f - 8); x.stroke(); });
-          const g = x.createLinearGradient(0, 0, 0, h); g.addColorStop(0, "rgba(241,212,122,.28)"); g.addColorStop(1, "rgba(241,212,122,0)");
-          x.fillStyle = g; x.beginPath(); x.moveTo(0, h - 16); for (let i = 0; i <= w; i += 4) x.lineTo(i, yAt(i / w, 1)); x.lineTo(w, h - 16); x.closePath(); x.fill();
-        }
-        [[1, 1.6 + pulse * 1.2, .95], [-.8, 1, .35]].forEach(([k, lw, o]) => {
-          const g = x.createLinearGradient(0, 0, w, 0); g.addColorStop(0, "rgba(201,162,74,0)"); g.addColorStop(.5, `rgba(241,212,122,${Math.min(1, o + pulse * .3)})`); g.addColorStop(1, "rgba(201,162,74,0)");
-          x.strokeStyle = g; x.lineWidth = lw; x.shadowColor = "rgba(232,194,95,.8)"; x.shadowBlur = k > 0 ? 10 + pulse * 14 : 0; x.beginPath();
-          for (let i = 0; i <= w; i += 4) { const y = yAt(i / w, k); i ? x.lineTo(i, y) : x.moveTo(i, y); }
-          x.stroke();
+        // rejilla y frecuencias
+        x.font = "600 9px DM Sans, system-ui, sans-serif"; x.textAlign = "center"; x.lineWidth = 1;
+        FREQ.forEach(([lab, u]) => { const px = 8 + u * (w - 16); x.strokeStyle = "rgba(232,194,95,.08)"; x.beginPath(); x.moveTo(px, 6); x.lineTo(px, h - 16); x.stroke(); x.fillStyle = "rgba(232,194,95,.45)"; x.fillText(lab, px, h - 4); });
+        x.strokeStyle = "rgba(232,194,95,.06)"; [.3, .55, .8].forEach((f) => { x.beginPath(); x.moveTo(0, h * f - 8); x.lineTo(w, h * f - 8); x.stroke(); });
+        // relleno bajo la curva
+        const g = x.createLinearGradient(0, 0, 0, h); g.addColorStop(0, "rgba(241,212,122,.26)"); g.addColorStop(1, "rgba(241,212,122,0)");
+        x.fillStyle = g; x.beginPath(); x.moveTo(0, floorY()); for (let i = 0; i <= w; i += 3) x.lineTo(i, yAt(i / w)); x.lineTo(w, floorY()); x.closePath(); x.fill();
+        // línea de picos (cae despacio, como en un analizador)
+        const gp = x.createLinearGradient(0, 0, w, 0); gp.addColorStop(0, "rgba(226,232,240,0)"); gp.addColorStop(.5, "rgba(226,232,240,.28)"); gp.addColorStop(1, "rgba(226,232,240,0)");
+        x.strokeStyle = gp; x.lineWidth = 1; x.beginPath();
+        for (let i = 0; i <= w; i += 4) { const u = i / w, f = u * (NB - 1), j = Math.min(NB - 2, Math.floor(f)), k = f - j, pv = B[j].pk * (1 - k) + B[j + 1].pk * k, y = floorY() - pv * ampY() * edge(u); i ? x.lineTo(i, y) : x.moveTo(i, y); }
+        x.stroke();
+        // curva principal
+        const pulse = Math.max(kick, snare * .7);
+        const gl = x.createLinearGradient(0, 0, w, 0); gl.addColorStop(0, "rgba(201,162,74,0)"); gl.addColorStop(.12, "rgba(241,212,122,.9)"); gl.addColorStop(.88, "rgba(241,212,122,.9)"); gl.addColorStop(1, "rgba(201,162,74,0)");
+        x.strokeStyle = gl; x.lineWidth = 1.6 + pulse * .6; x.shadowColor = "rgba(232,194,95,.8)"; x.shadowBlur = 8 + pulse * 8; x.beginPath();
+        for (let i = 0; i <= w; i += 3) { const y = yAt(i / w); i ? x.lineTo(i, y) : x.moveTo(i, y); }
+        x.stroke(); x.shadowBlur = 0;
+        // partículas que flotan sobre la curva
+        P.forEach((p) => {
+          p.u += p.v * dt; if (p.u > 1) { p.u = 0; p.dy = Math.random() * 6; }
+          p.dy += (p.rise + p.ky * 60) * dt; p.ky *= Math.exp(-dt / .25); if (p.dy > h * .7) p.dy = Math.random() * 4;
+          const px = p.u * w, py = yAt(p.u) - p.dy; if (py < 2) { p.dy = Math.random() * 4; return; }
+          const a = Math.min(1, (.3 + .7 * (.5 + .5 * Math.sin(sec * 2.6 + p.ph))) * edge(p.u) * (1 - p.dy / (h * .7)) * (1 + pulse * .5));
+          x.fillStyle = `rgba(245,215,130,${a})`; x.shadowColor = "rgba(232,194,95,.9)"; x.shadowBlur = 6;
+          x.beginPath(); x.arc(px, py, p.r, 0, 6.283); x.fill();
         });
         x.shadowBlur = 0;
-        const r = c.getBoundingClientRect();
-        P.forEach((p) => {
-          p.u += p.v + p.kx * .002; p.kx *= .93; p.dy += p.ky; p.ky *= .9;
-          if (p.u > 1) { p.u = 0; p.dy = (Math.random() - .5) * 24; } if (p.u < 0) p.u = 1;
-          p.dy -= p.up * .08; if (p.dy < -h / 2 + 4) p.dy = (Math.random() - .5) * 10;
-          let px = p.u * w, py = yAt(p.u, 1) + p.dy;
-          if (has("cuerda")) { const ddx = px - (mx - r.left), ddy = py - (my - r.top), d2 = ddx * ddx + ddy * ddy; if (d2 < 3600) { const f = (1 - d2 / 3600) * 3; p.dy += (ddy >= 0 ? 1 : -1) * f; p.kx += (ddx >= 0 ? 1 : -1) * f * .5; } }
-          const env = Math.sin(p.u * Math.PI), a = Math.min(1, (.35 + .65 * (.5 + .5 * Math.sin(t * 3 + p.ph))) * env * (1 + pulse * .8));
-          x.fillStyle = `rgba(245,215,130,${a})`; x.shadowColor = "rgba(232,194,95,.9)"; x.shadowBlur = 6;
-          x.beginPath(); x.arc(px, py, p.r * (1 + pulse * .5), 0, 6.28); x.fill();
-        });
-        x.shadowBlur = 0; t += .016;
       };
-      new IntersectionObserver((es) => es.forEach((e) => { live = e.isIntersecting; })).observe(c);
+      new IntersectionObserver((es) => es.forEach((e) => { live = e.isIntersecting; if (live) last = performance.now(); })).observe(c);
       requestAnimationFrame(frame);
     });
   } else {
