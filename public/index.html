@@ -20,8 +20,10 @@
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css?v=87" />
   <link rel="stylesheet" href="motion.css?v=87">
+  <link rel="preload" href="img/np-logo.png" as="image">
 </head>
 <body data-intro>
+  <script>(function(){try{if(matchMedia("(prefers-reduced-motion: reduce)").matches||sessionStorage.getItem("np-intro")==="1")return;}catch(e){}var d=document.createElement("div");d.className="np-intro";d.innerHTML='<div class="box"><img src="img/np-logo.png" alt=""><div class="load"><span></span></div><b class="pct">0%</b></div>';document.body.appendChild(d);})();</script>
   <header class="site-header">
     <div class="container header-inner">
       <a href="#inicio" class="brand" aria-label="Nacho Peace, inicio">
@@ -314,6 +316,6 @@
   <script src="cotizar.js?v=87"></script>
   <script src="i18n.js?v=87"></script>
   <script src="mail.js?v=87"></script>
-  <script src="motion.js?v=87"></script>
+  <script src="motion.js?v=88"></script>
 </body>
 </html>

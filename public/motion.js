@@ -5,10 +5,14 @@
   /* 2 · Intro: logo + barra de carga 0 → 100 % */
   let seen = false; try { seen = sessionStorage.getItem("np-intro") === "1"; sessionStorage.setItem("np-intro", "1"); } catch (e) {}
   if (!reduce && !seen && document.body.hasAttribute("data-intro")) {
-    const logo = document.querySelector(".brand-logo");
-    const d = document.createElement("div"); d.className = "np-intro";
-    d.innerHTML = `<div class="box"><img src="${logo ? logo.getAttribute("src") : "img/np-logo.png"}" alt=""><div class="load"><span></span></div><b class="pct">0%</b></div>`;
-    document.body.appendChild(d);
+    // La pantalla del logo ya la crea un script al inicio del <body> (para que no se vea la página antes); si no existe, se crea aquí
+    let d = document.querySelector(".np-intro");
+    if (!d) {
+      const logo = document.querySelector(".brand-logo");
+      d = document.createElement("div"); d.className = "np-intro";
+      d.innerHTML = `<div class="box"><img src="${logo ? logo.getAttribute("src") : "img/np-logo.png"}" alt=""><div class="load"><span></span></div><b class="pct">0%</b></div>`;
+      document.body.appendChild(d);
+    }
     const bar = d.querySelector(".load span"), pct = d.querySelector(".pct"), T = 1000, t0 = performance.now();
     const step = (now) => { const k = Math.min(1, (now - t0) / T), e = 1 - Math.pow(1 - k, 2.2); bar.style.width = e * 100 + "%"; pct.textContent = Math.round(e * 100) + "%";
       if (k < 1) requestAnimationFrame(step); else { setTimeout(() => { d.classList.add("out"); window.dispatchEvent(new Event("np-intro-done")); }, 180); setTimeout(() => d.remove(), 900); } };
